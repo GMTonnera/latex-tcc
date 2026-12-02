@@ -1,0 +1,881 @@
+\begingroup\small\singlespacing
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.3000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.7000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Campo
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Valor
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+ID da análise &
+\texttt{8\allowbreak{}0\allowbreak{}6\allowbreak{}e\allowbreak{}e\allowbreak{}3\allowbreak{}b\allowbreak{}1\allowbreak{}-{}\allowbreak{}0\allowbreak{}e\allowbreak{}6\allowbreak{}b\allowbreak{}-{}\allowbreak{}4\allowbreak{}2\allowbreak{}d\allowbreak{}b\allowbreak{}-{}\allowbreak{}9\allowbreak{}d\allowbreak{}7\allowbreak{}6\allowbreak{}-{}\allowbreak{}c\allowbreak{}9\allowbreak{}d\allowbreak{}8\allowbreak{}1\allowbreak{}b\allowbreak{}4\allowbreak{}7\allowbreak{}9\allowbreak{}7\allowbreak{}3\allowbreak{}4\allowbreak{}} \\
+Início & 2026-11-27T15:04:24 \\
+Fim & 2026-11-27T15:10:05 \\
+Status & \texttt{done} · \texttt{success} \\
+Amostra &
+\texttt{a\allowbreak{}m\allowbreak{}o\allowbreak{}s\allowbreak{}t\allowbreak{}r\allowbreak{}a\allowbreak{}5\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}} \\
+SHA-256 &
+\texttt{9\allowbreak{}3\allowbreak{}1\allowbreak{}1\allowbreak{}5\allowbreak{}3\allowbreak{}3\allowbreak{}7\allowbreak{}f\allowbreak{}3\allowbreak{}a\allowbreak{}a\allowbreak{}a\allowbreak{}3\allowbreak{}d\allowbreak{}4\allowbreak{}8\allowbreak{}d\allowbreak{}8\allowbreak{}b\allowbreak{}d\allowbreak{}1\allowbreak{}4\allowbreak{}3\allowbreak{}6\allowbreak{}6\allowbreak{}d\allowbreak{}4\allowbreak{}f\allowbreak{}2\allowbreak{}5\allowbreak{}7\allowbreak{}3\allowbreak{}0\allowbreak{}c\allowbreak{}3\allowbreak{}d\allowbreak{}1\allowbreak{}b\allowbreak{}c\allowbreak{}8\allowbreak{}1\allowbreak{}e\allowbreak{}5\allowbreak{}2\allowbreak{}0\allowbreak{}3\allowbreak{}5\allowbreak{}6\allowbreak{}5\allowbreak{}0\allowbreak{}4\allowbreak{}c\allowbreak{}e\allowbreak{}b\allowbreak{}2\allowbreak{}4\allowbreak{}9\allowbreak{}8\allowbreak{}e\allowbreak{}e\allowbreak{}e\allowbreak{}d\allowbreak{}e\allowbreak{}} \\
+Veredito & \textbf{Malicioso} (Confiança: Alta) \\
+\end{longtable}
+
+\endgroup
+
+\section*{1. Informações Gerais}\label{tdm-amostra5:1-informações-gerais}
+
+\subsection*{Análise}\label{tdm-amostra5:análise}
+
+\begingroup\small\singlespacing
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.3000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.7000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Campo
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Valor
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Identificador &
+\texttt{8\allowbreak{}0\allowbreak{}6\allowbreak{}e\allowbreak{}e\allowbreak{}3\allowbreak{}b\allowbreak{}1\allowbreak{}-{}\allowbreak{}0\allowbreak{}e\allowbreak{}6\allowbreak{}b\allowbreak{}-{}\allowbreak{}4\allowbreak{}2\allowbreak{}d\allowbreak{}b\allowbreak{}-{}\allowbreak{}9\allowbreak{}d\allowbreak{}7\allowbreak{}6\allowbreak{}-{}\allowbreak{}c\allowbreak{}9\allowbreak{}d\allowbreak{}8\allowbreak{}1\allowbreak{}b\allowbreak{}4\allowbreak{}7\allowbreak{}9\allowbreak{}7\allowbreak{}3\allowbreak{}4\allowbreak{}} \\
+Início
+(\texttt{c\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}d\allowbreak{}\_\allowbreak{}a\allowbreak{}t\allowbreak{}})
+& 2026-11-27T15:04:24 \\
+Duração total & 341,33 s \\
+Estado final & \texttt{done} · \texttt{success} \\
+Etapas solicitadas & Estática (completa) e dinâmica \\
+\end{longtable}
+
+\endgroup
+
+\begingroup\small\singlespacing
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.5600}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2200}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2200}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Etapa / subetapa
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Status
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Duração
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Análise estática} & Sucesso & 13,01 s \\
+Tipo do arquivo & Sucesso & 0,33 s \\
+Fingerprinting & Sucesso & 0,29 s \\
+Antivírus (VirusTotal) & Sucesso & 0,93 s \\
+YARA & Sucesso & 1,63 s \\
+CAPA & Sucesso & 4,66 s \\
+Estrutura do PE & Sucesso & 0,30 s \\
+Strings & Sucesso & 4,45 s \\
+\textbf{Análise dinâmica} & Sucesso & 328,31 s \\
+Chamadas ao SO & Sucesso & 6,81 s \\
+Sistema de arquivos & Sucesso & 0,47 s \\
+Registro & Sucesso & 0,29 s \\
+Rede & Sucesso & 0,21 s \\
+\end{longtable}
+
+\endgroup
+
+\subsection*{Amostra}\label{tdm-amostra5:amostra}
+
+\begingroup\small\singlespacing
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.3000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.7000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Campo
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Valor
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Nome &
+\texttt{a\allowbreak{}m\allowbreak{}o\allowbreak{}s\allowbreak{}t\allowbreak{}r\allowbreak{}a\allowbreak{}5\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+(dado não confiável) \\
+Tamanho & 10752 bytes \\
+MD5 &
+\texttt{4\allowbreak{}b\allowbreak{}a\allowbreak{}c\allowbreak{}c\allowbreak{}3\allowbreak{}c\allowbreak{}b\allowbreak{}b\allowbreak{}b\allowbreak{}5\allowbreak{}a\allowbreak{}0\allowbreak{}9\allowbreak{}4\allowbreak{}8\allowbreak{}d\allowbreak{}6\allowbreak{}e\allowbreak{}b\allowbreak{}f\allowbreak{}0\allowbreak{}3\allowbreak{}6\allowbreak{}b\allowbreak{}4\allowbreak{}0\allowbreak{}9\allowbreak{}a\allowbreak{}1\allowbreak{}2\allowbreak{}d\allowbreak{}} \\
+SHA-1 &
+\texttt{7\allowbreak{}3\allowbreak{}9\allowbreak{}8\allowbreak{}f\allowbreak{}2\allowbreak{}4\allowbreak{}8\allowbreak{}3\allowbreak{}e\allowbreak{}d\allowbreak{}6\allowbreak{}7\allowbreak{}4\allowbreak{}4\allowbreak{}c\allowbreak{}8\allowbreak{}7\allowbreak{}1\allowbreak{}b\allowbreak{}c\allowbreak{}3\allowbreak{}1\allowbreak{}b\allowbreak{}6\allowbreak{}b\allowbreak{}8\allowbreak{}2\allowbreak{}7\allowbreak{}8\allowbreak{}c\allowbreak{}2\allowbreak{}e\allowbreak{}f\allowbreak{}0\allowbreak{}9\allowbreak{}5\allowbreak{}5\allowbreak{}b\allowbreak{}2\allowbreak{}} \\
+SHA-256 &
+\texttt{9\allowbreak{}3\allowbreak{}1\allowbreak{}1\allowbreak{}5\allowbreak{}3\allowbreak{}3\allowbreak{}7\allowbreak{}f\allowbreak{}3\allowbreak{}a\allowbreak{}a\allowbreak{}a\allowbreak{}3\allowbreak{}d\allowbreak{}4\allowbreak{}8\allowbreak{}d\allowbreak{}8\allowbreak{}b\allowbreak{}d\allowbreak{}1\allowbreak{}4\allowbreak{}3\allowbreak{}6\allowbreak{}6\allowbreak{}d\allowbreak{}4\allowbreak{}f\allowbreak{}2\allowbreak{}5\allowbreak{}7\allowbreak{}3\allowbreak{}0\allowbreak{}c\allowbreak{}3\allowbreak{}d\allowbreak{}1\allowbreak{}b\allowbreak{}c\allowbreak{}8\allowbreak{}1\allowbreak{}e\allowbreak{}5\allowbreak{}2\allowbreak{}0\allowbreak{}3\allowbreak{}5\allowbreak{}6\allowbreak{}5\allowbreak{}0\allowbreak{}4\allowbreak{}c\allowbreak{}e\allowbreak{}b\allowbreak{}2\allowbreak{}4\allowbreak{}9\allowbreak{}8\allowbreak{}e\allowbreak{}e\allowbreak{}e\allowbreak{}d\allowbreak{}e\allowbreak{}} \\
+ssdeep &
+\texttt{9\allowbreak{}6\allowbreak{}:\allowbreak{}u\allowbreak{}n\allowbreak{}2\allowbreak{}U\allowbreak{}M\allowbreak{}r\allowbreak{}o\allowbreak{}j\allowbreak{}/\allowbreak{}N\allowbreak{}I\allowbreak{}v\allowbreak{}Z\allowbreak{}z\allowbreak{}P\allowbreak{}m\allowbreak{}t\allowbreak{}Y\allowbreak{}k\allowbreak{}h\allowbreak{}/\allowbreak{}B\allowbreak{}8\allowbreak{}Q\allowbreak{}d\allowbreak{}m\allowbreak{}0\allowbreak{}+\allowbreak{}D\allowbreak{}L\allowbreak{}l\allowbreak{}8\allowbreak{}6\allowbreak{}e\allowbreak{}r\allowbreak{}S\allowbreak{}8\allowbreak{}j\allowbreak{}q\allowbreak{}T\allowbreak{}m\allowbreak{}s\allowbreak{}p\allowbreak{}j\allowbreak{}V\allowbreak{}G\allowbreak{}F\allowbreak{}J\allowbreak{}x\allowbreak{}G\allowbreak{}E\allowbreak{}9\allowbreak{}m\allowbreak{}i\allowbreak{}2\allowbreak{}F\allowbreak{}F\allowbreak{}h\allowbreak{}f\allowbreak{}C\allowbreak{}7\allowbreak{}t\allowbreak{}C\allowbreak{}m\allowbreak{}:\allowbreak{}K\allowbreak{}M\allowbreak{}8\allowbreak{}d\allowbreak{}G\allowbreak{}O\allowbreak{}B\allowbreak{}q\allowbreak{}0\allowbreak{}8\allowbreak{}l\allowbreak{}e\allowbreak{}W\allowbreak{}8\allowbreak{}j\allowbreak{}M\allowbreak{}j\allowbreak{}V\allowbreak{}G\allowbreak{}F\allowbreak{}J\allowbreak{}x\allowbreak{}T\allowbreak{}E\allowbreak{}i\allowbreak{}m\allowbreak{}F\allowbreak{}h\allowbreak{}k\allowbreak{}e\allowbreak{}e\allowbreak{}} \\
+Tipo (\texttt{file}) &
+\texttt{P\allowbreak{}E\allowbreak{}3\allowbreak{}2\allowbreak{} e\allowbreak{}x\allowbreak{}e\allowbreak{}c\allowbreak{}u\allowbreak{}t\allowbreak{}a\allowbreak{}b\allowbreak{}l\allowbreak{}e\allowbreak{} (\allowbreak{}G\allowbreak{}U\allowbreak{}I\allowbreak{})\allowbreak{} I\allowbreak{}n\allowbreak{}t\allowbreak{}e\allowbreak{}l\allowbreak{} 8\allowbreak{}0\allowbreak{}3\allowbreak{}8\allowbreak{}6\allowbreak{},\allowbreak{} f\allowbreak{}o\allowbreak{}r\allowbreak{} M\allowbreak{}S\allowbreak{} W\allowbreak{}i\allowbreak{}n\allowbreak{}d\allowbreak{}o\allowbreak{}w\allowbreak{}s\allowbreak{},\allowbreak{} 5\allowbreak{} s\allowbreak{}e\allowbreak{}c\allowbreak{}t\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}s\allowbreak{}} \\
+MIME &
+\texttt{a\allowbreak{}p\allowbreak{}p\allowbreak{}l\allowbreak{}i\allowbreak{}c\allowbreak{}a\allowbreak{}t\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}/\allowbreak{}v\allowbreak{}n\allowbreak{}d\allowbreak{}.\allowbreak{}m\allowbreak{}i\allowbreak{}c\allowbreak{}r\allowbreak{}o\allowbreak{}s\allowbreak{}o\allowbreak{}f\allowbreak{}t\allowbreak{}.\allowbreak{}p\allowbreak{}o\allowbreak{}r\allowbreak{}t\allowbreak{}a\allowbreak{}b\allowbreak{}l\allowbreak{}e\allowbreak{}-{}\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}c\allowbreak{}u\allowbreak{}t\allowbreak{}a\allowbreak{}b\allowbreak{}l\allowbreak{}e\allowbreak{}} \\
+TrID (principal) & 39,7\%
+\texttt{W\allowbreak{}i\allowbreak{}n\allowbreak{}3\allowbreak{}2\allowbreak{} E\allowbreak{}x\allowbreak{}e\allowbreak{}c\allowbreak{}u\allowbreak{}t\allowbreak{}a\allowbreak{}b\allowbreak{}l\allowbreak{}e\allowbreak{} M\allowbreak{}S\allowbreak{} V\allowbreak{}i\allowbreak{}s\allowbreak{}u\allowbreak{}a\allowbreak{}l\allowbreak{} C\allowbreak{}+\allowbreak{}+\allowbreak{} (\allowbreak{}g\allowbreak{}e\allowbreak{}n\allowbreak{}e\allowbreak{}r\allowbreak{}i\allowbreak{}c\allowbreak{})\allowbreak{}} \\
+Arquitetura / subsistema &
+\texttt{I\allowbreak{}M\allowbreak{}A\allowbreak{}G\allowbreak{}E\allowbreak{}\_\allowbreak{}F\allowbreak{}I\allowbreak{}L\allowbreak{}E\allowbreak{}\_\allowbreak{}M\allowbreak{}A\allowbreak{}C\allowbreak{}H\allowbreak{}I\allowbreak{}N\allowbreak{}E\allowbreak{}\_\allowbreak{}I\allowbreak{}3\allowbreak{}8\allowbreak{}6\allowbreak{}}
+(PE32) /
+\texttt{I\allowbreak{}M\allowbreak{}A\allowbreak{}G\allowbreak{}E\allowbreak{}\_\allowbreak{}S\allowbreak{}U\allowbreak{}B\allowbreak{}S\allowbreak{}Y\allowbreak{}S\allowbreak{}T\allowbreak{}E\allowbreak{}M\allowbreak{}\_\allowbreak{}W\allowbreak{}I\allowbreak{}N\allowbreak{}D\allowbreak{}O\allowbreak{}W\allowbreak{}S\allowbreak{}\_\allowbreak{}G\allowbreak{}U\allowbreak{}I\allowbreak{}} \\
+Compilador / linker (\texttt{diec}) &
+\texttt{M\allowbreak{}i\allowbreak{}c\allowbreak{}r\allowbreak{}o\allowbreak{}s\allowbreak{}o\allowbreak{}f\allowbreak{}t\allowbreak{} V\allowbreak{}i\allowbreak{}s\allowbreak{}u\allowbreak{}a\allowbreak{}l\allowbreak{} C\allowbreak{}/\allowbreak{}C\allowbreak{}+\allowbreak{}+\allowbreak{} 1\allowbreak{}5\allowbreak{}.\allowbreak{}0\allowbreak{}0\allowbreak{}.\allowbreak{}3\allowbreak{}0\allowbreak{}7\allowbreak{}2\allowbreak{}9\allowbreak{}}
+/
+\texttt{M\allowbreak{}i\allowbreak{}c\allowbreak{}r\allowbreak{}o\allowbreak{}s\allowbreak{}o\allowbreak{}f\allowbreak{}t\allowbreak{} L\allowbreak{}i\allowbreak{}n\allowbreak{}k\allowbreak{}e\allowbreak{}r\allowbreak{} 9\allowbreak{}.\allowbreak{}0\allowbreak{}0\allowbreak{}.\allowbreak{}3\allowbreak{}0\allowbreak{}7\allowbreak{}2\allowbreak{}9\allowbreak{}};
+nenhum packer reconhecido \\
+Carimbo de compilação &
+\texttt{1\allowbreak{}7\allowbreak{}9\allowbreak{}2\allowbreak{}5\allowbreak{}1\allowbreak{}5\allowbreak{}3\allowbreak{}8\allowbreak{}5\allowbreak{}}
+(2026-10-20 16:56:25 UTC) \\
+Entropia do arquivo & 5,442 (nenhuma seção de entropia alta); sem
+overlay \\
+VirusTotal & \textbf{59} maliciosos / 73 motores (12 não detectaram, 2
+tipo não suportado);
+\href{https://www.virustotal.com/gui/file/93115337f3aaa3d48d8bd14366d4f25730c3d1bc81e520356504ceb2498eeede}{permalink} \\
+\end{longtable}
+
+\endgroup
+
+\subsection*{Ambiente de execução}\label{tdm-amostra5:ambiente-de-execução}
+
+\begingroup\small\singlespacing
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.3000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.7000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Campo
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Valor
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Análise estática & Container Docker (REMnux) \\
+Análise dinâmica & microVM Kata Containers, kernel \texttt{6.18.35} \\
+Loader / Wine & \texttt{wine} /
+\texttt{w\allowbreak{}i\allowbreak{}n\allowbreak{}e\allowbreak{}-{}\allowbreak{}1\allowbreak{}0\allowbreak{}.\allowbreak{}0\allowbreak{} (\allowbreak{}D\allowbreak{}e\allowbreak{}b\allowbreak{}i\allowbreak{}a\allowbreak{}n\allowbreak{} 1\allowbreak{}0\allowbreak{}.\allowbreak{}0\allowbreak{}\textasciitilde{}\allowbreak{}r\allowbreak{}e\allowbreak{}p\allowbreak{}a\allowbreak{}c\allowbreak{}k\allowbreak{}-{}\allowbreak{}6\allowbreak{})\allowbreak{}} \\
+Tempo concedido × decorrido & 300 s × 300,86 s \\
+Código de saída & \texttt{0} \\
+\texttt{t\allowbreak{}i\allowbreak{}m\allowbreak{}e\allowbreak{}d\allowbreak{}\_\allowbreak{}o\allowbreak{}u\allowbreak{}t\allowbreak{}}
+/
+\texttt{i\allowbreak{}n\allowbreak{}t\allowbreak{}e\allowbreak{}r\allowbreak{}r\allowbreak{}u\allowbreak{}p\allowbreak{}t\allowbreak{}e\allowbreak{}d\allowbreak{}}
+& \texttt{true} /
+\texttt{p\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}e\allowbreak{}s\allowbreak{}\_\allowbreak{}s\allowbreak{}t\allowbreak{}a\allowbreak{}r\allowbreak{}t\allowbreak{}e\allowbreak{}d\allowbreak{}\_\allowbreak{}b\allowbreak{}y\allowbreak{}\_\allowbreak{}s\allowbreak{}a\allowbreak{}m\allowbreak{}p\allowbreak{}l\allowbreak{}e\allowbreak{}} \\
+Rede & Isolada, sinkhole com INetSim, sem acesso à internet \\
+\end{longtable}
+
+\endgroup
+
+\subsection*{Artefatos}\label{tdm-amostra5:artefatos}
+
+\begingroup\small\singlespacing
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.5500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Artefato
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Caminho
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Tamanho
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Traço de chamadas &
+\texttt{/\allowbreak{}h\allowbreak{}o\allowbreak{}m\allowbreak{}e\allowbreak{}/\allowbreak{}k\allowbreak{}v\allowbreak{}o\allowbreak{}t\allowbreak{}h\allowbreak{}e\allowbreak{}/\allowbreak{}t\allowbreak{}d\allowbreak{}m\allowbreak{}-{}\allowbreak{}a\allowbreak{}n\allowbreak{}a\allowbreak{}l\allowbreak{}i\allowbreak{}s\allowbreak{}e\allowbreak{}s\allowbreak{}/\allowbreak{}8\allowbreak{}0\allowbreak{}6\allowbreak{}e\allowbreak{}e\allowbreak{}3\allowbreak{}b\allowbreak{}1\allowbreak{}-{}\allowbreak{}0\allowbreak{}e\allowbreak{}6\allowbreak{}b\allowbreak{}-{}\allowbreak{}4\allowbreak{}2\allowbreak{}d\allowbreak{}b\allowbreak{}-{}\allowbreak{}9\allowbreak{}d\allowbreak{}7\allowbreak{}6\allowbreak{}-{}\allowbreak{}c\allowbreak{}9\allowbreak{}d\allowbreak{}8\allowbreak{}1\allowbreak{}b\allowbreak{}4\allowbreak{}7\allowbreak{}9\allowbreak{}7\allowbreak{}3\allowbreak{}4\allowbreak{}/\allowbreak{}a\allowbreak{}m\allowbreak{}o\allowbreak{}s\allowbreak{}t\allowbreak{}r\allowbreak{}a\allowbreak{}5\allowbreak{}-{}\allowbreak{}c\allowbreak{}h\allowbreak{}a\allowbreak{}m\allowbreak{}a\allowbreak{}d\allowbreak{}a\allowbreak{}s\allowbreak{}.\allowbreak{}l\allowbreak{}o\allowbreak{}g\allowbreak{}}
+& 131174322 bytes (1.464.606 chamadas) \\
+Captura de pacotes &
+\texttt{/\allowbreak{}h\allowbreak{}o\allowbreak{}m\allowbreak{}e\allowbreak{}/\allowbreak{}k\allowbreak{}v\allowbreak{}o\allowbreak{}t\allowbreak{}h\allowbreak{}e\allowbreak{}/\allowbreak{}t\allowbreak{}d\allowbreak{}m\allowbreak{}-{}\allowbreak{}a\allowbreak{}n\allowbreak{}a\allowbreak{}l\allowbreak{}i\allowbreak{}s\allowbreak{}e\allowbreak{}s\allowbreak{}/\allowbreak{}8\allowbreak{}0\allowbreak{}6\allowbreak{}e\allowbreak{}e\allowbreak{}3\allowbreak{}b\allowbreak{}1\allowbreak{}-{}\allowbreak{}0\allowbreak{}e\allowbreak{}6\allowbreak{}b\allowbreak{}-{}\allowbreak{}4\allowbreak{}2\allowbreak{}d\allowbreak{}b\allowbreak{}-{}\allowbreak{}9\allowbreak{}d\allowbreak{}7\allowbreak{}6\allowbreak{}-{}\allowbreak{}c\allowbreak{}9\allowbreak{}d\allowbreak{}8\allowbreak{}1\allowbreak{}b\allowbreak{}4\allowbreak{}7\allowbreak{}9\allowbreak{}7\allowbreak{}3\allowbreak{}4\allowbreak{}/\allowbreak{}a\allowbreak{}m\allowbreak{}o\allowbreak{}s\allowbreak{}t\allowbreak{}r\allowbreak{}a\allowbreak{}5\allowbreak{}-{}\allowbreak{}c\allowbreak{}a\allowbreak{}p\allowbreak{}t\allowbreak{}u\allowbreak{}r\allowbreak{}a\allowbreak{}.\allowbreak{}p\allowbreak{}c\allowbreak{}a\allowbreak{}p\allowbreak{}}
+& 31325 bytes (36 pacotes) \\
+\end{longtable}
+
+\endgroup
+
+\section*{2. Funcionalidades da Amostra}\label{tdm-amostra5:2-funcionalidades-da-amostra}
+
+\subsection*{Visão geral}\label{tdm-amostra5:visão-geral}
+
+A amostra é um \emph{downloader} pequeno (10,7 KB, sem empacotamento)
+que roda no processo
+\texttt{[\allowbreak{}0\allowbreak{}0\allowbreak{}2\allowbreak{}0\allowbreak{}:\allowbreak{}0\allowbreak{}0\allowbreak{}2\allowbreak{}4\allowbreak{}]\allowbreak{}}.
+Ela começa com uma pausa de 2 s e então percorre a lista de processos
+procurando
+\texttt{s\allowbreak{}y\allowbreak{}s\allowbreak{}b\allowbreak{}l\allowbreak{}v\allowbreak{}c\allowbreak{}r\allowbreak{}r\allowbreak{}s\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}.
+Como não o encontra, baixa por HTTP, de um IP gravado no binário, o
+arquivo
+\texttt{s\allowbreak{}u\allowbreak{}c\allowbreak{}k\allowbreak{}d\allowbreak{}i\allowbreak{}c\allowbreak{}k\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}},
+grava-o em \texttt{\%TEMP\%} com nome numérico aleatório, apaga o
+\emph{stream}
+\texttt{Z\allowbreak{}o\allowbreak{}n\allowbreak{}e\allowbreak{}.\allowbreak{}I\allowbreak{}d\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{}i\allowbreak{}f\allowbreak{}i\allowbreak{}e\allowbreak{}r\allowbreak{}}
+e o executa. Em seguida cria o arquivo-marcador
+\texttt{\%\allowbreak{}A\allowbreak{}P\allowbreak{}P\allowbreak{}D\allowbreak{}A\allowbreak{}T\allowbreak{}A\allowbreak{}\%\allowbreak{}\textbackslash{}\allowbreak{}d\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}.\allowbreak{}t\allowbreak{}x\allowbreak{}t\allowbreak{}},
+verifica se existe
+\texttt{C\allowbreak{}:\allowbreak{}\textbackslash{}\allowbreak{}P\allowbreak{}r\allowbreak{}o\allowbreak{}g\allowbreak{}r\allowbreak{}a\allowbreak{}m\allowbreak{} F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}s\allowbreak{} (\allowbreak{}x\allowbreak{}8\allowbreak{}6\allowbreak{})\allowbreak{}},
+consulta a versão do sistema
+(\texttt{R\allowbreak{}t\allowbreak{}l\allowbreak{}G\allowbreak{}e\allowbreak{}t\allowbreak{}V\allowbreak{}e\allowbreak{}r\allowbreak{}s\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}})
+e repete o ciclo com \texttt{xmr.exe}. O processo encerra com
+\texttt{E\allowbreak{}x\allowbreak{}i\allowbreak{}t\allowbreak{}P\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}(\allowbreak{}0\allowbreak{})\allowbreak{}}
+às 15:05:04.942, cerca de 9 s depois de iniciar. A execução só chegou ao
+tempo limite porque os dois executáveis que ela lançou ficaram abertos:
+são o binário falso do INetSim, que mostra uma caixa de mensagem e
+espera um usuário.
+
+\subsection*{2.1 Descarga e execução de payloads (Ingress Tool Transfer)}\label{tdm-amostra5:21-descarga-e-execução-de-payloads-ingress-tool-transfer}
+
+Observada. A amostra abre uma sessão WinINet com um User-Agent de Chrome
+falsificado, pede a URL, lê a resposta em blocos de 0xFFF bytes
+(\texttt{I\allowbreak{}n\allowbreak{}t\allowbreak{}e\allowbreak{}r\allowbreak{}n\allowbreak{}e\allowbreak{}t\allowbreak{}R\allowbreak{}e\allowbreak{}a\allowbreak{}d\allowbreak{}F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}})
+e grava cada bloco num arquivo
+\texttt{\%\allowbreak{}T\allowbreak{}E\allowbreak{}M\allowbreak{}P\allowbreak{}\%\allowbreak{}\textbackslash{}\allowbreak{}\textless{}\allowbreak{}n\allowbreak{}1\allowbreak{}\textgreater{}\allowbreak{}\textless{}\allowbreak{}n\allowbreak{}2\allowbreak{}\textgreater{}\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}.
+O nome sai do formato
+\texttt{\%\allowbreak{}s\allowbreak{}\textbackslash{}\allowbreak{}\%\allowbreak{}d\allowbreak{}\%\allowbreak{}d\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+preenchido com dois valores de \texttt{rand()}, e a semente é
+\texttt{s\allowbreak{}r\allowbreak{}a\allowbreak{}n\allowbreak{}d\allowbreak{}(\allowbreak{}G\allowbreak{}e\allowbreak{}t\allowbreak{}T\allowbreak{}i\allowbreak{}c\allowbreak{}k\allowbreak{}C\allowbreak{}o\allowbreak{}u\allowbreak{}n\allowbreak{}t\allowbreak{}(\allowbreak{})\allowbreak{})\allowbreak{}}.
+Depois a amostra executa o arquivo com
+\texttt{C\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}P\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}W\allowbreak{}}.
+Foram baixados e executados dois arquivos. O que o sinkhole devolveu foi
+o executável falso do INetSim
+(\texttt{s\allowbreak{}a\allowbreak{}m\allowbreak{}p\allowbreak{}l\allowbreak{}e\allowbreak{}\_\allowbreak{}g\allowbreak{}u\allowbreak{}i\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}),
+e não o payload real.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Evidência (dinâmica, traço,
+  \texttt{[\allowbreak{}0\allowbreak{}0\allowbreak{}2\allowbreak{}0\allowbreak{}:\allowbreak{}0\allowbreak{}0\allowbreak{}2\allowbreak{}4\allowbreak{}]\allowbreak{}}):}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    linha 44046, 15:04:58.088:
+    \texttt{w\allowbreak{}i\allowbreak{}n\allowbreak{}i\allowbreak{}n\allowbreak{}e\allowbreak{}t\allowbreak{}.\allowbreak{}I\allowbreak{}n\allowbreak{}t\allowbreak{}e\allowbreak{}r\allowbreak{}n\allowbreak{}e\allowbreak{}t\allowbreak{}O\allowbreak{}p\allowbreak{}e\allowbreak{}n\allowbreak{}W\allowbreak{}(\allowbreak{}.\allowbreak{}.\allowbreak{}.\allowbreak{} L\allowbreak{}\textquotedbl{}\allowbreak{}M\allowbreak{}o\allowbreak{}z\allowbreak{}i\allowbreak{}l\allowbreak{}l\allowbreak{}a\allowbreak{}/\allowbreak{}5\allowbreak{}.\allowbreak{}0\allowbreak{} (\allowbreak{}W\allowbreak{}i\allowbreak{}n\allowbreak{}d\allowbreak{}o\allowbreak{}w\allowbreak{}s\allowbreak{} N\allowbreak{}T\allowbreak{} 1\allowbreak{}0\allowbreak{}.\allowbreak{}0\allowbreak{};\allowbreak{} W\allowbreak{}i\allowbreak{}n\allowbreak{}6\allowbreak{}4\allowbreak{};\allowbreak{} x\allowbreak{}6\allowbreak{}4\allowbreak{})\allowbreak{} A\allowbreak{}p\allowbreak{}p\allowbreak{}l\allowbreak{}e\allowbreak{}W\allowbreak{}e\allowbreak{}b\allowbreak{}K\allowbreak{}i\allowbreak{}t\allowbreak{}/\allowbreak{}5\allowbreak{}3\allowbreak{}7\allowbreak{}.\allowbreak{}3\allowbreak{}6\allowbreak{} (\allowbreak{}K\allowbreak{}H\allowbreak{}T\allowbreak{}M\allowbreak{}L\allowbreak{},\allowbreak{} l\allowbreak{}i\allowbreak{}k\allowbreak{}e\allowbreak{} G\allowbreak{}e\allowbreak{}c\allowbreak{}k\allowbreak{}o\allowbreak{})\allowbreak{} C\allowbreak{}h\allowbreak{}r\allowbreak{}o\allowbreak{}m\allowbreak{}e\allowbreak{}/\allowbreak{}1\allowbreak{}2\allowbreak{}8\allowbreak{}.\allowbreak{}0\allowbreak{}.\allowbreak{}0\allowbreak{}.\allowbreak{}0\allowbreak{} S\allowbreak{}a\allowbreak{}f\allowbreak{}a\allowbreak{}r\allowbreak{}i\allowbreak{}/\allowbreak{}5\allowbreak{}3\allowbreak{}7\allowbreak{}.\allowbreak{}3\allowbreak{}6\allowbreak{}\textquotedbl{}\allowbreak{} .\allowbreak{}.\allowbreak{}.\allowbreak{})\allowbreak{}}
+  \item
+    linha 44619, 15:04:58.106:
+    \texttt{w\allowbreak{}i\allowbreak{}n\allowbreak{}i\allowbreak{}n\allowbreak{}e\allowbreak{}t\allowbreak{}.\allowbreak{}I\allowbreak{}n\allowbreak{}t\allowbreak{}e\allowbreak{}r\allowbreak{}n\allowbreak{}e\allowbreak{}t\allowbreak{}O\allowbreak{}p\allowbreak{}e\allowbreak{}n\allowbreak{}U\allowbreak{}r\allowbreak{}l\allowbreak{}W\allowbreak{}(\allowbreak{}.\allowbreak{}.\allowbreak{}.\allowbreak{},\allowbreak{} L\allowbreak{}\textquotedbl{}\allowbreak{}h\allowbreak{}x\allowbreak{}x\allowbreak{}p\allowbreak{}:\allowbreak{}/\allowbreak{}/\allowbreak{}1\allowbreak{}7\allowbreak{}8\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}6\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}5\allowbreak{}4\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}0\allowbreak{}9\allowbreak{}/\allowbreak{}s\allowbreak{}u\allowbreak{}c\allowbreak{}k\allowbreak{}d\allowbreak{}i\allowbreak{}c\allowbreak{}k\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}\textquotedbl{}\allowbreak{},\allowbreak{} .\allowbreak{}.\allowbreak{}.\allowbreak{})\allowbreak{}}
+  \item
+    linha 48095, 15:04:58.278:
+    \texttt{C\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}W\allowbreak{}(\allowbreak{}L\allowbreak{}\textquotedbl{}\allowbreak{}C\allowbreak{}:\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}u\allowbreak{}s\allowbreak{}e\allowbreak{}r\allowbreak{}s\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}r\allowbreak{}o\allowbreak{}o\allowbreak{}t\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}A\allowbreak{}p\allowbreak{}p\allowbreak{}D\allowbreak{}a\allowbreak{}t\allowbreak{}a\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}L\allowbreak{}o\allowbreak{}c\allowbreak{}a\allowbreak{}l\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}T\allowbreak{}e\allowbreak{}m\allowbreak{}p\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}4\allowbreak{}0\allowbreak{}2\allowbreak{}7\allowbreak{}5\allowbreak{}3\allowbreak{}9\allowbreak{}0\allowbreak{}7\allowbreak{}7\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}\textquotedbl{}\allowbreak{},\allowbreak{} 4\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{} .\allowbreak{}.\allowbreak{}.\allowbreak{})\allowbreak{}},
+    seguida de pares
+    \texttt{I\allowbreak{}n\allowbreak{}t\allowbreak{}e\allowbreak{}r\allowbreak{}n\allowbreak{}e\allowbreak{}t\allowbreak{}R\allowbreak{}e\allowbreak{}a\allowbreak{}d\allowbreak{}F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}}/\texttt{W\allowbreak{}r\allowbreak{}i\allowbreak{}t\allowbreak{}e\allowbreak{}F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}}
+    (linhas 48101--48310)
+  \item
+    linha 48322, 15:04:59.279:
+    \texttt{C\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}P\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}W\allowbreak{}(\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{},\allowbreak{} L\allowbreak{}\textquotedbl{}\allowbreak{}C\allowbreak{}:\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}u\allowbreak{}s\allowbreak{}e\allowbreak{}r\allowbreak{}s\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}r\allowbreak{}o\allowbreak{}o\allowbreak{}t\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}A\allowbreak{}p\allowbreak{}p\allowbreak{}D\allowbreak{}a\allowbreak{}t\allowbreak{}a\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}L\allowbreak{}o\allowbreak{}c\allowbreak{}a\allowbreak{}l\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}T\allowbreak{}e\allowbreak{}m\allowbreak{}p\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}4\allowbreak{}0\allowbreak{}2\allowbreak{}7\allowbreak{}5\allowbreak{}3\allowbreak{}9\allowbreak{}0\allowbreak{}7\allowbreak{}7\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}\textquotedbl{}\allowbreak{},\allowbreak{} .\allowbreak{}.\allowbreak{}.\allowbreak{})\allowbreak{}}
+  \item
+    linhas 95214 / 105236 / 132103 (15:05:01.420
+    \ensuremath{\rightarrow} 15:05:02.884): o mesmo ciclo com
+    \texttt{h\allowbreak{}x\allowbreak{}x\allowbreak{}p\allowbreak{}:\allowbreak{}/\allowbreak{}/\allowbreak{}1\allowbreak{}7\allowbreak{}8\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}6\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}5\allowbreak{}4\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}0\allowbreak{}9\allowbreak{}/\allowbreak{}x\allowbreak{}m\allowbreak{}r\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+    \ensuremath{\rightarrow}
+    \texttt{.\allowbreak{}.\allowbreak{}.\allowbreak{}\textbackslash{}\allowbreak{}T\allowbreak{}e\allowbreak{}m\allowbreak{}p\allowbreak{}\textbackslash{}\allowbreak{}1\allowbreak{}5\allowbreak{}7\allowbreak{}0\allowbreak{}6\allowbreak{}1\allowbreak{}7\allowbreak{}0\allowbreak{}0\allowbreak{}4\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+    \ensuremath{\rightarrow}
+    \texttt{C\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}P\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}W\allowbreak{}}
+  \item
+    linhas 44039--44045 e 93512--93534:
+    \texttt{G\allowbreak{}e\allowbreak{}t\allowbreak{}T\allowbreak{}i\allowbreak{}c\allowbreak{}k\allowbreak{}C\allowbreak{}o\allowbreak{}u\allowbreak{}n\allowbreak{}t\allowbreak{}(\allowbreak{})\allowbreak{}}
+    \ensuremath{\rightarrow}
+    \texttt{m\allowbreak{}s\allowbreak{}v\allowbreak{}c\allowbreak{}r\allowbreak{}9\allowbreak{}0\allowbreak{}.\allowbreak{}s\allowbreak{}r\allowbreak{}a\allowbreak{}n\allowbreak{}d\allowbreak{}(\allowbreak{}.\allowbreak{}.\allowbreak{}.\allowbreak{})\allowbreak{}}
+    \ensuremath{\rightarrow}
+    \texttt{m\allowbreak{}s\allowbreak{}v\allowbreak{}c\allowbreak{}r\allowbreak{}9\allowbreak{}0\allowbreak{}.\allowbreak{}r\allowbreak{}a\allowbreak{}n\allowbreak{}d\allowbreak{}(\allowbreak{})\allowbreak{}}
+    ×2
+  \end{itemize}
+\item
+  \textbf{Evidência (dinâmica, outras fontes):}
+  \texttt{f\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}s\allowbreak{}.\allowbreak{}c\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}d\allowbreak{}}
+  contém
+  \texttt{C\allowbreak{}:\allowbreak{}\textbackslash{}\allowbreak{}u\allowbreak{}s\allowbreak{}e\allowbreak{}r\allowbreak{}s\allowbreak{}\textbackslash{}\allowbreak{}r\allowbreak{}o\allowbreak{}o\allowbreak{}t\allowbreak{}\textbackslash{}\allowbreak{}A\allowbreak{}p\allowbreak{}p\allowbreak{}D\allowbreak{}a\allowbreak{}t\allowbreak{}a\allowbreak{}\textbackslash{}\allowbreak{}L\allowbreak{}o\allowbreak{}c\allowbreak{}a\allowbreak{}l\allowbreak{}\textbackslash{}\allowbreak{}T\allowbreak{}e\allowbreak{}m\allowbreak{}p\allowbreak{}\textbackslash{}\allowbreak{}4\allowbreak{}0\allowbreak{}2\allowbreak{}7\allowbreak{}5\allowbreak{}3\allowbreak{}9\allowbreak{}0\allowbreak{}7\allowbreak{}7\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+  e
+  \texttt{.\allowbreak{}.\allowbreak{}.\allowbreak{}\textbackslash{}\allowbreak{}T\allowbreak{}e\allowbreak{}m\allowbreak{}p\allowbreak{}\textbackslash{}\allowbreak{}1\allowbreak{}5\allowbreak{}7\allowbreak{}0\allowbreak{}6\allowbreak{}1\allowbreak{}7\allowbreak{}0\allowbreak{}0\allowbreak{}4\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}.
+  \texttt{n\allowbreak{}e\allowbreak{}t\allowbreak{}w\allowbreak{}o\allowbreak{}r\allowbreak{}k\allowbreak{}.\allowbreak{}s\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}s\allowbreak{}}
+  traz
+  \texttt{G\allowbreak{}E\allowbreak{}T\allowbreak{} /\allowbreak{}s\allowbreak{}u\allowbreak{}c\allowbreak{}k\allowbreak{}d\allowbreak{}i\allowbreak{}c\allowbreak{}k\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+  e
+  \texttt{G\allowbreak{}E\allowbreak{}T\allowbreak{} /\allowbreak{}x\allowbreak{}m\allowbreak{}r\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+  com
+  \texttt{H\allowbreak{}o\allowbreak{}s\allowbreak{}t\allowbreak{}:\allowbreak{} 1\allowbreak{}7\allowbreak{}8\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}6\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}5\allowbreak{}4\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}0\allowbreak{}9\allowbreak{}},
+  e o INetSim respondeu com
+  \texttt{/\allowbreak{}v\allowbreak{}a\allowbreak{}r\allowbreak{}/\allowbreak{}l\allowbreak{}i\allowbreak{}b\allowbreak{}/\allowbreak{}i\allowbreak{}n\allowbreak{}e\allowbreak{}t\allowbreak{}s\allowbreak{}i\allowbreak{}m\allowbreak{}/\allowbreak{}h\allowbreak{}t\allowbreak{}t\allowbreak{}p\allowbreak{}/\allowbreak{}f\allowbreak{}a\allowbreak{}k\allowbreak{}e\allowbreak{}f\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}s\allowbreak{}/\allowbreak{}s\allowbreak{}a\allowbreak{}m\allowbreak{}p\allowbreak{}l\allowbreak{}e\allowbreak{}\_\allowbreak{}g\allowbreak{}u\allowbreak{}i\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}.
+  Na captura
+  (\texttt{t\allowbreak{}c\allowbreak{}p\allowbreak{}d\allowbreak{}u\allowbreak{}m\allowbreak{}p\allowbreak{} -{}\allowbreak{}n\allowbreak{}n\allowbreak{} -{}\allowbreak{}t\allowbreak{}t\allowbreak{}t\allowbreak{}t\allowbreak{} -{}\allowbreak{}r\allowbreak{} .\allowbreak{}.\allowbreak{}.\allowbreak{} \textquotesingle{}\allowbreak{}t\allowbreak{}c\allowbreak{}p\allowbreak{}[\allowbreak{}t\allowbreak{}c\allowbreak{}p\allowbreak{}f\allowbreak{}l\allowbreak{}a\allowbreak{}g\allowbreak{}s\allowbreak{}]\allowbreak{} \&\allowbreak{} t\allowbreak{}c\allowbreak{}p\allowbreak{}-{}\allowbreak{}s\allowbreak{}y\allowbreak{}n\allowbreak{} !\allowbreak{}=\allowbreak{} 0\allowbreak{} o\allowbreak{}r\allowbreak{} p\allowbreak{}o\allowbreak{}r\allowbreak{}t\allowbreak{} 5\allowbreak{}3\allowbreak{}\textquotesingle{}\allowbreak{}})
+  há SYN para
+  \texttt{1\allowbreak{}7\allowbreak{}8\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}6\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}5\allowbreak{}4\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}0\allowbreak{}9\allowbreak{}:\allowbreak{}8\allowbreak{}0\allowbreak{}}
+  às 15:04:58.289 e às 15:05:01.772, e nenhuma consulta DNS: o IP vem
+  direto do binário.
+\item
+  \textbf{Evidência (estática):} as importações
+  \texttt{I\allowbreak{}n\allowbreak{}t\allowbreak{}e\allowbreak{}r\allowbreak{}n\allowbreak{}e\allowbreak{}t\allowbreak{}O\allowbreak{}p\allowbreak{}e\allowbreak{}n\allowbreak{}W\allowbreak{}},
+  \texttt{I\allowbreak{}n\allowbreak{}t\allowbreak{}e\allowbreak{}r\allowbreak{}n\allowbreak{}e\allowbreak{}t\allowbreak{}O\allowbreak{}p\allowbreak{}e\allowbreak{}n\allowbreak{}U\allowbreak{}r\allowbreak{}l\allowbreak{}W\allowbreak{}},
+  \texttt{I\allowbreak{}n\allowbreak{}t\allowbreak{}e\allowbreak{}r\allowbreak{}n\allowbreak{}e\allowbreak{}t\allowbreak{}R\allowbreak{}e\allowbreak{}a\allowbreak{}d\allowbreak{}F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}},
+  \texttt{C\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}W\allowbreak{}},
+  \texttt{W\allowbreak{}r\allowbreak{}i\allowbreak{}t\allowbreak{}e\allowbreak{}F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}},
+  \texttt{C\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}P\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}W\allowbreak{}},
+  \texttt{U\allowbreak{}R\allowbreak{}L\allowbreak{}D\allowbreak{}o\allowbreak{}w\allowbreak{}n\allowbreak{}l\allowbreak{}o\allowbreak{}a\allowbreak{}d\allowbreak{}T\allowbreak{}o\allowbreak{}F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}W\allowbreak{}}
+  e
+  \texttt{S\allowbreak{}h\allowbreak{}e\allowbreak{}l\allowbreak{}l\allowbreak{}E\allowbreak{}x\allowbreak{}e\allowbreak{}c\allowbreak{}u\allowbreak{}t\allowbreak{}e\allowbreak{}W\allowbreak{}}
+  (\texttt{p\allowbreak{}e\allowbreak{}\_\allowbreak{}s\allowbreak{}t\allowbreak{}r\allowbreak{}u\allowbreak{}c\allowbreak{}t\allowbreak{}u\allowbreak{}r\allowbreak{}e\allowbreak{}.\allowbreak{}i\allowbreak{}m\allowbreak{}p\allowbreak{}o\allowbreak{}r\allowbreak{}t\allowbreak{}s\allowbreak{}}).
+  O CAPA aponta
+  \texttt{d\allowbreak{}o\allowbreak{}w\allowbreak{}n\allowbreak{}l\allowbreak{}o\allowbreak{}a\allowbreak{}d\allowbreak{} a\allowbreak{}n\allowbreak{}d\allowbreak{} w\allowbreak{}r\allowbreak{}i\allowbreak{}t\allowbreak{}e\allowbreak{} a\allowbreak{} f\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}}
+  (T1105),
+  \texttt{d\allowbreak{}o\allowbreak{}w\allowbreak{}n\allowbreak{}l\allowbreak{}o\allowbreak{}a\allowbreak{}d\allowbreak{} U\allowbreak{}R\allowbreak{}L\allowbreak{}},
+  \texttt{c\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{} p\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{} o\allowbreak{}n\allowbreak{} W\allowbreak{}i\allowbreak{}n\allowbreak{}d\allowbreak{}o\allowbreak{}w\allowbreak{}s\allowbreak{}}
+  e
+  \texttt{r\allowbreak{}e\allowbreak{}f\allowbreak{}e\allowbreak{}r\allowbreak{}e\allowbreak{}n\allowbreak{}c\allowbreak{}e\allowbreak{} H\allowbreak{}T\allowbreak{}T\allowbreak{}P\allowbreak{} U\allowbreak{}s\allowbreak{}e\allowbreak{}r\allowbreak{}-{}\allowbreak{}A\allowbreak{}g\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{} s\allowbreak{}t\allowbreak{}r\allowbreak{}i\allowbreak{}n\allowbreak{}g\allowbreak{}}.
+  O YARA casou
+  \texttt{n\allowbreak{}e\allowbreak{}t\allowbreak{}w\allowbreak{}o\allowbreak{}r\allowbreak{}k\allowbreak{}\_\allowbreak{}d\allowbreak{}r\allowbreak{}o\allowbreak{}p\allowbreak{}p\allowbreak{}e\allowbreak{}r\allowbreak{}},
+  \texttt{S\allowbreak{}t\allowbreak{}r\allowbreak{}\_\allowbreak{}W\allowbreak{}i\allowbreak{}n\allowbreak{}3\allowbreak{}2\allowbreak{}\_\allowbreak{}I\allowbreak{}n\allowbreak{}t\allowbreak{}e\allowbreak{}r\allowbreak{}n\allowbreak{}e\allowbreak{}t\allowbreak{}\_\allowbreak{}A\allowbreak{}P\allowbreak{}I\allowbreak{}}
+  e
+  \texttt{S\allowbreak{}t\allowbreak{}r\allowbreak{}\_\allowbreak{}W\allowbreak{}i\allowbreak{}n\allowbreak{}3\allowbreak{}2\allowbreak{}\_\allowbreak{}W\allowbreak{}i\allowbreak{}n\allowbreak{}i\allowbreak{}n\allowbreak{}e\allowbreak{}t\allowbreak{}\_\allowbreak{}L\allowbreak{}i\allowbreak{}b\allowbreak{}r\allowbreak{}a\allowbreak{}r\allowbreak{}y\allowbreak{}}.
+  As cadeias UTF-16LE nos offsets 5432--5560 são as três URLs.
+\item
+  \textbf{Prevista, não observada:} a URL
+  \texttt{h\allowbreak{}x\allowbreak{}x\allowbreak{}p\allowbreak{}:\allowbreak{}/\allowbreak{}/\allowbreak{}1\allowbreak{}7\allowbreak{}8\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}6\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}5\allowbreak{}4\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}0\allowbreak{}9\allowbreak{}/\allowbreak{}x\allowbreak{}m\allowbreak{}r\allowbreak{}g\allowbreak{}e\allowbreak{}t\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+  está no binário
+  (\texttt{s\allowbreak{}t\allowbreak{}r\allowbreak{}i\allowbreak{}n\allowbreak{}g\allowbreak{}\_\allowbreak{}c\allowbreak{}a\allowbreak{}n\allowbreak{}d\allowbreak{}i\allowbreak{}d\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}s\allowbreak{}.\allowbreak{}u\allowbreak{}r\allowbreak{}l\allowbreak{}\_\allowbreak{}c\allowbreak{}a\allowbreak{}n\allowbreak{}d\allowbreak{}i\allowbreak{}d\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}s\allowbreak{}}),
+  mas não foi pedida nesta execução. Também não houve chamada a
+  \texttt{U\allowbreak{}R\allowbreak{}L\allowbreak{}D\allowbreak{}o\allowbreak{}w\allowbreak{}n\allowbreak{}l\allowbreak{}o\allowbreak{}a\allowbreak{}d\allowbreak{}T\allowbreak{}o\allowbreak{}F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}W\allowbreak{}}
+  nem a
+  \texttt{S\allowbreak{}h\allowbreak{}e\allowbreak{}l\allowbreak{}l\allowbreak{}E\allowbreak{}x\allowbreak{}e\allowbreak{}c\allowbreak{}u\allowbreak{}t\allowbreak{}e\allowbreak{}W\allowbreak{}},
+  embora as duas sejam importadas. Pela minha leitura (não observado),
+  há um caminho alternativo de download que depende de uma condição do
+  ambiente (ver 2.4).
+\item
+  \textbf{Confiança:} Alta.
+\item
+  \textbf{ATT\&CK:} T1105 Ingress Tool Transfer (CAPA); T1204/T1106
+  Native API para a execução via
+  \texttt{C\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}P\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}W\allowbreak{}}
+  (inferência minha).
+\end{itemize}
+
+\subsection*{2.2 Remoção do Mark-of-the-Web}\label{tdm-amostra5:22-remoção-do-mark-of-the-web}
+
+Observada. Logo depois de gravar cada payload, a amostra apaga o ADS
+\texttt{:\allowbreak{}Z\allowbreak{}o\allowbreak{}n\allowbreak{}e\allowbreak{}.\allowbreak{}I\allowbreak{}d\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{}i\allowbreak{}f\allowbreak{}i\allowbreak{}e\allowbreak{}r\allowbreak{}}
+do arquivo, o que impede o aviso do SmartScreen/Attachment Manager ao
+executá-lo.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Evidência (dinâmica):} linha 48313, 15:04:58.289:
+  \texttt{K\allowbreak{}E\allowbreak{}R\allowbreak{}N\allowbreak{}E\allowbreak{}L\allowbreak{}3\allowbreak{}2\allowbreak{}.\allowbreak{}D\allowbreak{}e\allowbreak{}l\allowbreak{}e\allowbreak{}t\allowbreak{}e\allowbreak{}F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}W\allowbreak{}(\allowbreak{}L\allowbreak{}\textquotedbl{}\allowbreak{}C\allowbreak{}:\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}u\allowbreak{}s\allowbreak{}e\allowbreak{}r\allowbreak{}s\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}r\allowbreak{}o\allowbreak{}o\allowbreak{}t\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}A\allowbreak{}p\allowbreak{}p\allowbreak{}D\allowbreak{}a\allowbreak{}t\allowbreak{}a\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}L\allowbreak{}o\allowbreak{}c\allowbreak{}a\allowbreak{}l\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}T\allowbreak{}e\allowbreak{}m\allowbreak{}p\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}4\allowbreak{}0\allowbreak{}2\allowbreak{}7\allowbreak{}5\allowbreak{}3\allowbreak{}9\allowbreak{}0\allowbreak{}7\allowbreak{}7\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}:\allowbreak{}Z\allowbreak{}o\allowbreak{}n\allowbreak{}e\allowbreak{}.\allowbreak{}I\allowbreak{}d\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{}i\allowbreak{}f\allowbreak{}i\allowbreak{}e\allowbreak{}r\allowbreak{}\textquotedbl{}\allowbreak{})\allowbreak{}}.
+  Linha 106004, 15:05:01.886: o mesmo para
+  \texttt{1\allowbreak{}5\allowbreak{}7\allowbreak{}0\allowbreak{}6\allowbreak{}1\allowbreak{}7\allowbreak{}0\allowbreak{}0\allowbreak{}4\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}:\allowbreak{}Z\allowbreak{}o\allowbreak{}n\allowbreak{}e\allowbreak{}.\allowbreak{}I\allowbreak{}d\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{}i\allowbreak{}f\allowbreak{}i\allowbreak{}e\allowbreak{}r\allowbreak{}}.
+\item
+  \textbf{Evidência (estática):} a cadeia
+  \texttt{\%\allowbreak{}s\allowbreak{}:\allowbreak{}Z\allowbreak{}o\allowbreak{}n\allowbreak{}e\allowbreak{}.\allowbreak{}I\allowbreak{}d\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{}i\allowbreak{}f\allowbreak{}i\allowbreak{}e\allowbreak{}r\allowbreak{}}
+  (UTF-16LE, offset 4940), a importação
+  \texttt{D\allowbreak{}e\allowbreak{}l\allowbreak{}e\allowbreak{}t\allowbreak{}e\allowbreak{}F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}W\allowbreak{}}
+  e o CAPA
+  \texttt{b\allowbreak{}y\allowbreak{}p\allowbreak{}a\allowbreak{}s\allowbreak{}s\allowbreak{} M\allowbreak{}a\allowbreak{}r\allowbreak{}k\allowbreak{} o\allowbreak{}f\allowbreak{} t\allowbreak{}h\allowbreak{}e\allowbreak{} W\allowbreak{}e\allowbreak{}b\allowbreak{}}
+  (T1553.005).
+\item
+  \textbf{Confiança:} Alta.
+\item
+  \textbf{ATT\&CK:} T1553.005 Subvert Trust Controls: Mark-of-the-Web
+  Bypass (CAPA).
+\end{itemize}
+
+\subsection*{2.3 Descoberta de processos (checagem de instância)}\label{tdm-amostra5:23-descoberta-de-processos-checagem-de-instância}
+
+Observada. A amostra tira um \emph{snapshot} dos processos e compara o
+nome de cada um com
+\texttt{s\allowbreak{}y\allowbreak{}s\allowbreak{}b\allowbreak{}l\allowbreak{}v\allowbreak{}c\allowbreak{}r\allowbreak{}r\allowbreak{}s\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}.
+Como nenhum casou, seguiu para o download. Pela minha leitura, é uma
+checagem para não reinfectar uma máquina onde outro componente já roda
+com esse nome. O que a amostra faria se o encontrasse não foi observado.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Evidência (dinâmica):} linha 43909, 15:04:58.079:
+  \texttt{C\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}T\allowbreak{}o\allowbreak{}o\allowbreak{}l\allowbreak{}h\allowbreak{}e\allowbreak{}l\allowbreak{}p\allowbreak{}3\allowbreak{}2\allowbreak{}S\allowbreak{}n\allowbreak{}a\allowbreak{}p\allowbreak{}s\allowbreak{}h\allowbreak{}o\allowbreak{}t\allowbreak{}(\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}f\allowbreak{},\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{})\allowbreak{}}.
+  Linhas 43996--44032:
+  \texttt{P\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}3\allowbreak{}2\allowbreak{}F\allowbreak{}i\allowbreak{}r\allowbreak{}s\allowbreak{}t\allowbreak{}}/\texttt{P\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}3\allowbreak{}2\allowbreak{}N\allowbreak{}e\allowbreak{}x\allowbreak{}t\allowbreak{}},
+  cada um seguido de
+  \texttt{m\allowbreak{}s\allowbreak{}v\allowbreak{}c\allowbreak{}r\allowbreak{}9\allowbreak{}0\allowbreak{}.\allowbreak{}s\allowbreak{}t\allowbreak{}r\allowbreak{}c\allowbreak{}m\allowbreak{}p\allowbreak{}(\allowbreak{}\textquotedbl{}\allowbreak{}s\allowbreak{}y\allowbreak{}s\allowbreak{}b\allowbreak{}l\allowbreak{}v\allowbreak{}c\allowbreak{}r\allowbreak{}r\allowbreak{}s\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}\textquotedbl{}\allowbreak{},\allowbreak{} \textquotedbl{}\allowbreak{}\textless{}\allowbreak{}p\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}o\allowbreak{}\textgreater{}\allowbreak{}\textquotedbl{}\allowbreak{})\allowbreak{}},
+  contra
+  \texttt{a\allowbreak{}m\allowbreak{}o\allowbreak{}s\allowbreak{}t\allowbreak{}r\allowbreak{}a\allowbreak{}5\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}},
+  \texttt{s\allowbreak{}e\allowbreak{}r\allowbreak{}v\allowbreak{}i\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}},
+  \texttt{w\allowbreak{}i\allowbreak{}n\allowbreak{}e\allowbreak{}d\allowbreak{}e\allowbreak{}v\allowbreak{}i\allowbreak{}c\allowbreak{}e\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}},
+  \texttt{p\allowbreak{}l\allowbreak{}u\allowbreak{}g\allowbreak{}p\allowbreak{}l\allowbreak{}a\allowbreak{}y\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+  e
+  \texttt{s\allowbreak{}v\allowbreak{}c\allowbreak{}h\allowbreak{}o\allowbreak{}s\allowbreak{}t\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}.
+\item
+  \textbf{Evidência (estática):} a cadeia ASCII
+  \texttt{s\allowbreak{}y\allowbreak{}s\allowbreak{}b\allowbreak{}l\allowbreak{}v\allowbreak{}c\allowbreak{}r\allowbreak{}r\allowbreak{}s\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+  (offset 5628), as importações
+  \texttt{C\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}T\allowbreak{}o\allowbreak{}o\allowbreak{}l\allowbreak{}h\allowbreak{}e\allowbreak{}l\allowbreak{}p\allowbreak{}3\allowbreak{}2\allowbreak{}S\allowbreak{}n\allowbreak{}a\allowbreak{}p\allowbreak{}s\allowbreak{}h\allowbreak{}o\allowbreak{}t\allowbreak{}},
+  \texttt{P\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}3\allowbreak{}2\allowbreak{}F\allowbreak{}i\allowbreak{}r\allowbreak{}s\allowbreak{}t\allowbreak{}}
+  e
+  \texttt{P\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}3\allowbreak{}2\allowbreak{}N\allowbreak{}e\allowbreak{}x\allowbreak{}t\allowbreak{}},
+  e o CAPA
+  \texttt{e\allowbreak{}n\allowbreak{}u\allowbreak{}m\allowbreak{}e\allowbreak{}r\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{} p\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}e\allowbreak{}s\allowbreak{}}
+  (T1057).
+\item
+  \textbf{Confiança:} Alta para a enumeração. Média para a interpretação
+  de controle de instância.
+\item
+  \textbf{ATT\&CK:} T1057 Process Discovery (CAPA).
+\end{itemize}
+
+\subsection*{2.4 Marcador de execução e descoberta do sistema}\label{tdm-amostra5:24-marcador-de-execução-e-descoberta-do-sistema}
+
+Observada. Depois do primeiro payload, a amostra monta
+\texttt{\%\allowbreak{}A\allowbreak{}P\allowbreak{}P\allowbreak{}D\allowbreak{}A\allowbreak{}T\allowbreak{}A\allowbreak{}\%\allowbreak{}\textbackslash{}\allowbreak{}d\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}.\allowbreak{}t\allowbreak{}x\allowbreak{}t\allowbreak{}}
+com
+\texttt{P\allowbreak{}a\allowbreak{}t\allowbreak{}h\allowbreak{}C\allowbreak{}o\allowbreak{}m\allowbreak{}b\allowbreak{}i\allowbreak{}n\allowbreak{}e\allowbreak{}W\allowbreak{}},
+testa se o arquivo existe e, como não existia, o cria com
+\texttt{C\allowbreak{}R\allowbreak{}E\allowbreak{}A\allowbreak{}T\allowbreak{}E\allowbreak{}\_\allowbreak{}N\allowbreak{}E\allowbreak{}W\allowbreak{}}
+e atributo oculto
+(\texttt{F\allowbreak{}I\allowbreak{}L\allowbreak{}E\allowbreak{}\_\allowbreak{}A\allowbreak{}T\allowbreak{}T\allowbreak{}R\allowbreak{}I\allowbreak{}B\allowbreak{}U\allowbreak{}T\allowbreak{}E\allowbreak{}\_\allowbreak{}H\allowbreak{}I\allowbreak{}D\allowbreak{}D\allowbreak{}E\allowbreak{}N\allowbreak{}},
+0x2). Depois testa a existência de
+\texttt{\%\allowbreak{}S\allowbreak{}Y\allowbreak{}S\allowbreak{}T\allowbreak{}E\allowbreak{}M\allowbreak{}D\allowbreak{}R\allowbreak{}I\allowbreak{}V\allowbreak{}E\allowbreak{}\%\allowbreak{}\textbackslash{}\allowbreak{}P\allowbreak{}r\allowbreak{}o\allowbreak{}g\allowbreak{}r\allowbreak{}a\allowbreak{}m\allowbreak{} F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}s\allowbreak{} (\allowbreak{}x\allowbreak{}8\allowbreak{}6\allowbreak{})\allowbreak{}},
+resolve
+\texttt{R\allowbreak{}t\allowbreak{}l\allowbreak{}G\allowbreak{}e\allowbreak{}t\allowbreak{}V\allowbreak{}e\allowbreak{}r\allowbreak{}s\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}}
+dinamicamente em
+\texttt{n\allowbreak{}t\allowbreak{}d\allowbreak{}l\allowbreak{}l\allowbreak{}.\allowbreak{}d\allowbreak{}l\allowbreak{}l\allowbreak{}}
+e só então baixa \texttt{xmr.exe}. Pela minha leitura (não observado), o
+marcador limita a uma vez a segunda etapa de download, e a arquitetura
+(presença de
+\texttt{P\allowbreak{}r\allowbreak{}o\allowbreak{}g\allowbreak{}r\allowbreak{}a\allowbreak{}m\allowbreak{} F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}s\allowbreak{} (\allowbreak{}x\allowbreak{}8\allowbreak{}6\allowbreak{})\allowbreak{}})
+ou a versão do SO decide entre \texttt{xmr.exe} e
+\texttt{x\allowbreak{}m\allowbreak{}r\allowbreak{}g\allowbreak{}e\allowbreak{}t\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}.
+O traço não mostra valores de retorno, então não dá para confirmar qual
+ramo corresponde a qual condição.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Evidência (dinâmica):}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    linhas 93331--93348, 15:05:01.339:
+    \texttt{E\allowbreak{}x\allowbreak{}p\allowbreak{}a\allowbreak{}n\allowbreak{}d\allowbreak{}E\allowbreak{}n\allowbreak{}v\allowbreak{}i\allowbreak{}r\allowbreak{}o\allowbreak{}n\allowbreak{}m\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{}S\allowbreak{}t\allowbreak{}r\allowbreak{}i\allowbreak{}n\allowbreak{}g\allowbreak{}s\allowbreak{}W\allowbreak{}(\allowbreak{}L\allowbreak{}\textquotedbl{}\allowbreak{}\%\allowbreak{}a\allowbreak{}p\allowbreak{}p\allowbreak{}d\allowbreak{}a\allowbreak{}t\allowbreak{}a\allowbreak{}\%\allowbreak{}\textquotedbl{}\allowbreak{})\allowbreak{}},
+    \texttt{P\allowbreak{}a\allowbreak{}t\allowbreak{}h\allowbreak{}C\allowbreak{}o\allowbreak{}m\allowbreak{}b\allowbreak{}i\allowbreak{}n\allowbreak{}e\allowbreak{}W\allowbreak{}(\allowbreak{}.\allowbreak{}.\allowbreak{}.\allowbreak{},\allowbreak{} L\allowbreak{}\textquotedbl{}\allowbreak{}C\allowbreak{}:\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}u\allowbreak{}s\allowbreak{}e\allowbreak{}r\allowbreak{}s\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}r\allowbreak{}o\allowbreak{}o\allowbreak{}t\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}A\allowbreak{}p\allowbreak{}p\allowbreak{}D\allowbreak{}a\allowbreak{}t\allowbreak{}a\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}R\allowbreak{}o\allowbreak{}a\allowbreak{}m\allowbreak{}i\allowbreak{}n\allowbreak{}g\allowbreak{}\textquotedbl{}\allowbreak{},\allowbreak{} L\allowbreak{}\textquotedbl{}\allowbreak{}d\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}.\allowbreak{}t\allowbreak{}x\allowbreak{}t\allowbreak{}\textquotedbl{}\allowbreak{})\allowbreak{}},
+    \texttt{P\allowbreak{}a\allowbreak{}t\allowbreak{}h\allowbreak{}F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}E\allowbreak{}x\allowbreak{}i\allowbreak{}s\allowbreak{}t\allowbreak{}s\allowbreak{}W\allowbreak{}(\allowbreak{}.\allowbreak{}.\allowbreak{}.\allowbreak{})\allowbreak{}}
+  \item
+    linha 93401, 15:05:01.356:
+    \texttt{C\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}W\allowbreak{}(\allowbreak{}L\allowbreak{}\textquotedbl{}\allowbreak{}C\allowbreak{}:\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}u\allowbreak{}s\allowbreak{}e\allowbreak{}r\allowbreak{}s\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}r\allowbreak{}o\allowbreak{}o\allowbreak{}t\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}A\allowbreak{}p\allowbreak{}p\allowbreak{}D\allowbreak{}a\allowbreak{}t\allowbreak{}a\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}R\allowbreak{}o\allowbreak{}a\allowbreak{}m\allowbreak{}i\allowbreak{}n\allowbreak{}g\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}d\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}.\allowbreak{}t\allowbreak{}x\allowbreak{}t\allowbreak{}\textquotedbl{}\allowbreak{},\allowbreak{} 4\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{},\allowbreak{} 0\allowbreak{},\allowbreak{} 0\allowbreak{},\allowbreak{} 0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}1\allowbreak{},\allowbreak{} 0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}2\allowbreak{},\allowbreak{} 0\allowbreak{})\allowbreak{}}
+  \item
+    linhas 93449--93459:
+    \texttt{E\allowbreak{}x\allowbreak{}p\allowbreak{}a\allowbreak{}n\allowbreak{}d\allowbreak{}E\allowbreak{}n\allowbreak{}v\allowbreak{}i\allowbreak{}r\allowbreak{}o\allowbreak{}n\allowbreak{}m\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{}S\allowbreak{}t\allowbreak{}r\allowbreak{}i\allowbreak{}n\allowbreak{}g\allowbreak{}s\allowbreak{}W\allowbreak{}(\allowbreak{}L\allowbreak{}\textquotedbl{}\allowbreak{}\%\allowbreak{}S\allowbreak{}Y\allowbreak{}S\allowbreak{}T\allowbreak{}E\allowbreak{}M\allowbreak{}D\allowbreak{}R\allowbreak{}I\allowbreak{}V\allowbreak{}E\allowbreak{}\%\allowbreak{}\textquotedbl{}\allowbreak{})\allowbreak{}}
+    \ensuremath{\rightarrow}
+    \texttt{P\allowbreak{}a\allowbreak{}t\allowbreak{}h\allowbreak{}F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}E\allowbreak{}x\allowbreak{}i\allowbreak{}s\allowbreak{}t\allowbreak{}s\allowbreak{}W\allowbreak{}(\allowbreak{}L\allowbreak{}\textquotedbl{}\allowbreak{}C\allowbreak{}:\allowbreak{}\textbackslash{}\allowbreak{}\textbackslash{}\allowbreak{}P\allowbreak{}r\allowbreak{}o\allowbreak{}g\allowbreak{}r\allowbreak{}a\allowbreak{}m\allowbreak{} F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}s\allowbreak{} (\allowbreak{}x\allowbreak{}8\allowbreak{}6\allowbreak{})\allowbreak{}\textquotedbl{}\allowbreak{})\allowbreak{}}
+  \item
+    linhas 93501--93509:
+    \texttt{G\allowbreak{}e\allowbreak{}t\allowbreak{}P\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}A\allowbreak{}d\allowbreak{}d\allowbreak{}r\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}(\allowbreak{}7\allowbreak{}b\allowbreak{}c\allowbreak{}f\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{},\allowbreak{} \textquotedbl{}\allowbreak{}R\allowbreak{}t\allowbreak{}l\allowbreak{}G\allowbreak{}e\allowbreak{}t\allowbreak{}V\allowbreak{}e\allowbreak{}r\allowbreak{}s\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}\textquotedbl{}\allowbreak{})\allowbreak{}}
+    \ensuremath{\rightarrow}
+    \texttt{n\allowbreak{}t\allowbreak{}d\allowbreak{}l\allowbreak{}l\allowbreak{}.\allowbreak{}R\allowbreak{}t\allowbreak{}l\allowbreak{}G\allowbreak{}e\allowbreak{}t\allowbreak{}V\allowbreak{}e\allowbreak{}r\allowbreak{}s\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}(\allowbreak{}.\allowbreak{}.\allowbreak{}.\allowbreak{})\allowbreak{}}
+  \item
+    \texttt{f\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}s\allowbreak{}.\allowbreak{}c\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}d\allowbreak{}}
+    contém
+    \texttt{C\allowbreak{}:\allowbreak{}\textbackslash{}\allowbreak{}u\allowbreak{}s\allowbreak{}e\allowbreak{}r\allowbreak{}s\allowbreak{}\textbackslash{}\allowbreak{}r\allowbreak{}o\allowbreak{}o\allowbreak{}t\allowbreak{}\textbackslash{}\allowbreak{}A\allowbreak{}p\allowbreak{}p\allowbreak{}D\allowbreak{}a\allowbreak{}t\allowbreak{}a\allowbreak{}\textbackslash{}\allowbreak{}R\allowbreak{}o\allowbreak{}a\allowbreak{}m\allowbreak{}i\allowbreak{}n\allowbreak{}g\allowbreak{}\textbackslash{}\allowbreak{}d\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}.\allowbreak{}t\allowbreak{}x\allowbreak{}t\allowbreak{}}
+  \end{itemize}
+\item
+  \textbf{Evidência (estática):} as cadeias
+  \texttt{d\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}.\allowbreak{}t\allowbreak{}x\allowbreak{}t\allowbreak{}},
+  \texttt{\%\allowbreak{}a\allowbreak{}p\allowbreak{}p\allowbreak{}d\allowbreak{}a\allowbreak{}t\allowbreak{}a\allowbreak{}\%\allowbreak{}},
+  \texttt{\%\allowbreak{}s\allowbreak{}\textbackslash{}\allowbreak{}P\allowbreak{}r\allowbreak{}o\allowbreak{}g\allowbreak{}r\allowbreak{}a\allowbreak{}m\allowbreak{} F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}s\allowbreak{} (\allowbreak{}x\allowbreak{}8\allowbreak{}6\allowbreak{})\allowbreak{}},
+  \texttt{\%\allowbreak{}S\allowbreak{}Y\allowbreak{}S\allowbreak{}T\allowbreak{}E\allowbreak{}M\allowbreak{}D\allowbreak{}R\allowbreak{}I\allowbreak{}V\allowbreak{}E\allowbreak{}\%\allowbreak{}},
+  \texttt{n\allowbreak{}t\allowbreak{}d\allowbreak{}l\allowbreak{}l\allowbreak{}.\allowbreak{}d\allowbreak{}l\allowbreak{}l\allowbreak{}}
+  e
+  \texttt{R\allowbreak{}t\allowbreak{}l\allowbreak{}G\allowbreak{}e\allowbreak{}t\allowbreak{}V\allowbreak{}e\allowbreak{}r\allowbreak{}s\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}}.
+  O CAPA aponta
+  \texttt{c\allowbreak{}h\allowbreak{}e\allowbreak{}c\allowbreak{}k\allowbreak{} i\allowbreak{}f\allowbreak{} f\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{} e\allowbreak{}x\allowbreak{}i\allowbreak{}s\allowbreak{}t\allowbreak{}s\allowbreak{}}
+  (T1083),
+  \texttt{q\allowbreak{}u\allowbreak{}e\allowbreak{}r\allowbreak{}y\allowbreak{} e\allowbreak{}n\allowbreak{}v\allowbreak{}i\allowbreak{}r\allowbreak{}o\allowbreak{}n\allowbreak{}m\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{} v\allowbreak{}a\allowbreak{}r\allowbreak{}i\allowbreak{}a\allowbreak{}b\allowbreak{}l\allowbreak{}e\allowbreak{}}
+  (T1082) e
+  \texttt{l\allowbreak{}i\allowbreak{}n\allowbreak{}k\allowbreak{} f\allowbreak{}u\allowbreak{}n\allowbreak{}c\allowbreak{}t\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{} a\allowbreak{}t\allowbreak{} r\allowbreak{}u\allowbreak{}n\allowbreak{}t\allowbreak{}i\allowbreak{}m\allowbreak{}e\allowbreak{} o\allowbreak{}n\allowbreak{} W\allowbreak{}i\allowbreak{}n\allowbreak{}d\allowbreak{}o\allowbreak{}w\allowbreak{}s\allowbreak{}}
+  (T1129).
+\item
+  \textbf{Confiança:} Alta para o comportamento observado. Baixa para a
+  lógica de seleção do payload.
+\item
+  \textbf{ATT\&CK:} T1082 System Information Discovery, T1083 File and
+  Directory Discovery, T1129 Shared Modules (CAPA).
+\end{itemize}
+
+\subsection*{2.5 Atraso de execução}\label{tdm-amostra5:25-atraso-de-execução}
+
+Observada. Antes de qualquer atividade, a amostra chama
+\texttt{S\allowbreak{}l\allowbreak{}e\allowbreak{}e\allowbreak{}p\allowbreak{}(\allowbreak{}2\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{})\allowbreak{}},
+e depois de cada download chama
+\texttt{S\allowbreak{}l\allowbreak{}e\allowbreak{}e\allowbreak{}p\allowbreak{}(\allowbreak{}1\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{})\allowbreak{}}
+várias vezes. São atrasos curtos, que não chegam a ter efeito de evasão
+no tempo concedido.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Evidência (dinâmica):} linha 43907, 15:04:56.077:
+  \texttt{K\allowbreak{}E\allowbreak{}R\allowbreak{}N\allowbreak{}E\allowbreak{}L\allowbreak{}3\allowbreak{}2\allowbreak{}.\allowbreak{}S\allowbreak{}l\allowbreak{}e\allowbreak{}e\allowbreak{}p\allowbreak{}(\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}7\allowbreak{}d\allowbreak{}0\allowbreak{})\allowbreak{}}.
+  Linhas 48318, 48435, 69421, 106032, 132933 e 156063:
+  \texttt{S\allowbreak{}l\allowbreak{}e\allowbreak{}e\allowbreak{}p\allowbreak{}(\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}3\allowbreak{}e\allowbreak{}8\allowbreak{})\allowbreak{}}.
+\item
+  \textbf{Evidência (estática):} a importação \texttt{Sleep} e o CAPA
+  \texttt{d\allowbreak{}e\allowbreak{}l\allowbreak{}a\allowbreak{}y\allowbreak{} e\allowbreak{}x\allowbreak{}e\allowbreak{}c\allowbreak{}u\allowbreak{}t\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}}
+  (MBC B0003.003, reconhecido em código de biblioteca).
+\item
+  \textbf{Confiança:} Alta para os atrasos. Baixa para qualquer intenção
+  de evasão.
+\end{itemize}
+
+\subsection*{2.6 Anti-depuração (somente estática)}\label{tdm-amostra5:26-anti-depuração-somente-estática}
+
+Prevista, não observada. O YARA casou \texttt{anti\_dbg},
+\texttt{SEH\_Init} e \texttt{SEH\_Save}, e
+\texttt{I\allowbreak{}s\allowbreak{}D\allowbreak{}e\allowbreak{}b\allowbreak{}u\allowbreak{}g\allowbreak{}g\allowbreak{}e\allowbreak{}r\allowbreak{}P\allowbreak{}r\allowbreak{}e\allowbreak{}s\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{}}
+é importado. A busca
+\texttt{\textbackslash{}\allowbreak{}[\allowbreak{}0\allowbreak{}0\allowbreak{}2\allowbreak{}0\allowbreak{}:\allowbreak{}.\allowbreak{}*\allowbreak{}I\allowbreak{}s\allowbreak{}D\allowbreak{}e\allowbreak{}b\allowbreak{}u\allowbreak{}g\allowbreak{}g\allowbreak{}e\allowbreak{}r\allowbreak{}P\allowbreak{}r\allowbreak{}e\allowbreak{}s\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{}}
+no traço não trouxe nenhuma linha. Pela minha leitura, as regras casam
+com o código padrão do CRT do MSVC 9.0
+(\texttt{\_\allowbreak{}\_\allowbreak{}r\allowbreak{}e\allowbreak{}p\allowbreak{}o\allowbreak{}r\allowbreak{}t\allowbreak{}\_\allowbreak{}g\allowbreak{}s\allowbreak{}f\allowbreak{}a\allowbreak{}i\allowbreak{}l\allowbreak{}u\allowbreak{}r\allowbreak{}e\allowbreak{}},
+\texttt{\_\allowbreak{}e\allowbreak{}x\allowbreak{}c\allowbreak{}e\allowbreak{}p\allowbreak{}t\allowbreak{}\_\allowbreak{}h\allowbreak{}a\allowbreak{}n\allowbreak{}d\allowbreak{}l\allowbreak{}e\allowbreak{}r\allowbreak{}4\allowbreak{}\_\allowbreak{}c\allowbreak{}o\allowbreak{}m\allowbreak{}m\allowbreak{}o\allowbreak{}n\allowbreak{}}),
+que importa essas funções, e não com uma checagem deliberada da amostra.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Confiança:} Baixa.
+\end{itemize}
+
+\subsection*{2.7 Atividade atribuída ao ambiente (não é comportamento da amostra)}\label{tdm-amostra5:27-atividade-atribuída-ao-ambiente-não-é-comportamento-da-amostra}
+
+\begin{itemize}
+\tightlist
+\item
+  Os mutexes
+  \texttt{c\allowbreak{}:\allowbreak{}!\allowbreak{}u\allowbreak{}s\allowbreak{}e\allowbreak{}r\allowbreak{}s\allowbreak{}!\allowbreak{}r\allowbreak{}o\allowbreak{}o\allowbreak{}t\allowbreak{}!\allowbreak{}a\allowbreak{}p\allowbreak{}p\allowbreak{}d\allowbreak{}a\allowbreak{}t\allowbreak{}a\allowbreak{}!\allowbreak{}l\allowbreak{}o\allowbreak{}c\allowbreak{}a\allowbreak{}l\allowbreak{}!\allowbreak{}m\allowbreak{}i\allowbreak{}c\allowbreak{}r\allowbreak{}o\allowbreak{}s\allowbreak{}o\allowbreak{}f\allowbreak{}t\allowbreak{}!\allowbreak{}w\allowbreak{}i\allowbreak{}n\allowbreak{}d\allowbreak{}o\allowbreak{}w\allowbreak{}s\allowbreak{}!\allowbreak{}i\allowbreak{}n\allowbreak{}e\allowbreak{}t\allowbreak{}c\allowbreak{}a\allowbreak{}c\allowbreak{}h\allowbreak{}e\allowbreak{}!\allowbreak{}},
+  \texttt{.\allowbreak{}.\allowbreak{}.\allowbreak{}!\allowbreak{}h\allowbreak{}i\allowbreak{}s\allowbreak{}t\allowbreak{}o\allowbreak{}r\allowbreak{}y\allowbreak{}!\allowbreak{}}
+  e
+  \texttt{.\allowbreak{}.\allowbreak{}.\allowbreak{}!\allowbreak{}i\allowbreak{}n\allowbreak{}e\allowbreak{}t\allowbreak{}c\allowbreak{}o\allowbreak{}o\allowbreak{}k\allowbreak{}i\allowbreak{}e\allowbreak{}s\allowbreak{}!\allowbreak{}}
+  (linhas 43594, 43712 e 43826) e as escritas \texttt{Cache},
+  \texttt{History}, \texttt{Cookies} e
+  \texttt{P\allowbreak{}r\allowbreak{}o\allowbreak{}x\allowbreak{}y\allowbreak{}E\allowbreak{}n\allowbreak{}a\allowbreak{}b\allowbreak{}l\allowbreak{}e\allowbreak{}}
+  no registro vêm da inicialização da WinINet do Wine no processo da
+  amostra. Os arquivos
+  \texttt{I\allowbreak{}N\allowbreak{}e\allowbreak{}t\allowbreak{}C\allowbreak{}a\allowbreak{}c\allowbreak{}h\allowbreak{}e\allowbreak{}\textbackslash{}\allowbreak{}C\allowbreak{}o\allowbreak{}n\allowbreak{}t\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{}.\allowbreak{}I\allowbreak{}E\allowbreak{}5\allowbreak{}\textbackslash{}\allowbreak{}.\allowbreak{}.\allowbreak{}.\allowbreak{}}
+  (\texttt{s\allowbreak{}u\allowbreak{}c\allowbreak{}k\allowbreak{}d\allowbreak{}i\allowbreak{}c\allowbreak{}k\allowbreak{}[\allowbreak{}0\allowbreak{}]\allowbreak{}},
+  \texttt{xmr[0]},
+  \texttt{i\allowbreak{}n\allowbreak{}d\allowbreak{}e\allowbreak{}x\allowbreak{}.\allowbreak{}d\allowbreak{}a\allowbreak{}t\allowbreak{}})
+  e
+  \texttt{I\allowbreak{}N\allowbreak{}e\allowbreak{}t\allowbreak{}C\allowbreak{}o\allowbreak{}o\allowbreak{}k\allowbreak{}i\allowbreak{}e\allowbreak{}s\allowbreak{}\textbackslash{}\allowbreak{}i\allowbreak{}n\allowbreak{}d\allowbreak{}e\allowbreak{}x\allowbreak{}.\allowbreak{}d\allowbreak{}a\allowbreak{}t\allowbreak{}}
+  são o cache da WinINet.
+\item
+  As 34 entradas de
+  \texttt{H\allowbreak{}K\allowbreak{}C\allowbreak{}U\allowbreak{}\textbackslash{}\allowbreak{}C\allowbreak{}o\allowbreak{}n\allowbreak{}s\allowbreak{}o\allowbreak{}l\allowbreak{}e\allowbreak{}}
+  em
+  \texttt{r\allowbreak{}e\allowbreak{}g\allowbreak{}i\allowbreak{}s\allowbreak{}t\allowbreak{}r\allowbreak{}y\allowbreak{}.\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{}r\allowbreak{}i\allowbreak{}e\allowbreak{}s\allowbreak{}}
+  são padrões do console do Wine.
+\item
+  Os processos
+  \texttt{s\allowbreak{}e\allowbreak{}r\allowbreak{}v\allowbreak{}i\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}},
+  \texttt{w\allowbreak{}i\allowbreak{}n\allowbreak{}e\allowbreak{}d\allowbreak{}e\allowbreak{}v\allowbreak{}i\allowbreak{}c\allowbreak{}e\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}},
+  \texttt{p\allowbreak{}l\allowbreak{}u\allowbreak{}g\allowbreak{}p\allowbreak{}l\allowbreak{}a\allowbreak{}y\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}},
+  \texttt{s\allowbreak{}v\allowbreak{}c\allowbreak{}h\allowbreak{}o\allowbreak{}s\allowbreak{}t\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+  e
+  \texttt{r\allowbreak{}p\allowbreak{}c\allowbreak{}s\allowbreak{}s\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+  são do Wine.
+\item
+  Os processos filhos \texttt{[00d8]} e \texttt{[00f8]} executaram o
+  binário falso do INetSim:
+  \texttt{u\allowbreak{}s\allowbreak{}e\allowbreak{}r\allowbreak{}3\allowbreak{}2\allowbreak{}.\allowbreak{}M\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}a\allowbreak{}g\allowbreak{}e\allowbreak{}B\allowbreak{}o\allowbreak{}x\allowbreak{}A\allowbreak{}(\allowbreak{}.\allowbreak{}.\allowbreak{}.\allowbreak{},\allowbreak{} \textquotedbl{}\allowbreak{}T\allowbreak{}h\allowbreak{}i\allowbreak{}s\allowbreak{} i\allowbreak{}s\allowbreak{} t\allowbreak{}h\allowbreak{}e\allowbreak{} I\allowbreak{}N\allowbreak{}e\allowbreak{}t\allowbreak{}S\allowbreak{}i\allowbreak{}m\allowbreak{} d\allowbreak{}e\allowbreak{}f\allowbreak{}a\allowbreak{}u\allowbreak{}l\allowbreak{}t\allowbreak{} G\allowbreak{}U\allowbreak{}I\allowbreak{} b\allowbreak{}i\allowbreak{}n\allowbreak{}a\allowbreak{}r\allowbreak{}y\allowbreak{}\textquotedbl{}\allowbreak{},\allowbreak{} \textquotedbl{}\allowbreak{}I\allowbreak{}N\allowbreak{}e\allowbreak{}t\allowbreak{}S\allowbreak{}i\allowbreak{}m\allowbreak{}\textquotedbl{}\allowbreak{},\allowbreak{} .\allowbreak{}.\allowbreak{}.\allowbreak{})\allowbreak{}}
+  (linhas 49570 e 137227).
+\end{itemize}
+
+Nenhuma persistência (chaves \texttt{Run}, serviços, tarefas, pasta
+\emph{Startup}) foi observada nesta execução.
+
+\subsection*{Diagnóstico do término}\label{tdm-amostra5:diagnóstico-do-término}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Causa:} a amostra terminou normalmente com
+  \texttt{K\allowbreak{}E\allowbreak{}R\allowbreak{}N\allowbreak{}E\allowbreak{}L\allowbreak{}3\allowbreak{}2\allowbreak{}.\allowbreak{}E\allowbreak{}x\allowbreak{}i\allowbreak{}t\allowbreak{}P\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}(\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{})\allowbreak{}}
+  (linha 180065, 15:05:04.942), cerca de 9 s depois de começar. O
+  \texttt{t\allowbreak{}i\allowbreak{}m\allowbreak{}e\allowbreak{}d\allowbreak{}\_\allowbreak{}o\allowbreak{}u\allowbreak{}t\allowbreak{}:\allowbreak{} t\allowbreak{}r\allowbreak{}u\allowbreak{}e\allowbreak{}}
+  com
+  \texttt{i\allowbreak{}n\allowbreak{}t\allowbreak{}e\allowbreak{}r\allowbreak{}r\allowbreak{}u\allowbreak{}p\allowbreak{}t\allowbreak{}e\allowbreak{}d\allowbreak{}:\allowbreak{} p\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}e\allowbreak{}s\allowbreak{}\_\allowbreak{}s\allowbreak{}t\allowbreak{}a\allowbreak{}r\allowbreak{}t\allowbreak{}e\allowbreak{}d\allowbreak{}\_\allowbreak{}b\allowbreak{}y\allowbreak{}\_\allowbreak{}s\allowbreak{}a\allowbreak{}m\allowbreak{}p\allowbreak{}l\allowbreak{}e\allowbreak{}}
+  vem dos dois processos filhos, que ficaram presos numa
+  \texttt{M\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}a\allowbreak{}g\allowbreak{}e\allowbreak{}B\allowbreak{}o\allowbreak{}x\allowbreak{}A\allowbreak{}}
+  do binário falso do INetSim à espera de um usuário até o fim dos 300
+  s.
+\item
+  \textbf{Classificação:} ambiente (rede simulada e ausência de
+  usuário). Confiança: Alta.
+\item
+  \textbf{Erros do Wine:} só o ruído recorrente
+  \texttt{e\allowbreak{}r\allowbreak{}r\allowbreak{}:\allowbreak{}n\allowbreak{}t\allowbreak{}o\allowbreak{}s\allowbreak{}k\allowbreak{}r\allowbreak{}n\allowbreak{}l\allowbreak{}:\allowbreak{}Z\allowbreak{}w\allowbreak{}L\allowbreak{}o\allowbreak{}a\allowbreak{}d\allowbreak{}D\allowbreak{}r\allowbreak{}i\allowbreak{}v\allowbreak{}e\allowbreak{}r\allowbreak{} .\allowbreak{}.\allowbreak{}.\allowbreak{} w\allowbreak{}i\allowbreak{}n\allowbreak{}e\allowbreak{}b\allowbreak{}t\allowbreak{}h\allowbreak{}:\allowbreak{} c\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}0\allowbreak{}e\allowbreak{}5\allowbreak{}}.
+  Nenhuma exceção
+  (\texttt{e\allowbreak{}x\allowbreak{}c\allowbreak{}e\allowbreak{}p\allowbreak{}t\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}\_\allowbreak{}c\allowbreak{}o\allowbreak{}u\allowbreak{}n\allowbreak{}t\allowbreak{}:\allowbreak{} 0\allowbreak{}}).
+\item
+  \textbf{O que deixou de ser observado:} o comportamento dos payloads
+  reais
+  (\texttt{s\allowbreak{}u\allowbreak{}c\allowbreak{}k\allowbreak{}d\allowbreak{}i\allowbreak{}c\allowbreak{}k\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}},
+  \texttt{xmr.exe},
+  \texttt{x\allowbreak{}m\allowbreak{}r\allowbreak{}g\allowbreak{}e\allowbreak{}t\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}),
+  que o sinkhole substituiu, e o ramo de
+  \texttt{x\allowbreak{}m\allowbreak{}r\allowbreak{}g\allowbreak{}e\allowbreak{}t\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}.
+\end{itemize}
+
+\section*{3. Classificação da Amostra}\label{tdm-amostra5:3-classificação-da-amostra}
+
+\begin{quote}
+\textbf{Veredito: Malicioso} --- Confiança: \textbf{Alta}
+\end{quote}
+
+\textbf{Justificativa:}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Baixa e executa binários de um IP fixo, sem interação.}
+  \texttt{I\allowbreak{}n\allowbreak{}t\allowbreak{}e\allowbreak{}r\allowbreak{}n\allowbreak{}e\allowbreak{}t\allowbreak{}O\allowbreak{}p\allowbreak{}e\allowbreak{}n\allowbreak{}U\allowbreak{}r\allowbreak{}l\allowbreak{}W\allowbreak{}}
+  para
+  \texttt{h\allowbreak{}x\allowbreak{}x\allowbreak{}p\allowbreak{}:\allowbreak{}/\allowbreak{}/\allowbreak{}1\allowbreak{}7\allowbreak{}8\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}6\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}5\allowbreak{}4\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}0\allowbreak{}9\allowbreak{}/\allowbreak{}s\allowbreak{}u\allowbreak{}c\allowbreak{}k\allowbreak{}d\allowbreak{}i\allowbreak{}c\allowbreak{}k\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+  e
+  \texttt{.\allowbreak{}.\allowbreak{}.\allowbreak{}/\allowbreak{}x\allowbreak{}m\allowbreak{}r\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}},
+  seguido de
+  \texttt{C\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}P\allowbreak{}r\allowbreak{}o\allowbreak{}c\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}W\allowbreak{}}
+  sobre os arquivos gravados em \texttt{\%TEMP\%} (traço, linhas 44619,
+  48322, 95214 e 132103;
+  \texttt{n\allowbreak{}e\allowbreak{}t\allowbreak{}w\allowbreak{}o\allowbreak{}r\allowbreak{}k\allowbreak{}.\allowbreak{}s\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}s\allowbreak{}};
+  captura). Um programa legítimo não baixa e executa, em silêncio,
+  executáveis de um IP literal com nomes aleatórios.
+\item
+  \textbf{Remove deliberadamente o Mark-of-the-Web} dos payloads, com
+  \texttt{D\allowbreak{}e\allowbreak{}l\allowbreak{}e\allowbreak{}t\allowbreak{}e\allowbreak{}F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}W\allowbreak{}(\allowbreak{}\textquotedbl{}\allowbreak{}.\allowbreak{}.\allowbreak{}.\allowbreak{}:\allowbreak{}Z\allowbreak{}o\allowbreak{}n\allowbreak{}e\allowbreak{}.\allowbreak{}I\allowbreak{}d\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{}i\allowbreak{}f\allowbreak{}i\allowbreak{}e\allowbreak{}r\allowbreak{}\textquotedbl{}\allowbreak{})\allowbreak{}}
+  (linhas 48313 e 106004), para contornar o aviso de segurança do
+  Windows. A evidência é forte de intenção de evadir controles.
+\item
+  \textbf{Falsifica o User-Agent} como Chrome 128 num binário C++ sem
+  interface (linha 44046; cadeia no offset 4984).
+\item
+  \textbf{Nomes e seleção de payload} compatíveis com distribuição de
+  minerador. As URLs \texttt{xmr.exe} e
+  \texttt{x\allowbreak{}m\allowbreak{}r\allowbreak{}g\allowbreak{}e\allowbreak{}t\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+  e a escolha condicionada à arquitetura e à versão do SO (seção 2.4)
+  sugerem, pela minha interpretação, um minerador de Monero (confiança
+  Média). O nome
+  \texttt{s\allowbreak{}u\allowbreak{}c\allowbreak{}k\allowbreak{}d\allowbreak{}i\allowbreak{}c\allowbreak{}k\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+  não é de software legítimo.
+\item
+  \textbf{Checa outro componente malicioso pelo nome}
+  (\texttt{s\allowbreak{}y\allowbreak{}s\allowbreak{}b\allowbreak{}l\allowbreak{}v\allowbreak{}c\allowbreak{}r\allowbreak{}r\allowbreak{}s\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}},
+  seção 2.3) e cria um marcador oculto em
+  \texttt{\%\allowbreak{}A\allowbreak{}P\allowbreak{}P\allowbreak{}D\allowbreak{}A\allowbreak{}T\allowbreak{}A\allowbreak{}\%\allowbreak{}}.
+\item
+  \textbf{VirusTotal:} 59/73 motores. Vários associam a amostra à
+  família Phorpiex (ex.: ESET-NOD32
+  \texttt{W\allowbreak{}i\allowbreak{}n\allowbreak{}3\allowbreak{}2\allowbreak{}/\allowbreak{}P\allowbreak{}h\allowbreak{}o\allowbreak{}r\allowbreak{}p\allowbreak{}i\allowbreak{}e\allowbreak{}x\allowbreak{}\_\allowbreak{}A\allowbreak{}G\allowbreak{}e\allowbreak{}n\allowbreak{}.\allowbreak{}B\allowbreak{}G\allowbreak{} w\allowbreak{}o\allowbreak{}r\allowbreak{}m\allowbreak{}},
+  Microsoft
+  \texttt{T\allowbreak{}r\allowbreak{}o\allowbreak{}j\allowbreak{}a\allowbreak{}n\allowbreak{}:\allowbreak{}W\allowbreak{}i\allowbreak{}n\allowbreak{}3\allowbreak{}2\allowbreak{}/\allowbreak{}P\allowbreak{}h\allowbreak{}o\allowbreak{}r\allowbreak{}p\allowbreak{}i\allowbreak{}e\allowbreak{}x\allowbreak{}.\allowbreak{}A\allowbreak{}P\allowbreak{}X\allowbreak{}!\allowbreak{}M\allowbreak{}T\allowbreak{}B\allowbreak{}},
+  Kaspersky
+  \texttt{H\allowbreak{}E\allowbreak{}U\allowbreak{}R\allowbreak{}:\allowbreak{}T\allowbreak{}r\allowbreak{}o\allowbreak{}j\allowbreak{}a\allowbreak{}n\allowbreak{}-{}\allowbreak{}D\allowbreak{}o\allowbreak{}w\allowbreak{}n\allowbreak{}l\allowbreak{}o\allowbreak{}a\allowbreak{}d\allowbreak{}e\allowbreak{}r\allowbreak{}.\allowbreak{}W\allowbreak{}i\allowbreak{}n\allowbreak{}3\allowbreak{}2\allowbreak{}.\allowbreak{}A\allowbreak{}g\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{}.\allowbreak{}g\allowbreak{}e\allowbreak{}n\allowbreak{}};
+  \texttt{t\allowbreak{}d\allowbreak{}m\allowbreak{}\_\allowbreak{}g\allowbreak{}e\allowbreak{}t\allowbreak{}\_\allowbreak{}r\allowbreak{}e\allowbreak{}s\allowbreak{}u\allowbreak{}l\allowbreak{}t\allowbreak{}(\allowbreak{}s\allowbreak{}e\allowbreak{}c\allowbreak{}t\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}=\allowbreak{}\textquotedbl{}\allowbreak{}a\allowbreak{}n\allowbreak{}t\allowbreak{}i\allowbreak{}v\allowbreak{}i\allowbreak{}r\allowbreak{}u\allowbreak{}s\allowbreak{}\textquotedbl{}\allowbreak{})\allowbreak{}}).
+  Os nomes dos motores não são confiáveis por si sós, mas são coerentes
+  com o comportamento observado. A atribuição à família Phorpiex é
+  interpretação (confiança Média): o comportamento de downloader/loader
+  com IP fixo e o nome
+  \texttt{s\allowbreak{}y\allowbreak{}s\allowbreak{}b\allowbreak{}l\allowbreak{}v\allowbreak{}c\allowbreak{}r\allowbreak{}r\allowbreak{}s\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}},
+  típico de nomes de instalação dessa família, são consistentes com ela.
+\end{itemize}
+
+\textbf{Limitações:}
+
+\begin{itemize}
+\tightlist
+\item
+  A rede é simulada. Os payloads recebidos foram o executável falso do
+  INetSim, então o que
+  \texttt{s\allowbreak{}u\allowbreak{}c\allowbreak{}k\allowbreak{}d\allowbreak{}i\allowbreak{}c\allowbreak{}k\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}},
+  \texttt{xmr.exe} e
+  \texttt{x\allowbreak{}m\allowbreak{}r\allowbreak{}g\allowbreak{}e\allowbreak{}t\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+  fazem de fato não foi observado.
+\item
+  O ramo que baixa
+  \texttt{x\allowbreak{}m\allowbreak{}r\allowbreak{}g\allowbreak{}e\allowbreak{}t\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+  e o ramo em que
+  \texttt{s\allowbreak{}y\allowbreak{}s\allowbreak{}b\allowbreak{}l\allowbreak{}v\allowbreak{}c\allowbreak{}r\allowbreak{}r\allowbreak{}s\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+  já está em execução não foram exercitados. O traço do Wine não traz
+  valores de retorno, o que impede confirmar as condições de cada ramo.
+\item
+  O ambiente é Wine 10.0 em Linux, não Windows real: a presença de
+  \texttt{P\allowbreak{}r\allowbreak{}o\allowbreak{}g\allowbreak{}r\allowbreak{}a\allowbreak{}m\allowbreak{} F\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}s\allowbreak{} (\allowbreak{}x\allowbreak{}8\allowbreak{}6\allowbreak{})\allowbreak{}}
+  e a versão devolvida por
+  \texttt{R\allowbreak{}t\allowbreak{}l\allowbreak{}G\allowbreak{}e\allowbreak{}t\allowbreak{}V\allowbreak{}e\allowbreak{}r\allowbreak{}s\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}}
+  podem diferir de um host real e mudar o caminho tomado.
+\item
+  Não havia usuário: os filhos ficaram presos numa caixa de mensagem, o
+  que esgotou o tempo concedido.
+\item
+  A captura foi consultada só com \texttt{tcpdump} (sem
+  \texttt{tshark}). Os detalhes HTTP vêm do resumo do TDM.
+\item
+  Sugestões ao usuário: executar a amostra num Windows real (x86 e x64)
+  para observar o ramo
+  \texttt{x\allowbreak{}m\allowbreak{}r\allowbreak{}g\allowbreak{}e\allowbreak{}t\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}},
+  e obter os payloads do servidor por inteligência de ameaças, se ainda
+  estiverem disponíveis, para analisá-los separadamente.
+\end{itemize}
+
+\section*{4. Indicadores de Comprometimento (IoCs)}\label{tdm-amostra5:4-indicadores-de-comprometimento-iocs}
+
+\subsection*{Host}\label{tdm-amostra5:host}
+
+\begingroup\small\singlespacing
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.1900}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.3500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2100}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Tipo
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Valor
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Contexto
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Onde foi observado
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+MD5 &
+\texttt{4\allowbreak{}b\allowbreak{}a\allowbreak{}c\allowbreak{}c\allowbreak{}3\allowbreak{}c\allowbreak{}b\allowbreak{}b\allowbreak{}b\allowbreak{}5\allowbreak{}a\allowbreak{}0\allowbreak{}9\allowbreak{}4\allowbreak{}8\allowbreak{}d\allowbreak{}6\allowbreak{}e\allowbreak{}b\allowbreak{}f\allowbreak{}0\allowbreak{}3\allowbreak{}6\allowbreak{}b\allowbreak{}4\allowbreak{}0\allowbreak{}9\allowbreak{}a\allowbreak{}1\allowbreak{}2\allowbreak{}d\allowbreak{}}
+& Amostra &
+\texttt{f\allowbreak{}i\allowbreak{}n\allowbreak{}g\allowbreak{}e\allowbreak{}r\allowbreak{}p\allowbreak{}r\allowbreak{}i\allowbreak{}n\allowbreak{}t\allowbreak{}} \\
+SHA-1 &
+\texttt{7\allowbreak{}3\allowbreak{}9\allowbreak{}8\allowbreak{}f\allowbreak{}2\allowbreak{}4\allowbreak{}8\allowbreak{}3\allowbreak{}e\allowbreak{}d\allowbreak{}6\allowbreak{}7\allowbreak{}4\allowbreak{}4\allowbreak{}c\allowbreak{}8\allowbreak{}7\allowbreak{}1\allowbreak{}b\allowbreak{}c\allowbreak{}3\allowbreak{}1\allowbreak{}b\allowbreak{}6\allowbreak{}b\allowbreak{}8\allowbreak{}2\allowbreak{}7\allowbreak{}8\allowbreak{}c\allowbreak{}2\allowbreak{}e\allowbreak{}f\allowbreak{}0\allowbreak{}9\allowbreak{}5\allowbreak{}5\allowbreak{}b\allowbreak{}2\allowbreak{}}
+& Amostra &
+\texttt{f\allowbreak{}i\allowbreak{}n\allowbreak{}g\allowbreak{}e\allowbreak{}r\allowbreak{}p\allowbreak{}r\allowbreak{}i\allowbreak{}n\allowbreak{}t\allowbreak{}} \\
+SHA-256 &
+\texttt{9\allowbreak{}3\allowbreak{}1\allowbreak{}1\allowbreak{}5\allowbreak{}3\allowbreak{}3\allowbreak{}7\allowbreak{}f\allowbreak{}3\allowbreak{}a\allowbreak{}a\allowbreak{}a\allowbreak{}3\allowbreak{}d\allowbreak{}4\allowbreak{}8\allowbreak{}d\allowbreak{}8\allowbreak{}b\allowbreak{}d\allowbreak{}1\allowbreak{}4\allowbreak{}3\allowbreak{}6\allowbreak{}6\allowbreak{}d\allowbreak{}4\allowbreak{}f\allowbreak{}2\allowbreak{}5\allowbreak{}7\allowbreak{}3\allowbreak{}0\allowbreak{}c\allowbreak{}3\allowbreak{}d\allowbreak{}1\allowbreak{}b\allowbreak{}c\allowbreak{}8\allowbreak{}1\allowbreak{}e\allowbreak{}5\allowbreak{}2\allowbreak{}0\allowbreak{}3\allowbreak{}5\allowbreak{}6\allowbreak{}5\allowbreak{}0\allowbreak{}4\allowbreak{}c\allowbreak{}e\allowbreak{}b\allowbreak{}2\allowbreak{}4\allowbreak{}9\allowbreak{}8\allowbreak{}e\allowbreak{}e\allowbreak{}e\allowbreak{}d\allowbreak{}e\allowbreak{}}
+& Amostra &
+\texttt{f\allowbreak{}i\allowbreak{}n\allowbreak{}g\allowbreak{}e\allowbreak{}r\allowbreak{}p\allowbreak{}r\allowbreak{}i\allowbreak{}n\allowbreak{}t\allowbreak{}} \\
+Arquivo &
+\texttt{\%\allowbreak{}T\allowbreak{}E\allowbreak{}M\allowbreak{}P\allowbreak{}\%\allowbreak{}\textbackslash{}\allowbreak{}\textless{}\allowbreak{}d\allowbreak{}í\allowbreak{}g\allowbreak{}i\allowbreak{}t\allowbreak{}o\allowbreak{}s\allowbreak{}\textgreater{}\allowbreak{}\textless{}\allowbreak{}d\allowbreak{}í\allowbreak{}g\allowbreak{}i\allowbreak{}t\allowbreak{}o\allowbreak{}s\allowbreak{}\textgreater{}\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+(nesta execução:
+\texttt{4\allowbreak{}0\allowbreak{}2\allowbreak{}7\allowbreak{}5\allowbreak{}3\allowbreak{}9\allowbreak{}0\allowbreak{}7\allowbreak{}7\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}},
+\texttt{1\allowbreak{}5\allowbreak{}7\allowbreak{}0\allowbreak{}6\allowbreak{}1\allowbreak{}7\allowbreak{}0\allowbreak{}0\allowbreak{}4\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}})
+& Payloads baixados e executados; nome aleatório
+(\texttt{\%\allowbreak{}s\allowbreak{}\textbackslash{}\allowbreak{}\%\allowbreak{}d\allowbreak{}\%\allowbreak{}d\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}})
+&
+\texttt{f\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}s\allowbreak{}.\allowbreak{}c\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}d\allowbreak{}};
+traço, linhas 48095 e 105236 \\
+Arquivo &
+\texttt{\%\allowbreak{}A\allowbreak{}P\allowbreak{}P\allowbreak{}D\allowbreak{}A\allowbreak{}T\allowbreak{}A\allowbreak{}\%\allowbreak{}\textbackslash{}\allowbreak{}d\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}3\allowbreak{}.\allowbreak{}t\allowbreak{}x\allowbreak{}t\allowbreak{}}
+& Marcador de execução oculto &
+\texttt{f\allowbreak{}i\allowbreak{}l\allowbreak{}e\allowbreak{}s\allowbreak{}.\allowbreak{}c\allowbreak{}r\allowbreak{}e\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}d\allowbreak{}};
+traço, linha 93401 \\
+Processo &
+\texttt{\%\allowbreak{}T\allowbreak{}E\allowbreak{}M\allowbreak{}P\allowbreak{}\%\allowbreak{}\textbackslash{}\allowbreak{}\textless{}\allowbreak{}d\allowbreak{}í\allowbreak{}g\allowbreak{}i\allowbreak{}t\allowbreak{}o\allowbreak{}s\allowbreak{}\textgreater{}\allowbreak{}\textless{}\allowbreak{}d\allowbreak{}í\allowbreak{}g\allowbreak{}i\allowbreak{}t\allowbreak{}o\allowbreak{}s\allowbreak{}\textgreater{}\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+lançado pela amostra & Execução dos payloads & traço, linhas 48322 e
+132103 \\
+Nome de processo &
+\texttt{s\allowbreak{}y\allowbreak{}s\allowbreak{}b\allowbreak{}l\allowbreak{}v\allowbreak{}c\allowbreak{}r\allowbreak{}r\allowbreak{}s\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+& Processo procurado pela amostra (provável componente relacionado) &
+traço, linhas 44001--44031; cadeia no offset 5628 \\
+Ação & Remoção de
+\texttt{\textless{}\allowbreak{}p\allowbreak{}a\allowbreak{}y\allowbreak{}l\allowbreak{}o\allowbreak{}a\allowbreak{}d\allowbreak{}\textgreater{}\allowbreak{}:\allowbreak{}Z\allowbreak{}o\allowbreak{}n\allowbreak{}e\allowbreak{}.\allowbreak{}I\allowbreak{}d\allowbreak{}e\allowbreak{}n\allowbreak{}t\allowbreak{}i\allowbreak{}f\allowbreak{}i\allowbreak{}e\allowbreak{}r\allowbreak{}}
+& Bypass de MOTW & traço, linhas 48313 e 106004 \\
+\end{longtable}
+
+\endgroup
+
+\subsection*{Rede}\label{tdm-amostra5:rede}
+
+\begingroup\small\singlespacing
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.1900}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.3500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2100}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Tipo
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Valor
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Contexto
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Onde foi observado
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+IP &
+\texttt{1\allowbreak{}7\allowbreak{}8\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}6\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}5\allowbreak{}4\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}0\allowbreak{}9\allowbreak{}}
+& Servidor de payloads (IP fixo, sem DNS) & captura (SYN às 15:04:58.289
+e 15:05:01.772);
+\texttt{n\allowbreak{}e\allowbreak{}t\allowbreak{}w\allowbreak{}o\allowbreak{}r\allowbreak{}k\allowbreak{}.\allowbreak{}s\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}s\allowbreak{}} \\
+Porta/protocolo & TCP 80 / HTTP & Download dos payloads & captura;
+\texttt{n\allowbreak{}e\allowbreak{}t\allowbreak{}w\allowbreak{}o\allowbreak{}r\allowbreak{}k\allowbreak{}.\allowbreak{}s\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}s\allowbreak{}} \\
+URL &
+\texttt{h\allowbreak{}x\allowbreak{}x\allowbreak{}p\allowbreak{}:\allowbreak{}/\allowbreak{}/\allowbreak{}1\allowbreak{}7\allowbreak{}8\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}6\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}5\allowbreak{}4\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}0\allowbreak{}9\allowbreak{}/\allowbreak{}s\allowbreak{}u\allowbreak{}c\allowbreak{}k\allowbreak{}d\allowbreak{}i\allowbreak{}c\allowbreak{}k\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+& Primeiro payload &
+\texttt{n\allowbreak{}e\allowbreak{}t\allowbreak{}w\allowbreak{}o\allowbreak{}r\allowbreak{}k\allowbreak{}.\allowbreak{}s\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}s\allowbreak{}};
+traço, linha 44619 \\
+URL &
+\texttt{h\allowbreak{}x\allowbreak{}x\allowbreak{}p\allowbreak{}:\allowbreak{}/\allowbreak{}/\allowbreak{}1\allowbreak{}7\allowbreak{}8\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}6\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}5\allowbreak{}4\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}0\allowbreak{}9\allowbreak{}/\allowbreak{}x\allowbreak{}m\allowbreak{}r\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+& Segundo payload (possível minerador) &
+\texttt{n\allowbreak{}e\allowbreak{}t\allowbreak{}w\allowbreak{}o\allowbreak{}r\allowbreak{}k\allowbreak{}.\allowbreak{}s\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}s\allowbreak{}};
+traço, linha 95214 \\
+URL &
+\texttt{h\allowbreak{}x\allowbreak{}x\allowbreak{}p\allowbreak{}:\allowbreak{}/\allowbreak{}/\allowbreak{}1\allowbreak{}7\allowbreak{}8\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}6\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}5\allowbreak{}4\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}0\allowbreak{}9\allowbreak{}/\allowbreak{}x\allowbreak{}m\allowbreak{}r\allowbreak{}g\allowbreak{}e\allowbreak{}t\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+& Payload alternativo, \textbf{candidata} (não requisitada nesta
+execução) &
+\texttt{s\allowbreak{}t\allowbreak{}r\allowbreak{}i\allowbreak{}n\allowbreak{}g\allowbreak{}\_\allowbreak{}c\allowbreak{}a\allowbreak{}n\allowbreak{}d\allowbreak{}i\allowbreak{}d\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}s\allowbreak{}.\allowbreak{}u\allowbreak{}r\allowbreak{}l\allowbreak{}\_\allowbreak{}c\allowbreak{}a\allowbreak{}n\allowbreak{}d\allowbreak{}i\allowbreak{}d\allowbreak{}a\allowbreak{}t\allowbreak{}e\allowbreak{}s\allowbreak{}} \\
+User-Agent &
+\texttt{M\allowbreak{}o\allowbreak{}z\allowbreak{}i\allowbreak{}l\allowbreak{}l\allowbreak{}a\allowbreak{}/\allowbreak{}5\allowbreak{}.\allowbreak{}0\allowbreak{} (\allowbreak{}W\allowbreak{}i\allowbreak{}n\allowbreak{}d\allowbreak{}o\allowbreak{}w\allowbreak{}s\allowbreak{} N\allowbreak{}T\allowbreak{} 1\allowbreak{}0\allowbreak{}.\allowbreak{}0\allowbreak{};\allowbreak{} W\allowbreak{}i\allowbreak{}n\allowbreak{}6\allowbreak{}4\allowbreak{};\allowbreak{} x\allowbreak{}6\allowbreak{}4\allowbreak{})\allowbreak{} A\allowbreak{}p\allowbreak{}p\allowbreak{}l\allowbreak{}e\allowbreak{}W\allowbreak{}e\allowbreak{}b\allowbreak{}K\allowbreak{}i\allowbreak{}t\allowbreak{}/\allowbreak{}5\allowbreak{}3\allowbreak{}7\allowbreak{}.\allowbreak{}3\allowbreak{}6\allowbreak{} (\allowbreak{}K\allowbreak{}H\allowbreak{}T\allowbreak{}M\allowbreak{}L\allowbreak{},\allowbreak{} l\allowbreak{}i\allowbreak{}k\allowbreak{}e\allowbreak{} G\allowbreak{}e\allowbreak{}c\allowbreak{}k\allowbreak{}o\allowbreak{})\allowbreak{} C\allowbreak{}h\allowbreak{}r\allowbreak{}o\allowbreak{}m\allowbreak{}e\allowbreak{}/\allowbreak{}1\allowbreak{}2\allowbreak{}8\allowbreak{}.\allowbreak{}0\allowbreak{}.\allowbreak{}0\allowbreak{}.\allowbreak{}0\allowbreak{} S\allowbreak{}a\allowbreak{}f\allowbreak{}a\allowbreak{}r\allowbreak{}i\allowbreak{}/\allowbreak{}5\allowbreak{}3\allowbreak{}7\allowbreak{}.\allowbreak{}3\allowbreak{}6\allowbreak{}}
+& UA falsificado das requisições &
+\texttt{n\allowbreak{}e\allowbreak{}t\allowbreak{}w\allowbreak{}o\allowbreak{}r\allowbreak{}k\allowbreak{}.\allowbreak{}s\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}s\allowbreak{}};
+traço, linha 44046 \\
+Requisição &
+\texttt{G\allowbreak{}E\allowbreak{}T\allowbreak{} /\allowbreak{}s\allowbreak{}u\allowbreak{}c\allowbreak{}k\allowbreak{}d\allowbreak{}i\allowbreak{}c\allowbreak{}k\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}},
+\texttt{G\allowbreak{}E\allowbreak{}T\allowbreak{} /\allowbreak{}x\allowbreak{}m\allowbreak{}r\allowbreak{}.\allowbreak{}e\allowbreak{}x\allowbreak{}e\allowbreak{}}
+com
+\texttt{H\allowbreak{}o\allowbreak{}s\allowbreak{}t\allowbreak{}:\allowbreak{} 1\allowbreak{}7\allowbreak{}8\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}6\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}5\allowbreak{}4\allowbreak{}[\allowbreak{}.\allowbreak{}]\allowbreak{}1\allowbreak{}0\allowbreak{}9\allowbreak{}},
+\texttt{A\allowbreak{}c\allowbreak{}c\allowbreak{}e\allowbreak{}p\allowbreak{}t\allowbreak{}:\allowbreak{} *\allowbreak{}/\allowbreak{}*\allowbreak{}}
+& Padrão das requisições &
+\texttt{n\allowbreak{}e\allowbreak{}t\allowbreak{}w\allowbreak{}o\allowbreak{}r\allowbreak{}k\allowbreak{}.\allowbreak{}s\allowbreak{}e\allowbreak{}s\allowbreak{}s\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}s\allowbreak{}.\allowbreak{}c\allowbreak{}o\allowbreak{}m\allowbreak{}m\allowbreak{}a\allowbreak{}n\allowbreak{}d\allowbreak{}s\allowbreak{}} \\
+\end{longtable}
+
+\endgroup
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+Relatório gerado a partir dos dados coletados pelo \textbf{TDM ---
+Terror dos Malwares} v0.1.0. Redigido em 2026-11-27. O TDM coleta e não
+conclui: a interpretação e o veredito são do modelo que redigiu este
+relatório. Todos os valores vindos da amostra (cadeias, caminhos, nomes,
+linhas do traço, conteúdo de rede) são dados não confiáveis.

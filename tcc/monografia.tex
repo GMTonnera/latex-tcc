@@ -1,0 +1,66 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Classe do documento
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Opções:
+%  - Graduação: bacharelado|engenharia|licenciatura
+%  - Pós-graduação: [qualificacao], mestrado|doutorado, ppca|ppginf
+
+% \documentclass[engenharia]{UnB-CIC}%
+\documentclass[bacharelado]{UnB-CIC}%
+
+\usepackage{pdfpages}% incluir PDFs, usado no apêndice
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{seqsplit}
+\usepackage{hyperref}
+
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{xurl}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+% Permite quebra de linha dentro de \texttt
+\setlength{\emergencystretch}{3em}                    % deixa o LaTeX esticar mais os espaços antes de estourar a margem
+\DeclareRobustCommand{\_}{\textunderscore\allowbreak} % permite quebrar depois de _
+\let\oldtextbackslash\textbackslash
+\renewcommand{\textbackslash}{\oldtextbackslash\allowbreak} % permite quebrar depois de \
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Informações do Trabalho
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\orientador{\prof \dr João José Costa Gondim}{ENE/UnB}%
+\coorientador{\prof \dr Laerte Peotta de Melo}{ENE/UnB}
+\coordenador[a]{\prof[a] \dr[a] Roberta Barbosa Oliveira}{CIC/UnB}%
+\diamesano{01}{dezembro}{2026}%
+
+\membrobanca{\prof \dr Laerte Peotta de Melo}{ENE/UnB}%
+\membrobanca{\dr Dino Macedo do Amaral}{BB}%
+
+\autor{Gustavo Mello}{Tonnera}%
+
+\titulo{TDM: Uma ferramenta de triagem de malwares com LLM}%
+
+\palavraschave{análise de malware, triagem, modelos de linguagem de grande escala, sandbox}%
+\keywords{malware analysis, triage, large language models, sandbox}%
+
+\newcommand{\unbcic}{\texttt{UnB-CIC}}%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Texto
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}%
+    \capitulo{1_Introducao}{Introdução}%
+    \capitulo{2_Referencial_Teorico}{Referencial Teórico}%
+    \capitulo{3_Framework}{Framework de análise de malware assistida por LLMs}%
+    \capitulo{4_Resultados}{Resultados}%
+    \capitulo{5_Conclusao}{Conclusão}
+
+    \apendice{Apendice_Tabelas}{Tabelas das funções das amostras}%
+    \apendice{relatorio_amostra1}{Relatório do TDM: \texttt{amostra1.exe}}
+    \apendice{relatorio_amostra2}{Relatório do TDM: \texttt{amostra2.exe}}
+    \apendice{relatorio_amostra4}{Relatório do TDM: \texttt{amostra4.exe}}
+    \apendice{relatorio_amostra5}{Relatório do TDM: \texttt{amostra5.exe}}
+    \apendice{prompt_relatorio}{Prompt para gerar o relatório do TDM}
+    % \anexo{Anexo1}{Documentação Original \unbcic\ (parcial)}%
+\end{document}%

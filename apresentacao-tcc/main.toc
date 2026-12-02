@@ -1,0 +1,23 @@
+\babel@toc {brazilian}{}\relax 
+\beamer@sectionintoc {1}{Contexto e Problema}{2}{0}{1}
+\beamer@subsectionintoc {1}{1}{DBIR 2026}{2}{0}{1}
+\beamer@subsectionintoc {1}{2}{Análise de malware}{4}{0}{1}
+\beamer@subsectionintoc {1}{3}{Uso de LLMs na análise de malware}{5}{0}{1}
+\beamer@subsectionintoc {1}{4}{Visão geral do TDM}{6}{0}{1}
+\beamer@sectionintoc {2}{O TDM}{7}{0}{2}
+\beamer@subsectionintoc {2}{1}{Análise estática básica}{7}{0}{2}
+\beamer@subsectionintoc {2}{2}{Análise dinâmica básica}{8}{0}{2}
+\beamer@subsectionintoc {2}{3}{Servidor MCP e relatório}{9}{0}{2}
+\beamer@sectionintoc {3}{Avaliação e Resultados}{10}{0}{3}
+\beamer@subsectionintoc {3}{1}{Metodologia de avaliação}{10}{0}{3}
+\beamer@subsectionintoc {3}{2}{Resultados TDM: amostra1.exe (vshell)}{11}{0}{3}
+\beamer@subsectionintoc {3}{3}{Resultados TDM: amostra2.exe (RemusStealer)}{12}{0}{3}
+\beamer@subsectionintoc {3}{4}{Resultados TDM: amostra4.exe (SalatStealer)}{13}{0}{3}
+\beamer@subsectionintoc {3}{5}{Resultados TDM: amostra5.exe (phorpiex)}{14}{0}{3}
+\beamer@sectionintoc {4}{Conclusão}{15}{0}{4}
+\beamer@subsectionintoc {4}{1}{Conclusão}{15}{0}{4}
+\beamer@subsectionintoc {4}{2}{Limitações}{16}{0}{4}
+\beamer@sectionintoc {5}{Referências}{17}{0}{5}
+\beamer@subsectionintoc {5}{1}{Referências}{17}{0}{5}
+\beamer@subsectionintoc {5}{2}{Referências}{18}{0}{5}
+\beamer@subsectionintoc {5}{3}{Referências}{19}{0}{5}

@@ -1,0 +1,399 @@
+%% Apresentação do TCC: TDM, uma ferramenta de triagem de malwares com LLM
+%% Tema: UnBeamer (UnB). Compilar com: pdflatex main.tex (duas vezes)
+\documentclass[aspectratio=169]{UnBeamer}%
+
+\usepackage[brazilian]{babel}%
+\usepackage[utf8]{inputenc}%
+\usepackage[T1]{fontenc}%
+\usepackage{lmodern}%
+\usepackage{booktabs}%
+\usepackage{array}%
+\usepackage{colortbl}%
+\usepackage{tikz}%
+
+%% ------------ Autor, Título, etc. ------------ %%
+\title[TDM: triagem de malwares com LLM]{TDM: Uma ferramenta de triagem de malwares com LLM}%
+\author[Gustavo Tonnera]{Gustavo Mello Tonnera\\%
+  {\footnotesize Orientador: Prof. Dr. João José Costa Gondim\\%
+  Coorientador: Prof. Dr. Laerte Peotta de Melo}}%
+\institute[CIC]{Departamento de Ciência da Computação\\%
+                Universidade de Brasília}%
+\date[2026]{Trabalho de Conclusão de Curso\\Brasília, 2026}%
+
+%% ------------ Comandos auxiliares ------------ %%
+\newcommand{\bignum}[2]{{\centering{\fontsize{26}{28}\selectfont\color{blueUnB}\textbf{#1}}\\[-2pt]{\small #2}\par\vspace{0.9em}}}
+\newcommand{\enquote}[1]{``#1''}
+\newcommand{\ok}{\textcolor{greenUnB}{\textbf{\checkmark}}}
+\newcommand{\nok}{\textcolor{redUnB}{\textbf{$\times$}}}
+\newcommand{\cfg}[1]{\texttt{\small #1}}
+\setbeamertemplate{itemize items}{-}
+\setbeamertemplate{bibliography item}[text]
+
+%% ------------ Documento ------------ %%
+\begin{document}%
+  \frame{\titlepage}%
+
+%% =========================================================
+\section{Contexto e Problema}%
+
+  \subsection{DBIR 2026}%
+  \begin{frame}%
+    \begin{columns}[T]
+      \column{.31\textwidth}
+        \bignum{63\%}{das violações envolveram malware}
+      \column{.31\textwidth}
+        \bignum{48\%}{das violações tiveram o uso de ransomware}
+      \column{.31\textwidth}
+        \bignum{$\sim$15}{técnicas do MITRE ATT\&CK com apoio de IA}
+    \end{columns}
+  \end{frame}%
+
+  \begin{frame}%
+    \begin{center}
+      \includegraphics[width=.86\textwidth]{graph-malware.png}\\[2pt]
+      {\footnotesize Evolução das ações envolvidas nas violações, 2020--2026 (malware em amarelo). Fonte: Verizon DBIR 2026 \cite{dbir}.}
+    \end{center}
+  \end{frame}%
+
+  \subsection{Análise de malware}%
+  \begin{frame}%
+    \normalsize
+    \begin{columns}[T]
+      \column{.52\textwidth}
+        \begin{itemize}
+          \item \textbf{Análise Estática}
+          \begin{itemize}
+            \item Sem execução do arquivo;
+            \item Engenharia reversa (avançado).
+          \end{itemize}
+          \item[] \vspace{1.2em}
+          \item \textbf{Análise Dinâmica}
+          \begin{itemize}
+            \item Execução do arquivo (Sandboxes);
+            \item Execução em depuradores (avançado).
+          \end{itemize}
+        \end{itemize}
+      \column{.44\textwidth}
+        \begin{alertblock}[\textwidth]{Gargalo}
+          \small O volume de malwares está aumentando e o processo de análise de malware é extremamente manual e depende de um conhecimento especializado.
+        \end{alertblock}
+    \end{columns}
+  \end{frame}%
+
+  \subsection{Uso de LLMs na análise de malware}%
+  \begin{frame}%
+    \centering
+    \begin{tikzpicture}[
+        card/.style={draw=none, fill=white, rounded corners=3pt, minimum height=1.05cm, align=left, inner sep=5pt, font=\footnotesize},
+        panel/.style={rounded corners=5pt, draw=none}
+      ]
+      % painel de código
+      \fill[panel, blueUnB!15] (0,0) rectangle (7.6,4.5);
+      \node[anchor=west, font=\small\bfseries, text=blueUnB] at (0.25,4.1) {Análise e descrição de código};
+      \node[card, anchor=north west, text width=6.9cm] at (0.35,3.7) {\textbf{Mal-LLM} \cite{malllm}\\ Explica código-fonte Python};
+      \node[card, anchor=north west, text width=6.9cm] at (0.35,2.5) {\textbf{MalSight} \cite{malsight}\\ Resume pseudocódigo de binários};
+      \node[card, anchor=north west, text width=6.9cm] at (0.35,1.3) {\textbf{AppPoet} \cite{apppoet}\\ Descreve o comportamento de apps Android};
+      % painel de artefatos
+      \fill[panel, greenUnB!25] (8.0,0) rectangle (12.9,4.5);
+      \node[anchor=west, font=\small\bfseries, text=greenUnB!60!black] at (8.25,4.1) {Interpretação de artefatos};
+      \node[card, anchor=north west, text width=4.2cm] at (8.35,3.7) {\textbf{PE2Prompt} \cite{pe2prompt}\\ Classifica atributos estáticos de PE};
+    \end{tikzpicture}
+  \end{frame}%
+
+  \subsection{Visão geral do TDM}%
+  \begin{frame}%
+    \small
+    \textbf{Terror dos Malwares (TDM):} ferramenta de triagem de executáveis PE que automatiza as análises estática e dinâmica básicas em \textit{containers} e usa um LLM como núcleo interpretativo.
+    \vspace{0.3em}
+    \begin{center}
+      \includegraphics[width=.62\textwidth]{framework-analise.png}
+    \end{center}
+    \vspace{0.1em}
+    \begin{alertblock}[\textwidth]{Atenção!}
+      \footnotesize LLMs podem alucinar \cite{llmsurvey}.
+    \end{alertblock}
+  \end{frame}%
+
+%% =========================================================
+\section{O TDM}%
+
+  \subsection{Análise estática básica}%
+  \begin{frame}%
+    \small
+    \begin{columns}[T]
+      \column{.62\textwidth}
+        \textbf{Artefatos gerados:}
+        \begin{itemize}
+          \item \textbf{Tipo e \textit{hashes}:} MD5, SHA-1, SHA-256 e ssdeep identificam a amostra e variantes similares
+          \item \textbf{Detecções de antivírus:} parecer de cada motor e veredito (VirusTotal)
+          \item \textbf{Regras YARA:} famílias e técnicas conhecidas que casaram com a amostra
+          \item \textbf{Capacidades (CAPA):} mapeamento de capacidades
+          \item \textbf{Estrutura do PE:} seções, entropia, importações e exportações
+          \item \textbf{\textit{Strings} (FLOSS):} candidatas a indicadores, inclusive as ofuscadas
+        \end{itemize}
+      \column{.34\textwidth}
+        \begin{exampleblock}[\textwidth]{Contêiner REMnux}
+          Os artefatos são gerados sem executar a amostra, em um contêiner Docker baseado no REMnux.
+        \end{exampleblock}
+    \end{columns}
+  \end{frame}%
+
+  \subsection{Análise dinâmica básica}%
+  \begin{frame}%
+    \small
+    \begin{columns}[T]
+      \column{.62\textwidth}
+        \textbf{Artefatos gerados:}
+        \begin{itemize}
+          \item \textbf{Execução:} processos criados, código de saída e duração
+          \item \textbf{Chamadas à API do Windows:} traço do canal \textit{relay} do Wine
+          \item \textbf{Arquivos:} criados, alterados e removidos
+          \item \textbf{Registros do Windows:} chaves e valores alterados
+          \item \textbf{Pacotes de rede:} consultas DNS, sessões do INetSim e captura \texttt{.pcap}
+        \end{itemize}
+      \column{.34\textwidth}
+        \begin{exampleblock}[\textwidth]{Ambiente de execução}
+          Execução única de até 300 s, com Wine em contêiner Kata (microVM) e rede simulada por INetSim, dnsmasq e tcpdump.
+        \end{exampleblock}
+    \end{columns}
+  \end{frame}%
+
+  \subsection{Servidor MCP e relatório}%
+  \begin{frame}%
+    \small
+    \begin{columns}[T,onlytextwidth]
+      \column{.46\textwidth}
+        \begin{block}[\textwidth]{Servidor MCP}
+          \footnotesize O LLM inicia análises e consulta artefatos sem carregá-los todos no contexto:\\[2pt]
+          \cfg{tdm\_start\_analysis}\\
+          \cfg{tdm\_get\_summary}\\
+          \cfg{tdm\_get\_result}
+        \end{block}
+        \vspace{1em}
+        \begin{exampleblock}[\textwidth]{Prompt estruturado}
+          \footnotesize Entregue por \cfg{tdm\_report\_prompt}: papel de analista, roteiro de coleta, regras contra alucinações e verificações finais.
+        \end{exampleblock}
+      \column{.46\textwidth}
+        \begin{block}[\textwidth]{Estrutura do relatório}
+          \begin{enumerate}
+            \setlength{\itemsep}{0.4em}
+            \item Cabeçalho
+            \item Informações gerais
+            \item Funcionalidades da amostra
+            \item Classificação
+            \item IoCs
+          \end{enumerate}
+        \end{block}
+    \end{columns}
+  \end{frame}%
+
+%% =========================================================
+\section{Avaliação e Resultados}%
+
+  \subsection{Metodologia de avaliação}%
+  \begin{frame}%
+    \normalsize
+    \begin{enumerate}
+      \item Seleção de amostras (MalwareBazaar)
+      \item Análise das amostras no TDM
+      \item Verificação das informações com engenharia reversa (Ghidra)
+    \end{enumerate}
+    \vspace{0.2em}
+    \begin{block}[\textwidth]{Prompt usado}
+      \footnotesize Realize a análise estática e dinâmica da amostra <nome> usando o tdm. Em seguida, escreva um relatório com base nas informações coletadas usando a tool do tdm.
+    \end{block}
+    \vspace{0.1em}
+    \begin{alertblock}[\textwidth]{Amostra descartada}
+      \footnotesize A amostra da família njRAT é um binário .NET e o Ghidra não possui suporte para decompilação desse tipo de arquivo.
+    \end{alertblock}
+  \end{frame}%
+
+  \subsection{Resultados TDM: amostra1.exe (vshell)}%
+  \begin{frame}%
+    \small
+    \begin{columns}[T]
+      \column{.92\textwidth}
+        \begin{itemize}
+          \item \textbf{Classificação:} Maliciosa;
+          \item \textbf{Funcionalidades:}
+          \begin{enumerate}
+            \item Resolução dinâmica de APIs e ofuscação de \textit{strings} \ok
+            \item Verificação de arquivo-marcador em \texttt{\%TEMP\%} \ok
+            \item Comunicação com C2 \ok
+            \item Carga de estágio seguinte (prevista, não observada) \ok
+            \item Retardo entre tentativas de conexão \ok
+          \end{enumerate}
+          \item \textbf{IoCs (8):} 4 hashes da amostra, arquivo-marcador \texttt{\%TEMP\%\textbackslash log\_de.log}, IP do servidor, porta do servidor e protocolo de rede e \textit{beacon} de reconexão (SYN a cada ${\sim}$10 s).
+        \end{itemize}
+    \end{columns}
+  \end{frame}%
+
+  \subsection{Resultados TDM: amostra2.exe (RemusStealer)}%
+  \begin{frame}%
+    \small
+    \begin{columns}[T]
+      \column{.92\textwidth}
+        \begin{itemize}
+          \item \textbf{Classificação:} Maliciosa;
+          \item \textbf{Funcionalidades:}
+          \begin{enumerate}
+            \setcounter{enumi}{5}
+            \item Carregador com \textit{payload} cifrado embutido \ok
+            \item Ofuscação de \textit{strings} e resolução dinâmica de APIs \ok
+            \item Evasão e antianálise \nok
+            \item Descoberta do sistema \nok
+            \item Finalidade de \textit{infostealer} (hipótese sobre o \textit{payload}) \nok
+          \end{enumerate}
+          \item \textbf{IoCs (7):} 4 hashes da amostra, hash da seção \texttt{.cfg}, início do Base64 e a sequência de decifração (\texttt{bcrypt.dll} $\rightarrow$ AES $\rightarrow$ \texttt{BCryptDecrypt}).
+        \end{itemize}
+    \end{columns}
+  \end{frame}%
+
+  \subsection{Resultados TDM: amostra4.exe (SalatStealer)}%
+  \begin{frame}%
+    \small
+    \begin{columns}[T]
+      \column{.92\textwidth}
+        \begin{itemize}
+          \item \textbf{Classificação:} Maliciosa;
+          \item \textbf{Funcionalidades:}
+          \begin{enumerate}
+            \setcounter{enumi}{10}
+            \item \textit{Dropper}: desempacota, grava e executa o \textit{payload} \ok
+            \item Execução com atributos estendidos de processo \ok
+            \item Descoberta do sistema e da vítima \nok
+            \item Mutex de instância única e marcador em disco \ok
+            \item Comunicação com C2 (domínios \texttt{.ton}, blockchain TON) \ok
+            \item Coleta de credenciais (prevista pelos antivírus) \ok
+            \item Antianálise e evasão \ok
+          \end{enumerate}
+          \item \textbf{IoCs (15):} 3 hashes, \texttt{\%TEMP\%\textbackslash a2d322ad602fbbb6.exe} (12,5~MB), mutex \texttt{Global\textbackslash WEBR\_V4CTHH83SX7G}, domínio \texttt{sa1atik.cn} e \textit{beacon} de 15 s.
+        \end{itemize}
+    \end{columns}
+  \end{frame}%
+
+  \subsection{Resultados TDM: amostra5.exe (phorpiex)}%
+  \begin{frame}%
+    \small
+    \begin{columns}[T]
+      \column{.92\textwidth}
+        \begin{itemize}
+          \item \textbf{Classificação:} Maliciosa;
+          \item \textbf{Funcionalidades:}
+          \begin{enumerate}
+            \setcounter{enumi}{17}
+            \item Download e execução de \textit{payloads} \ok
+            \item Remoção do \textit{Mark-of-the-Web} \ok
+            \item Descoberta de processos (\texttt{sysblvcrrs.exe}) \ok
+            \item Arquivo-marcador oculto e descoberta do sistema \ok
+            \item Atraso de execução \ok
+            \item Antidepuração \nok
+          \end{enumerate}
+          \item \textbf{IoCs (15):} 3 hashes da amostra, remoção de \texttt{Zone.Identifier}, IP e URLs dos \textit{payloads}, \textit{User-Agent} do Chrome 128 e padrão das requisições GET.
+        \end{itemize}
+    \end{columns}
+  \end{frame}%
+
+%% =========================================================
+\section{Conclusão}%
+
+  \subsection{Conclusão}%
+  \begin{frame}%
+    \vspace{2.5em}
+    \begin{columns}[T]
+      \column{.31\textwidth}
+        \bignum{4/4}{amostras classificadas como maliciosas}
+      \column{.31\textwidth}
+        \bignum{78\%}{das funcionalidades confirmadas (18 de 23)}
+      \column{.31\textwidth}
+        \bignum{45}{IoCs: hashes, C2, mutexes e arquivos-marcadores}
+    \end{columns}
+  \end{frame}%
+
+  \subsection{Limitações}%
+  \begin{frame}%
+    \small
+    \begin{columns}[T]
+      \column{.48\textwidth}
+        \begin{alertblock}[\textwidth]{Ferramenta}
+          \begin{itemize}
+            \item Rede simulada: sem respostas reais dos servidores
+            \item Wine não reproduz o Windows (versão, configuração)
+            \item Cobre só a triagem, sem as etapas avançadas
+            \item Execução única de 300 s
+            \item Arquivos gravados não são reanalisados
+          \end{itemize}
+        \end{alertblock}
+      \column{.48\textwidth}
+        \begin{exampleblock}[\textwidth]{Relatório}
+          \begin{itemize}
+            \item Erros na interpretação de artefatos estáticos e dinâmicos
+            \item Funcionalidades sem padronização
+            \item Comportamentos omitidos
+          \end{itemize}
+        \end{exampleblock}
+        \vspace{0.2em}
+        \begin{block}[\textwidth]{Estudo}
+          \begin{itemize}
+            \item Validação com poucas amostras
+            \item Falta de amostras benignas na validação
+            \item IoCs avaliados apenas qualitativamente
+          \end{itemize}
+        \end{block}
+    \end{columns}
+  \end{frame}%
+
+%% =========================================================
+\section{Referências}%
+
+  \subsection{Referências}%
+  \begin{frame}%
+    \scriptsize
+    \begin{thebibliography}{99}
+      \bibitem[1]{dbir} Verizon Business. \textit{2026 Data Breach Investigations Report}. Relatório Técnico, 2026.
+      \bibitem[2]{pma} Sikorski, M.; Honig, A. \textit{Practical Malware Analysis}. No Starch Press, 2012.
+      \bibitem[3]{llmsurvey} Zhao, W. X. et al. A survey of large language models, 2023. arXiv:2303.18223, v19.
+      \bibitem[4]{malllm} Xue, D. et al. Poster: An exploration of large language models in malicious source code detection. CCS '24, ACM, 2024.
+      \bibitem[5]{apppoet} Zhao, W.; Wu, J.; Meng, Z. AppPoet: Large language model based android malware detection via multi-view prompt engineering, 2024.
+      \bibitem[6]{pe2prompt} Sun, Y.; Masum, M. PE2Prompt: a large language model-native framework for interpretable static malware analysis. \textit{Knowledge-Based Systems}, 351:116854, 2026.
+      \bibitem[7]{malsight} Lu, H. et al. MALSIGHT: Exploring malicious source code and benign pseudocode for iterative binary malware summarization. \textit{IEEE TIFS}, 20:6733--6747, 2025.
+      \bibitem[8]{felter} Felter, W. et al. An updated performance comparison of virtual machines and Linux containers. IBM Research, RC25482, 2014.
+      \bibitem[9]{morabito} Morabito, R.; Kjällman, J.; Komu, M. Hypervisors vs. lightweight virtualization: A performance comparison. IC2E, IEEE, 2015.
+      \bibitem[10]{sharma} Sharma, P. et al. Containers and virtual machines at scale: A comparative study. Middleware '16, ACM, 2016.
+    \end{thebibliography}
+  \end{frame}%
+
+  \subsection{Referências}%
+  \begin{frame}%
+    \scriptsize
+    \begin{thebibliography}{99}
+      \bibitem[11]{soltesz} Soltesz, S. et al. Container-based operating system virtualization: A scalable, high-performance alternative to hypervisors. EuroSys '07, ACM, 2007.
+      \bibitem[12]{kata1} Kata Containers. Kata containers: The speed of containers, the security of VMs. https://katacontainers.io/.
+      \bibitem[13]{kata2} Kata Containers. Kata containers architecture. GitHub. https://github.com/kata-containers/kata-containers/.
+      \bibitem[14]{wine1} WineHQ. About wine. https://www.winehq.org/about.
+      \bibitem[15]{wine2} WineHQ. Wine FAQ: How good is wine at sandboxing windows apps? https://gitlab.winehq.org/wine/wine/-/wikis/FAQ.
+      \bibitem[16]{inetsim1} Hungenberg, T.; Eckert, M. INetSim: Internet services simulation suite, 2020. https://www.inetsim.org/.
+      \bibitem[17]{inetsim2} Hungenberg, T.; Eckert, M. INetSim: Features, 2020. https://www.inetsim.org/features.html.
+      \bibitem[18]{dnsmasq} Kelley, S. Dnsmasq: network services for small networks. https://thekelleys.org.uk/dnsmasq/doc.html.
+      \bibitem[19]{mcp} Model Context Protocol. Model context protocol specification, version 2026-07-28. https://modelcontextprotocol.io/specification/2026-07-28.
+      \bibitem[20]{attack} Strom, B. E. et al. MITRE ATT\&CK: Design and philosophy. MITRE, MP180360R1, 2020.
+    \end{thebibliography}
+  \end{frame}%
+
+  \subsection{Referências}%
+  \begin{frame}%
+    \scriptsize
+    \begin{thebibliography}{99}
+      \bibitem[21]{yara} VirusTotal. YARA documentation, v4.5.0. https://yara.readthedocs.io/en/latest/.
+      \bibitem[22]{capa1} Mandiant FLARE Team. capa: The FLARE team's open-source tool to identify capabilities in executable files. GitHub. https://github.com/mandiant/capa.
+      \bibitem[23]{capa2} Ballenthin, W.; Raabe, M. capa: Automatically identify malware capabilities. Mandiant Threat Intelligence Blog, 2020.
+      \bibitem[24]{capa3} Elhamer, Y. et al. Dynamic capa: Exploring executable run-time behavior with the CAPE sandbox. Mandiant Threat Intelligence Blog, 2024.
+      \bibitem[25]{ghidra1} National Security Agency. Ghidra software reverse engineering framework. GitHub. https://github.com/NationalSecurityAgency/ghidra.
+      \bibitem[26]{ghidra2} National Security Agency. Ghidra: The software reverse engineering tool you've been waiting for is here, 2019.
+      \bibitem[27]{pe} Microsoft. PE format. Microsoft Learn, Win32 apps, 2026. https://learn.microsoft.com/en-us/windows/win32/debug/pe-format.
+      \bibitem[28]{shannon} Shannon, C. E. A mathematical theory of communication. \textit{The Bell System Technical Journal}, 27(3--4):379--423, 623--656, 1948.
+      \bibitem[29]{lyda} Lyda, R.; Hamrock, J. Using entropy analysis to find encrypted and packed malware. \textit{IEEE Security \& Privacy}, 5(2):40--45, 2007.
+    \end{thebibliography}
+  \end{frame}%
+
+\end{document}%

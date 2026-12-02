@@ -1,0 +1,411 @@
+\section{Descrição do Framework}
+\label{sec:framework}
+
+\begin{figure}[htb]
+  \centering
+  \includegraphics[width=0.8\textwidth]{img/framework-analise.png}
+  \caption{Framework de análise de malware assistido por LLM}
+  \label{fig:framework}
+\end{figure}
+
+O framework desenvolvido para cumprir com os objetivos do trabalho está representado na Figura~\ref{fig:framework}. Ele foi fortemente inspirado no processo de análise descrito em \cite{sikorski2012practical}, com duas das quatro etapas apresentadas no livro: Análise Estática Básica e Análise Dinâmica Básica. Essas duas etapas são consideradas etapas de triagem, uma vez que seu principal objetivo é conseguir determinar se a amostra é maliciosa, quais as suas principais capacidades e gerar assinaturas capazes de identificar o comportamento da amostra em redes e em hosts. Essas duas etapas foram escolhidas para compor o framework por serem capazes de serem automatizadas e seus resultados não dependerem da interpretação de analistas.
+
+O framework desenvolvido consiste em duas etapas:
+
+\begin{enumerate}[label=(\roman*)]
+    \item \textbf{Coleta de Indicadores:} Consiste na execução das duas etapas de análise citadas, gerando Artefatos Estáticos (informações resultantes da análise estática básica, como lista de imports, valor da Entropia de Shannon das seções, strings e informações do header do arquivo \gls{PE}) e Artefatos Dinâmicos (informações resultantes da análise dinâmica básica, como lista de chamadas de \gls{API}, lista de registros do sistema modificados, lista de arquivos criados e/ou modificados e pacotes de rede capturados);
+    
+    \item \textbf{Análise com \gls{LLM}:} Nessa fase, um \gls{LLM} é alimentado com os Artefatos Estáticos e Dinâmicos obtidos na fase anterior junto com um prompt, o qual fornece informações e instruções ao \gls{LLM} para que ele consiga utilizar os artefatos fornecidos para 1) Classificar o comportamento da amostra em malicioso ou não malicioso; 2) Descrever as funcionalidades observadas; 3) Se a amostra for maliciosa, gerar \glspl{IoC} capazes de identificar a amostra em hosts e em redes. 
+\end{enumerate}
+
+\section{Implementação}
+\label{sec:implementacao}
+
+O framework descrito na Seção~\ref{sec:framework} foi implementado em uma ferramenta de linha de comando chamada \gls{TDM}, escrita em Python. A ferramenta automatiza as duas etapas de coleta de indicadores, a análise estática básica e a análise dinâmica básica, e permite que um \gls{LLM} consuma os artefatos gerados para produzir o relatório técnico, por meio de um servidor \gls{MCP}.
+
+Dessa maneira, é possível inicializar análises por um terminal por meio de comandos da \gls{CLI} do \gls{TDM} ou por um agente de \gls{IA} generativa que possua o servidor \gls{MCP} do \gls{TDM} configurado, porém a implementação não suporta múltiplas análises em paralelo, ou seja, as diferentes solicitações de análises são executadas sequencialmente. Uma vez que uma análise é solicitada à ferramenta, a ferramenta inicializa containers, copia a amostra da análise para dentro deles, envia-lhes comandos para que as subetapas de cada etapa de análise solicitada sejam executadas e coleta os resultados de cada subetapa. Ao final da execução de todas as subetapas, os containers são derrubados e os artefatos das análises são gerados e armazenados em um diretório específico. Ao usar o servidor \gls{MCP}, é possível pedir ao modelo para gerar um relatório baseado nas informações coletadas com uma tool específica do servidor. 
+
+A fim de facilitar a reprodutibilidade e configuração da ferramenta em diferentes ambientes, o \gls{TDM} foi implementado com a perspectiva de usar o menor número de dependências externas possível. Uma estratégia utilizada para alcançar esse fim foi a utilização de containers, os quais são uma alternativa mais leve em relação às \glspl{VM} tradicionais. Assim, containers Docker foram usados para executar a análise estática básica. Entretanto, a capacidade de isolamento dos containers é menor que a de \glspl{VM} tradicionais, uma vez que eles compartilham o kernel do host \cite{soltesz2007container}, o que poderia colocar em risco a segurança da máquina host ao executar um malware em uma sandbox baseada em containers. Para tentar combater esse problema, containers Docker e containers Kata foram usados para implementar a sandbox que executa a análise dinâmica básica. Kata é um runtime de containers que executa cada container em uma microVM com seu próprio kernel dedicado. Dessa forma, se a amostra conseguir escapar do isolamento do container, ela infectará a microVM e não a máquina host. Além disso, uma das vantagens dos containers Kata é a possibilidade de usar a \gls{API} do Docker para gerenciá-los, alterando apenas o runtime. Infelizmente, como o Kata depende do \gls{KVM} para ser executado, não é possível executar o \gls{TDM} nativamente no Windows, mas isso pode ser contornado com o uso do \acrshort{WSL}2.
+
+Além disso, com o objetivo de ajudar a manutenção e futuras modificações na ferramenta, o \gls{TDM} implementa a arquitetura ilustrada na Figura~\ref{fig:arquitetura}. Segue abaixo uma descrição de cada uma das camadas da arquitetura. 
+
+\begin{itemize}
+    \item \textbf{Orquestrador:} Responsável por gerenciar cada análise solicitada. Ele define quais etapas executam e em que ordem devem ser executadas, usando os analisadores para inicializar cada etapa de análise. Além disso, registra a falha de cada uma sem impedir a seguinte e fecha o status final. É um \textit{singleton}, o que garante que exista no máximo uma análise em curso por vez.
+    \item \textbf{Analisador:} Responsável por conduzir uma determinada etapa de análise de acordo com seu tipo (por exemplo, analisador estático executa a análise estática básica). É chamado pelo Orquestrador e é responsável por gerenciar os containers necessários para a execução da etapa de análise. Além disso, envia comandos aos containers para que as subetapas da etapa de análise sejam executadas.
+    \item \textbf{Comando:} Responsável por executar as subetapas solicitadas pelo Analisador. Os comandos armazenam a lógica necessária para executar ferramentas dentro dos containers e resgatar, formatar e retornar ao Analisador o resultado da subetapa implementada pelo Comando. Para isso, ele usa a camada de Adaptador para acessar os containers.
+    \item \textbf{Adaptador:} É a interface entre a camada de Analisador e os containers que abstrai o gerenciamento do ciclo de vida dos containers. É usada pelo Analisador para gerenciar a subida, descida e cópia de arquivos para dentro dos containers, bem como a execução de ferramentas das subetapas das etapas de análises.
+\end{itemize}
+
+\begin{figure}[htb]
+  \centering
+  \includegraphics[width=0.9\textwidth]{img/arquitetura-tdm.png}
+  \caption{Arquitetura em camadas do TDM}
+  \label{fig:arquitetura}
+\end{figure}
+
+\subsection{Análise Estática Básica}
+\label{sec:impl-estatica}
+
+A análise estática inspeciona a amostra sem executá-la. Para implementar essa etapa, foi utilizada uma imagem Docker baseada na imagem Docker do REMnux. O REMnux é um toolkit Linux que possui uma série de ferramentas de engenharia reversa e análise de malware. A principal vantagem de usar esse toolkit é o fato de ele ser mantido por terceiros, ou seja, não é necessário se preocupar com manutenção e versionamento das ferramentas do toolkit. Entretanto, para ajudar na reprodutibilidade do estudo, a versão do REMnux usada foi fixada na versão ``v2026.27.5'', por meio do digest ``sha256:792b5ddc51074c87af4d19e868d29fa179dcd616f13846290dfaac3dd7db6b56''. 
+
+Quando a etapa é iniciada, o Orquestrador chama o Analisador Estático, o qual inicializa o container da análise estática, envia-lhe uma série de comandos para a execução das sete subetapas presentes na Tabela~\ref{tab:subetapas-estaticas} e derruba o container ao final da execução da última subetapa. A primeira subetapa, identificação do tipo do arquivo, é executada por padrão. Assim, se o \gls{TDM} for executado sem a solicitação da análise estática (opção \texttt{-s} na \gls{CLI}) e sem a solicitação da análise dinâmica (opção \texttt{-d} na \gls{CLI}) ou apenas com a solicitação da análise dinâmica, apenas essa subetapa é executada. Essa subetapa é sempre executada por dois motivos: sozinha, ela serve de triagem; e a análise dinâmica depende dela para escolher o carregador do Wine adequado à arquitetura do executável. As seis subetapas restantes são executadas apenas quando a análise estática é solicitada (opção \texttt{-s} na \gls{CLI}). 
+
+\begin{table}[htb]
+\centering
+\begin{tabular}{|p{3.6cm}|p{4.4cm}|p{6.2cm}|}
+\hline
+\textbf{Subetapa} & \textbf{Ferramentas} & \textbf{Saída principal} \\ \hline
+Tipo do arquivo & \texttt{file}, TrID & Tipo, \acrshort{MIME}, palpites do TrID, indicação de \acrshort{PE} \\ \hline
+\textit{Fingerprinting} & \texttt{md5sum}, \texttt{sha1sum}, \texttt{sha256sum}, \texttt{ssdeep} & \textit{Hashes} criptográficos e difuso \\ \hline
+Antivírus & \acrshort{API} v3 do VirusTotal (consulta por \acrshort{SHA}-256) & Parecer de cada motor, contagens, veredito de ameaça \\ \hline
+\acrshort{YARA} & \texttt{yara}, \textit{YARA-Rules} e \textit{YARA-Forge} & Regras que casaram, conjunto de origem, rótulos e metadados \\ \hline
+CAPA & \texttt{capa} & Capacidades, mapeadas para MITRE \acrshort{ATTCK} e \acrshort{MBC} \\ \hline
+Estrutura do \acrshort{PE} & \texttt{pefile}, \texttt{diec} (\textit{Detect It Easy}) & Cabeçalhos, seções, entropia, importações, exportações, \textit{overlay}, empacotadores \\ \hline
+\textit{Strings} & \texttt{strings}, \acrshort{FLOSS} & Cadeias candidatas a indicadores (\acrshortpl{URL}, \acrshortpl{IP}, caminhos) \\ \hline
+\end{tabular}
+\caption{Subetapas da análise estática básica}
+\label{tab:subetapas-estaticas}
+\end{table}
+
+\subsubsection{Análise do tipo do arquivo}
+\label{sec:impl-tipo}
+
+A primeira subetapa, denominada análise do tipo do arquivo, busca identificar se a amostra é um arquivo executável \gls{PE} usando duas ferramentas complementares: o \texttt{file} e \texttt{trid}. O \texttt{file} utiliza o \texttt{libmagic} para identificar o tipo do arquivo por assinaturas em posições fixas e fornece uma descrição legível e o tipo \gls{MIME}. O \texttt{trid} pontua o arquivo contra milhares de definições e devolve até cinco palpites do tipo do arquivo com percentual de confiança.
+
+O critério para classificar a amostra como \gls{PE} consiste na presença do \gls{MIME} extraído pelo \texttt{file}, o qual verifica a assinatura \texttt{PE\textbackslash0\textbackslash0} no local indicado pelo cabeçalho DOS. O TrID é usado para adquirir informações mais específicas sobre o arquivo, já que verifica padrões espalhados pelo arquivo e pode classificar uma amostra em \gls{PE} executável que não seja suportada na sandbox implementada na análise dinâmica básica.
+
+Após a execução das duas ferramentas, essa subetapa gera como resultado quatro informações:
+
+\begin{itemize}
+    \item \textbf{MIME da amostra:} O \gls{MIME} é um padrão usado na Web para identificar o tipo de conteúdo de um arquivo. Esse campo é usado para determinar se a amostra é um executável \gls{PE} ou não;   
+    \item \textbf{Se a amostra é um executável \gls{PE}:} Campo booleano inferido a partir do \gls{MIME} da amostra. Se o \gls{MIME} identificar a amostra como executável \gls{PE}, então o valor é verdadeiro. Caso contrário, é falso;
+    \item \textbf{Tipo da amostra:} Informa a arquitetura do arquivo \gls{PE}, isto é, se ele é um \texttt{PE32} (arquitetura de 32 bits) ou um \texttt{PE32+} (arquitetura de 64 bits); 
+    \item \textbf{Palpites do \texttt{trid}:} Informa os 5 palpites e seus respectivos percentuais de confiança. 
+\end{itemize}
+
+\subsubsection{Análise com Antivírus}
+\label{sec:impl-antivirus}
+
+A subetapa de análise com antivírus é extremamente importante e é uma das atividades realizadas durante a análise estática básica descritas em \cite{sikorski2012practical}. Nela, realiza-se uma consulta à \gls{API} VirusTotal por meio do \acrshort{SHA}-256 da amostra, verificando se a amostra já é conhecida e se alguma engine usada pelo VirusTotal a classificou como maliciosa. 
+
+Como a amostra não é executada no container da análise estática, a requisição da consulta à \gls{API} parte do próprio container, o qual possui acesso à internet. Para que essa requisição seja feita, o VirusTotal requisita uma chave de \gls{API}, a qual pode ser configurada pela \gls{CLI} do \gls{TDM} por meio do comando \texttt{tdm config vt-key}. Assim, a chave de \gls{API} é gravada em um arquivo de configuração com permissão restrita (\texttt{0600}) e repassada ao \texttt{curl} por um arquivo de configuração temporário, copiado para o \textit{container} e apagado logo em seguida.
+
+Após a resposta da requisição, essa subetapa gera como resultado o parecer de todos os motores (inclusive os que nada acusaram), as contagens por categoria de classificação dos motores, o veredito de ameaça e a reputação dada pela comunidade à amostra. 
+
+\subsubsection{Fingerprinting}
+\label{sec:impl-fingerprint}
+
+A subetapa de fingerprinting também é descrita em \cite{sikorski2012practical} e é responsável por produzir identificadores únicos para a amostra. Isso é feito com o cálculo dos hashes \gls{MD5}, \acrshort{SHA}-1 e \acrshort{SHA}-256 e o hash difuso \textit{ssdeep} dentro do container da análise estática. O comprimento de cada \textit{hash} é conferido (32, 40 e 64 dígitos hexadecimais, respectivamente), para que uma saída malformada não seja propagada como identificador. Assim, essa subetapa gera como resultado os valores dos quatro hashes citados.
+
+\subsubsection{Análise de Strings}
+\label{sec:impl-strings}
+
+A análise de strings também é uma atividade descrita em \cite{sikorski2012practical} e é a subetapa responsável por extrair strings da amostra e pela análise dessas strings, uma vez que uma determinada string pode indicar um possível comportamento malicioso (o nome de um arquivo pode indicar que a amostra o modifica em dado momento). Essa subetapa foi implementada por meio de dois comandos: um para a extração das strings e outro para a seleção de strings candidatas, os quais estão descritos abaixo.
+
+\begin{itemize}
+    \item \textbf{Extração:} A extração das strings é feita pelo programa \texttt{strings}, o qual é executado para extrair cadeias de no mínimo 6 caracteres em duas codificações: \gls{ASCII} e \acrshort{UTF}-16LE (a das \glspl{API} \texttt{W} do Windows, onde estão muitos caminhos, endereços e chaves de registro). Em seguida, uma tentativa de extrair strings codificadas ou criptografadas é feita com o \texttt{floss}, ferramenta de código aberto que recupera as cadeias de texto que um malware esconde da leitura estática;   
+    \item \textbf{Seleção de candidatas:} Nesse momento, as strings extraídas anteriormente são submetidas a um pré-processamento, no qual as strings são deduplicadas e classificadas como possível \gls{URL}, possível endereço \gls{IP} e/ou possível arquivo/diretório Windows de acordo com os critérios da Tabela~\ref{tab:strings-candidatas} ou descartadas caso não cumpram nenhum dos critérios, gerando uma lista de strings candidatas à análise posterior. O resultado da subetapa consiste na lista de strings candidatas;
+\end{itemize}
+
+\begin{table}[htb]
+\centering
+\begin{tabular}{|p{2.6cm}|p{6.4cm}|p{5.2cm}|}
+\hline
+\textbf{Classificação} & \textbf{Critério} & \textbf{Base normativa} \\ \hline
+Possível \acrshort{URL} & Contém \texttt{://} & \acrshort{RFC} 3986 \\ \hline
+Possível endereço \acrshort{IP} & \textbf{IPv4:} contém três pontos e ao menos quatro dígitos; \textbf{IPv6:} contém \texttt{::} ou ao menos seis dois-pontos (\acrshort{IPv6}) & \acrshort{RFC} 791; \acrshort{RFC} 4291 \\ \hline
+Possível arquivo/diretório Windows & Contém separador (\texttt{\textbackslash} ou \texttt{/}), designador de unidade ou ponto separando nome e extensão & Documentação da Microsoft sobre caminhos e nomes de arquivo \\ \hline
+\end{tabular}
+\caption{Condições necessárias para cadeias candidatas à análise posterior}
+\label{tab:strings-candidatas}
+\end{table}
+
+\subsubsection{Análise da estrutura PE}
+\label{sec:impl-pe}
+
+A subetapa de análise da estrutura \gls{PE} é a última atividade descrita em \cite{sikorski2012practical} realizada na análise estática básica. Nela, o arquivo \gls{PE} é lido e informações são extraídas de sua estrutura, como a lista de imports e exports, informações do cabeçalho \gls{PE}, informações de cada seção do arquivo e o valor da entropia de Shannon de cada seção e do arquivo. Para isso, duas ferramentas são usadas: \texttt{pefile} e \texttt{diec}. O \texttt{pefile} é responsável por varrer o arquivo e coletar as informações contidas no arquivo (informações do header, imports, ...). O \texttt{diec} é uma ferramenta que identifica ferramentas, como compilador, linker, runtime e packer, usados para produzir o arquivo, por meio de assinaturas presentes no arquivo (nomes de seções, sequências de bytes, ...).
+
+Ao final da execução dessas duas ferramentas, essa subetapa retorna como resultado as informações descritas abaixo.
+\begin{itemize}
+    \item \textbf{Tamanhos e entropia:} São registrados o tamanho do arquivo em disco e o tamanho que a imagem ocupa em memória após carregada. Por fim, é calculada a entropia de Shannon do arquivo inteiro, em bits por byte, numa escala de 0 a 8;
+    \item \textbf{Cabeçalhos:} Dos cabeçalhos do \gls{PE} são extraídos a arquitetura para a qual o binário foi compilado, o formato (\texttt{PE32} ou \texttt{PE32+}, que distingue 32 de 64 bits), o subsistema em que ele executa (console, interface gráfica ou \emph{driver}), o endereço do ponto de entrada, o endereço preferencial de carga, a soma de verificação, a versão do \emph{linker} e as proteções solicitadas ao carregador, como \gls{ASLR}, \gls{DEP} e \gls{CFG}. Também é registrado o carimbo de compilação, mantido em seu valor bruto por ser livremente falsificável, e se a amostra é uma biblioteca (\gls{DLL}) ou um \emph{driver};
+    \item \textbf{Seções:} Para cada seção da tabela de seções são registrados o nome, a posição e o tamanho em memória e no arquivo, as permissões (leitura, escrita e execução), o \emph{hash} \gls{MD5} do conteúdo e a entropia. Seções com entropia igual ou superior a 7,0 são sinalizadas, por sugerirem conteúdo comprimido ou cifrado;
+    \item \textbf{Importações:} É extraída a tabela de importação, com as bibliotecas das quais a amostra depende e as funções solicitadas a cada uma, seja pelo nome, seja apenas pelo número de ordem;
+    \item \textbf{Exportações:} São registrados o nome com que a amostra se exporta, que pode divergir do nome do arquivo, e os símbolos que ela expõe a quem a carrega, cada um com nome, número de ordem e endereço;
+    \item \textbf{\emph{Rich header}:} Quando presente, é extraído o \emph{Rich header}, estrutura não documentada gravada pelo \emph{linker} da Microsoft que identifica as ferramentas da cadeia de compilação e a quantidade de objetos produzidos por cada uma, funcionando como impressão digital do ambiente em que o binário foi montado;
+    \item \textbf{Reconhecimento de ferramentas:} Por meio do \texttt{diec}, são identificados, por assinatura, os compiladores, os \emph{linkers}, as bibliotecas de \emph{runtime} e os empacotadores, protetores ou instaladores que produziram o binário;
+\end{itemize}
+
+\subsubsection{Regras YARA}
+\label{sec:impl-yara}
+
+Esta subetapa aplica o \texttt{yara} com dois conjuntos de regras embarcados na imagem Docker REMnux: o \textit{The YARA-Rules Project} e o \textit{YARA-Forge}. O \textit{The YARA-Rules Project} é um repositório comunitário que reúne mais de 12.000 regras distribuídas em categorias como empacotadores, famílias de malware, webshells, constantes criptográficas, técnicas antidepuração e anti-\acrshort{VM}, ou seja, é um conjunto de regras mais geral que busca identificar vários tipos de comportamentos e características. O \textit{YARA-Forge} é um projeto que agrega regras \gls{YARA} de dezenas de repositórios públicos e as submete a um processo automatizado de controle de qualidade. Esse conjunto possui aproximadamente 5.000 regras, concentrando um número significativo de regras voltadas a famílias de malware e ferramentas de grupos de ameaça provenientes, por exemplo, do Malpedia e Signature Base. Ao final da execução dos conjuntos, a subetapa retorna uma lista com o nome, rótulos e metadados das regras que tiveram casamento com a amostra. 
+
+\subsubsection{CAPA}
+\label{sec:impl-capa}
+
+A subetapa CAPA é responsável unicamente por analisar a amostra com a ferramenta \texttt{capa}. O \texttt{capa} é uma ferramenta desenvolvida pela equipe \gls{FLARE} da Mandiant capaz de identificar as capacidades de um executável a partir do seu código. Ele desmonta o binário, extrai características (como chamadas de \gls{API}, constantes e cadeias) e as confronta com um conjunto de regras escritas em \gls{YAML} que descrevem comportamentos específicos, por exemplo criar um serviço, injetar código em outro processo e detectar ambientes virtualizados. Cada capacidade reconhecida é mapeada para o MITRE \gls{ATTCK} e para o \gls{MBC}. Por depender do código visível, o capa indica capacidades potenciais, e não comportamentos observados, e tem alcance reduzido em amostras empacotadas ou ofuscadas. Ao final da execução da ferramenta, a subetapa retorna uma lista com o nome, \textit{namespace}, mapeamentos para MITRE \gls{ATTCK} e \gls{MBC} (no formato \texttt{Tática::Técnica (ID)}) e indicação de reconhecimento em código de biblioteca de cada capacidade identificada na amostra.
+
+\subsection{Análise Dinâmica Básica}
+\label{sec:impl-dinamica}
+
+A análise dinâmica básica é a etapa na qual a amostra é executada em um ambiente controlado e seu comportamento é observado por meio das chamadas ao sistema operacional, pacotes de rede enviados, arquivos modificados/criados, registros do sistema modificados e dos processos criados durante sua execução. A fim de criar um ambiente isolado seguro para a execução da amostra, foi utilizado um container Kata, cujo kernel é a versão 6.18.35 do Linux e cuja imagem base do container é Debian GNU versão 13.6, com Wine. De acordo com a documentação oficial, o Wine é uma camada de tradução capaz de executar aplicações Windows em Linux e em outros sistemas operacionais compatíveis com \gls{POSIX}. Ele implementa as chamadas ao sistema Windows usando as chamadas do sistema Linux, realizando um mapeamento entre as chamadas Windows e chamadas Linux. Apesar da praticidade de utilizar essas ferramentas, a seguinte limitação deve ser levada em consideração: como o Wine não é uma implementação 100\% fiel ao Windows, pode ser que algumas amostras apresentem comportamentos inesperados ao serem executadas.
+
+Além do container Kata, um container Docker foi usado para criar uma rede simulada com o intuito de capturar os pacotes de rede enviados pela amostra. A rede simulada foi implementada por meio de duas ferramentas: \texttt{INetSim} e \texttt{dnsmasq}. O \texttt{INetSim} foi usado para simular serviços de rede, como \gls{HTTP}, \gls{SMTP}, \gls{FTP} e \gls{POP3}, e responder a essas requisições com respostas falsas. O \texttt{dnsmasq} foi usado para resolver os nomes usados nas requisições da amostra para o \texttt{INetSim} e registrar os nomes que a amostra consultou. Todo o tráfego gerado pela amostra é direcionado ao simulador de rede e os pacotes de rede são capturados com \texttt{tcpdump} no próprio container da rede simulada.
+
+Assim, quando uma análise dinâmica é solicitada, o Orquestrador chama o Analisador Dinâmico, o qual sobe o ambiente de análise (container Kata e container com a rede simulada) e copia a amostra para dentro do container Kata. O carregador do Wine é escolhido pela largura do \gls{PE} apurada na identificação do tipo: \texttt{wine} para PE32 e \texttt{wine64} para PE32+. Se o tipo não foi apurado, a etapa não é executada. A amostra então é executada com um timeout padrão de 300~s aplicado pela microVM. Após a execução da amostra, quatro conjuntos de dados são gerados, os quais compõem os Artefatos Dinâmicos do framework:
+
+\begin{itemize}
+    \item \textbf{Chamadas à \gls{API} do Windows:} obtidas do canal de depuração \texttt{relay} do Wine, que registra cada entrada da amostra em uma \gls{DLL}, com os argumentos, antes da tradução para o Linux. O traço é reescrito em um arquivo no host como um registro de eventos (com hora, \texttt{pid:tid} e argumentos) sem filtros. O resultado guarda o total de chamadas, as funções distintas com suas contagens, agrupadas por módulo, e as mensagens de erro do Wine;
+    \item \textbf{Modificações no sistema de arquivos:} obtidas por \texttt{docker diff} contra a imagem original, recortado ao disco \texttt{C:} simulado e traduzido para caminhos do Windows, classificados em criados, alterados e removidos;
+    \item \textbf{Modificações nos registros do Windows:} obtidas pela comparação das bases do Wine antes e depois da execução. O resultado lista, por entrada, a ação (criada, modificada ou removida), o ramo, a chave, o valor e o dado. O ruído do ambiente é descartado por regras explícitas, e o resultado declara quantas entradas foram descartadas;
+    \item \textbf{Pacotes de rede:} obtidos no container da rede simulada a partir do registro de consultas \gls{DNS}, do registro de conversas por serviço do INetSim e da captura de pacotes (arquivo \texttt{.pcap}). Toda a comunicação de rede é armazenada em um arquivo.
+\end{itemize}
+
+\subsection{Servidor MCP}
+\label{sec:impl-mcp}
+
+Para que o \gls{LLM} receba e analise os artefatos gerados nas análises, o \gls{TDM} implementa um servidor \gls{MCP}, o qual serve de interface entre o \gls{LLM} e o \gls{TDM}. No servidor, foram implementadas as ferramentas presentes na Tabela~\ref{tab:mcp-tools}. Essas ferramentas descrevem como o \gls{LLM} pode interagir com o \gls{TDM} e os artefatos gerados nas análises. Dessa maneira, é possível iniciar análises e gerar relatórios a partir de agentes de \gls{LLM}, como Claude Code e Claude Desktop.
+
+\begin{table}[htb]
+\centering
+\begin{tabular}{|p{4.2cm}|p{10cm}|}
+\hline
+\textbf{Ferramenta} & \textbf{Descrição} \\ \hline
+\texttt{tdm\_list\_samples} & Lista as amostras do diretório confinado \\ \hline
+\texttt{tdm\_resolve\_sample} & Confere se um nome corresponde a uma amostra analisável \\ \hline
+\texttt{tdm\_start\_analysis} & Submete uma análise (estática, dinâmica e prazo de execução) e devolve o identificador imediatamente \\ \hline
+\texttt{tdm\_analysis\_status} & Informa o estado da análise, com status e duração de cada etapa \\ \hline
+\texttt{tdm\_list\_analyses} & Lista as análises da sessão \\ \hline
+\texttt{tdm\_get\_summary} & Devolve um resumo compacto (cerca de 3,4~KB) da análise \\ \hline
+\texttt{tdm\_get\_result} & Devolve uma seção do resultado por chamada, em nível \texttt{summary} ou \texttt{full}, com paginação \\ \hline
+\texttt{tdm\_list\_artifacts} & Informa o caminho e o tamanho do traço e da captura \\ \hline
+\texttt{tdm\_search\_trace} & Busca por expressão regular no traço, com paginação e total de casamentos \\ \hline
+\texttt{tdm\_report\_prompt} & Devolve o roteiro estruturado para a redação do relatório \\ \hline
+\end{tabular}
+\caption{Ferramentas (\textit{tools}) expostas pelo servidor MCP}
+\label{tab:mcp-tools}
+\end{table}
+
+\subsection{Geração do Relatório}
+\label{sec:impl-relatorio}
+
+O principal resultado de uma análise com \gls{TDM} é o relatório gerado por \gls{LLM}. Ele é redigido a partir da análise dos artefatos gerados nas etapas de análise e de um prompt estruturado que é enviado ao modelo por meio do servidor \gls{MCP}. O prompt possui instruções de como o modelo deve redigir o documento e descrições dos artefatos. O relatório técnico é redigido pelo \gls{LLM}, que aciona a ferramenta \texttt{tdm\_report\_prompt} do servidor, a qual devolve o prompt estruturado com o roteiro de redação. Esse prompt é um arquivo markdown que possui informações e instruções de como o \gls{LLM} deve analisar determinados artefatos e de como ele deve redigir o relatório. O prompt possui a seguinte estrutura:
+
+\begin{enumerate}
+    \item \textbf{Papel e público:} O prompt possui uma seção para descrever qual o papel do modelo e como ele deve se comportar. No caso, o prompt descreve que o modelo atua como um analista sênior de malware e deve escrever, para um público técnico, um relatório explicando se a amostra analisada pelo \gls{TDM} é maliciosa ou não, quais as suas funcionalidades (correlacionando os resultados das análises estática e dinâmica) e listar \glspl{IoC} capazes de identificar a amostra, caso ela seja maliciosa;
+    \item \textbf{Funcionamento do \gls{TDM}:} O prompt possui uma seção com uma descrição de como o \gls{TDM} funciona, quais artefatos são gerados em cada etapa de análise e como consultar cada artefato;
+    \item \textbf{Coleta dos dados:} Essa seção contém um roteiro de oito passos instruindo o modelo a adquirir os dados para a análise por meio das ferramentas do servidor \gls{MCP} do \gls{TDM};
+    \item \textbf{Regras:} As seções de regras descrevem comportamentos que o modelo deve ter para evitar falhas de segurança e alucinações;
+    \item \textbf{Seções de exceções:} São seções que descrevem como o modelo deve se comportar em situações não usuais, como um erro durante a análise dinâmica;
+    \item \textbf{Estrutura do relatório:} Seção que descreve o formato que o modelo deve seguir ao redigir o relatório;
+    \item \textbf{Verificações finais:} Uma seção que descreve uma lista de verificações que o modelo deve realizar ao terminar de redigir o relatório para minimizar erros no relatório.
+\end{enumerate}
+
+O relatório gerado segue a estrutura descrita no prompt, composta por um cabeçalho (identificador, datas, status, amostra, \acrshort{SHA}-256 e veredito) e quatro seções: (1)~\textbf{Informações Gerais}, sem interpretação; (2)~\textbf{Funcionalidades da Amostra}, organizada por funcionalidade (por exemplo, persistência, comunicação com \gls{C2}, evasão); (3)~\textbf{Classificação da Amostra}, com veredito binário (malicioso ou não malicioso), com justificativas e limitações; e (4)~\textbf{Indicadores de Comprometimento}, de host e de rede, presente somente quando o veredito é malicioso. Um veredito ``não malicioso'' significa apenas que nenhum comportamento malicioso foi observado nesta análise, nunca uma garantia de que a amostra é benigna. Esse formato corresponde às três saídas do framework: classificação, descrição das funcionalidades e geração de \glspl{IoC}. O relatório é gravado em um arquivo markdown com o padrão de nome \texttt{\{nome\_da\_amostra\}-\{timestamp\_da\_analise\}.md}.
+
+
+% \section{Descrição do Framework}
+
+% \begin{figure}[htb]
+%     \label{fig:framework}
+%   \centering
+%   \includegraphics[width=0.8\textwidth]{img/framework-analise.png}
+%   \caption{Framework de análise de malware assistido por LLM}
+% \end{figure}
+
+% O framework desenvolvido para cumprir com os objetivos do trabalho está representado na Figura~\ref{fig:framework}. Ele foi fortemente inspirado no procesos de análise descrito em \cite{sikorski2012practical}, com duas das quatro etapas apresentadas no livro: Análise Estática Básica e Análise Dinâmica Básica. Essas duas etapas são consideradas etapas de triagem, uma vez que seu principal objetivo é conseguir determinar se a amostra é maliciosa, quais as suas principais capacidades e gerar assinaturas capazes de identificar o comportamento da amostra em redes e em hosts. Essas duas etapas foram escolhidas para compor o framework por serem capazes de serem automatizadas e seus resultados não dependerem da interpretação de analistas.
+
+% O framework desenvolvido consite em duas etapas:
+
+% \begin{enumerate}[label=(\roman*)]
+%     \item \textbf{Coleta de Indicadores:} Consiste na execução das duas etapas de análise citadas, gerando Artefatos Estáticos (informações resultantes da análise estática básica, como lista de imports, valor da Entropia de Shannon das seções, strings e informações do header do arquivo PE) e Artefatos Dinâmicos (informações resultantes da análise dinâmica básica, como lista de chamadas de API, lista de registros do sistema modificados, lista de arquivos criados e/ou modificados e pacotes de rede capturados);
+    
+%     \item \textbf{Análise com LLM:} Nessa fase, um LLM é alimentado com os Artefatos Estáticos e Dinâmicos obtidos na fase anterior junto com um prompt, o qual fornece informações e instruções ao LLM de para que ele consiga utilizar os artefatos fornecidos para 1) Classificar o comportamento da amostra em malicioso ou não malicioso; 2) Descrever as funcionalidades observadas; 3) Se a amostra for maliciosa, gerar IoCs capazes de identificar a amostra em hosts e em redes. 
+% \end{enumerate}
+
+% \section{Implementação}
+% \label{sec:implementacao}
+
+% O framework descrito na Seção~\ref{sec:framework} foi implementado em uma ferramenta de linha de comando chamada TDM (\textit{Terror dos Malwares}), escrita em Python. A ferramenta automatiza as duas etapas de coleta de indicadores, a análise estática básica e a análise dinâmica básica, e permite que um LLM consuma os artefatos gerados para produzir o relatório técnico, por meio de um servidor MCP (\textit{Model Context Protocol}).
+
+% Dessa maneira, é possível inicializar análises por um terminal por meio de comandos da CLI do TDM ou por um agente de de IA generativa que possua o servidor MCP do TDM configurado, porém a implementação não suporta múltiplas análises em paralelo, ou seja, as diferentes solicitações de análises são executadas sequencialmente. Uma vez que uma análise é solicitada à ferramenta, a ferramenta incializa containers, copia a amostra da análise para dentro deles, envia-os comandos para que as subetapas de cada etapa de análise solicitada sejam executadas e coleta os resultados de cada subetapa. Ao final da execução de todas as subetapas, os containers são derrubados e os artefatos das análise são gerados e armazenados em um diretório específico. Ao usar o servidor MCP, é possível pedir ao modelo para gerar um relatório baseado na informações coletadas com uma tool específica do servidor. 
+
+% Afim de facilitar a reprodutibilidade e configuração da ferramenta em diferentes ambientes, o TDM foi implementado com a perspectiva de usar o menor número de dependências externas possível. Uma estratégia utilizada para alcançar esse fim foi a utilização de containers, os quais são uma alternativa mais leve em relação às VMs tradicionais. Assim, containers Docker foram usados para executar a análise estática básica. Entretanto, a capacidade de isolamento dos containers é menor que a de VMs tradicionais, uma vez que eles compartilham o kernel do host \cite{soltesz2007container}, o que poderia colocar em risco a segurança da máquina host ao executar um malware em uma sandbox baseada em containers. Para tentar combater esse problema, containers Docker e containers Kata foram usados para implementar a sandbox que executa a análise dinâmica simples. Kata é um runtime de containers que executa cada container em uma microVM com seu próprio kernel dedicado. Dessa forma, se a amostra conseguir escapar do isolamento do container, ela infectará a microVM e não a máquina host. Além disso, uma das vantagens dos containers Kata é possibilidade de usar a API do Docker para gerenciá-los, alterando apenas o runtime. Infelizmente, como o Kata depende do KVM para ser executado, não é possível executar o TDM nativamente no Windows, mas isso pode ser contornado com o uso do WSL2.
+
+% Além disso, com o objetivo de ajudar a manutenção e futuras modificações na ferramenta, o TDM implementa a arquitetura ilustrada na Figura~\ref{fig:arquitetura}. Segue abaixo uma descrição de cada uma das camadas da arquitetura. 
+
+% \begin{itemize}
+%     \item \textbf{Orquestrador:} Responsável por gerenciar cada análise solicitada. Ele define quais etapas executam e em que ordem devem ser executadas, usando os analisadores para incializar cada etapa de análise. Além disso, registra a falha de cada uma sem impedir a seguinte e fecha o status final. É um \textit{singleton}, o que garante que exista no máximo uma análise em curso por vez.
+%     \item \textbf{Analisador:} São responsáveis por conduzir uma determinada etapa de análise de acordo com seu tipo (por exemplo, analisador estático executa a análise estática básica). É chamado pelo Orchestrador e é responsável por gerenciar os containers necessários para a execução da etapa de análise. Além disso, envia comandos aos containers para que as subetapas da etapa de análise sejam executadas.
+%     \item \textbf{Comando:} São responsáveis por fazer executar as subetapas de solicitadas pelo Analisador. Eles armazenam a lógica necessária para executar ferramentas dentro dos containers e resgatar, formatar e retornar ao Analisador o resultado da subetapa implementada pelo Comando. Para isso, ele chama a camada de Adaptador.
+%     \item \textbf{Adaptador:} É a interface entre a camada de Analisador e os containers para abstrair o gerenciamento do ciclo de vida dos containers. É usado pelo Analisador para gerenciar a subida, decida e cópia de arquivos para dentro dos containers, bem como a execução de ferramentas das subetapas das etapas de análises.
+% \end{itemize}
+
+% \begin{figure}[htb]
+%   \centering
+%   \includegraphics[width=0.9\textwidth]{img/arquitetura-tdm.png}
+%   \caption{Arquitetura em camadas do TDM}
+%   \label{fig:arquitetura}
+% \end{figure}
+
+% \subsection{Análise Estática Básica}
+% \label{sec:impl-estatica}
+
+% A análise estática inspeciona a amostra sem executá-la. Para implementar essa etapa, foi utilizada uma imagem Docker baseada na imagem Docker do REMnux. O REMnux é um toolkit Linux que possui uma série de ferramentas de engenharia reversa e análise de malware. A principal vantagem de usar esse toolkit é o fato de ele ser mantido por terceiros, ou seja, não é necessário se preocupar com manutenção e versionamento das ferramentas do toolkit. Entretanto, para ajudar na reprodutibilidade do estudo, a versão do REMnux usada foi fixada na versão "v2026.27.5", por meio do digest "sha256:792b5ddc51074c87af4d19e868d29fa179dcd616f13846290dfaac3dd7db6b56". 
+
+% Quando a etapa é inciada, o Orquestrador chama o Analisador Estático, o qual incializa o container da análise estática, envia-o uma série de comandos para a execução das sete subetapas presentes na Tabela~\ref{tab:subetapas-estaticas} e derruba o container ao final da execução da última subetapa. A primeira subetapa, identificação do tipo do arquivo, é executada por padrão. Assim, se o TDM for executado sem a solicitação da análise estática (opção \texttt{-s} na CLI) e sem a solicitação da análise dinâmica (opção \texttt{-d} na CLI) ou apenas com a solicitação da análise dinâmica, apenas essa subetapa é executada. Essa subetapa é sempre executada por dois motivos: sozinha, ela serve de triagem; e a análise dinâmica depende dela para escolher o carregador do Wine adequado à arquitetura do executável. As seis subetapas restantes são executadas apenas quando a análise estática é solicitada (opção \texttt{-s} na CLI). 
+
+% \begin{table}[htb]
+% \centering
+% \label{tab:subetapas-estaticas}
+% \begin{tabular}{|p{3.6cm}|p{4.4cm}|p{6.2cm}|}
+% \hline
+% \textbf{Subetapa} & \textbf{Ferramentas} & \textbf{Saída principal} \\ \hline
+% Tipo do arquivo & \texttt{file}, TrID & Tipo, MIME, palpites do TrID, indicação de PE \\ \hline
+% \textit{Fingerprinting} & \texttt{md5sum}, \texttt{sha1sum}, \texttt{sha256sum}, \texttt{ssdeep} & \textit{Hashes} criptográficos e difuso \\ \hline
+% Antivírus & API v3 do VirusTotal (consulta por SHA-256) & Parecer de cada motor, contagens, veredito de ameaça \\ \hline
+% YARA & \texttt{yara}, \textit{YARA-Rules} e \textit{YARA-Forge} & Regras que casaram, conjunto de origem, rótulos e metadados \\ \hline
+% CAPA & \texttt{capa} & Capacidades, mapeadas para MITRE ATT\&CK e MBC \\ \hline
+% Estrutura do PE & \texttt{pefile}, \texttt{diec} (\textit{Detect It Easy}) & Cabeçalhos, seções, entropia, importações, exportações, \textit{overlay}, empacotadores \\ \hline
+% \textit{Strings} & \texttt{strings}, FLOSS & Cadeias candidatas a indicadores (URLs, IPs, caminhos) \\ \hline
+% \end{tabular}
+% \caption{Subetapas da análise estática básica}
+% \end{table}
+
+% \subsubsection{Análise do tipo do arquivo}
+% \label{sec:impl-tipo}
+
+% A primeira subetapa, denominada análise do tipo do arquivo, bucas identificar se a amostra é um arquivo executável PE usando duas ferramentas complementares: o \texttt{file} e \texttt{trid}. O \texttt{file} utiliza o \texttt{libmagic} para identificar o tipo do arquivo por assinaturas em posições fixas e fornece uma descrição legível e o tipo MIME. O \texttt{trid} pontua o arquivo contra milhares de definições e devolve até cinco palpites do tipo do arquivo com percentual de confiança.
+
+% O critério para classificar a amostra como PE consiste na presença do MIME extraído pelo \texttt{file}, o qual verifica a assinatura \texttt{PE\textbackslash0\textbackslash0} no local indicado pelo cabeçalho DOS. O TrID é usado para adquirir informações mais específicas sobre o arquivo, já que verifica padrões espalhados pelo arquivo e pode classificar uma amostra em PE executável que não seja suportada na sandbox implementada na análise dinâmica básica.
+
+% Após a execução das duas ferramentas, essa subetapa gera como resultado quatro informações:
+
+% \begin{itemize}
+%     \item \textbf{MIME da amostra:} O MIME é um mecanismo usado na Web para identificar a extensão de arquivos. Esse campo é usado para determinar se a amostra é um executável PE ou não;   
+%     \item \textbf{Se a amostra é um executável PE:} Campo booleano inferido a partir do MIME da amostra. Se MIME identificar a amostra como executável PE, então o valor é verdadeiro. Caso contrário, é falso;
+%     \item \textbf{Tipo da amostra:} Informa a arquitetura do arquivo PE, isto é, se ele é um \texttt{PE32} (arquitetura de 32 bits) ou um \texttt{PE32+} (arquitetura de 64 bits); 
+%     \item \textbf{Palpites do \texttt{trid}:} Informa os 5 palpites e seus respectivos percentuais de confiança. 
+% \end{itemize}
+
+% \subsubsection{Análise com Antivírus}
+% \label{sec:impl-antivirus}
+
+% A subetapa de análise com antivírus é extremamente importante e é uma das atividades realizadas durante a análise estática básica descritas em \cite{sikorski2012practical}. Nela, realiza-se uma consulta à API VirusTotal por meio do SHA-256 da amostra, verificando se a amostra já é conhecida e se alguma engine usada pelo VirusTotal a classificou como maliciosa. 
+
+% Como a amostra não é executada no container da análise estática, requisição da consulta à API parte do próprio container, o qual possui acesso à internet. Para que essa requisição seja feita, o VirusTotal requisita uma chave de API, a qual pode ser configurada pela CLI do TDM por meio do comando \texttt{tdm config vt-key}. Assim, a chave de API é gravada em um arquivo de configuração com permissão restrita (\texttt{0600}) e repassada ao \texttt{curl} por um arquivo de configuração temporário, copiado para o \textit{container} e apagado logo em seguida.
+
+% Após a resposta da requisição, essa subetapa gera como resultado o parecer de todos os motores (inclusive os que nada acusaram), as contagens por categoria de classificação dos motores, o veredito de ameaça e a reputação dada pela comunidade à amostra. 
+
+% \subsubsection{Fingerprinting}
+% \label{sec:impl-fingerprint}
+
+% A subetapa de fingerprinting também é descrita em \cite{sikorski2012practical} e é responsável por produzir identificadores únicos para a amostra. Isso é feito com o cálculo dos hashes MD5, SHA-1 e SHA-256 e o hash difuso \textit{ssdeep} dentro do container da análise estática O comprimento de cada \textit{hash} é conferido (32, 40 e 64 dígitos hexadecimais, respectivamente), para que uma saída malformada não seja propagada como identificador. Assim, essa subetapa gera como resultado os valores dos quatro hashes citados.
+
+% \subsubsection{Análise de Strings}
+% \label{sec:impl-strings}
+
+% A análise de strings também é uma atividade descrita em \cite{sikorski2012practical} e é a subetapa responsável por extrair strings da amostra e da análise dessas strings, uma vez que uma determinada string poça indicar um possível comportamento malicioso (o nome de um arquivo pode indicar que a amostra o modifica em dado momento). Essa subetapa foi implementada por meio de dois comandos: um para a extração das strings e outro para a seleção de strings candidatos, os quais estão descritos abaixo.
+
+% \begin{itemize}
+%     \item \textbf{Extração:} A extração das strings é feita pelo programa \texttt{strings}, o qual é executado para extrair cadeias de no mínimo 6 caracteres em duas codificações: ASCII e UTF-16LE (a das APIs \texttt{W} do Windows, onde estão muitos caminhos, endereços e chaves de registro). Em seguida, uma tentativa de extrair strings codificadas ou criptografadas é feita com o \texttt{floss}, ferramenta de código aberto que recupera as cadeias de texto que um malware esconde da leitura estática;   
+%     \item \textbf{Seleção de candidatas:} Nesse momento, as strings extraídas anteriormente são submetidas ao um pré-processamento, no qual as strings são deduplicadas e classificadas possível URL, possível endereço IP e/ou possível arquivo/diretório Windows de acordo com os critérios da Tabela~\ref{tab:strings-candidatas} ou descartadas caso não cumpram nenhum dos critérios, gerando uma lista de strings candidatas a análise posterior. O resultado da subetapa consiste na lista de strings candidatas;
+% \end{itemize}
+
+% \begin{table}[htb]
+% \centering
+% \label{tab:strings-candidatas}
+% \begin{tabular}{|p{2.6cm}|p{6.4cm}|p{5.2cm}|}
+% \hline
+% \textbf{Classificação} & \textbf{Critério} & \textbf{Base normativa} \\ \hline
+% Possível URL & Contém \texttt{://} & RFC 3986 \\ \hline
+% Possível endereço IP & \textbf{IPv4:} contém três pontos e ao menos quatro dígitos; \textbf{IPv6:} contém \texttt{::} ou ao menos seis dois-pontos (IPv6) & RFC 791; RFC 4291 \\ \hline
+% Possível arquivo/diretório Windows & Contém separador (\texttt{\textbackslash} ou \texttt{/}), designador de unidade ou ponto separando nome e extensão & Documentação da Microsoft sobre caminhos e nomes de arquivo \\ \hline
+% \end{tabular}
+% \caption{Condições necessárias para cadeias candidatas a análise posterior}
+% \end{table}
+
+% \subsubsection{Análise da estrutura PE}
+% \label{sec:impl-pe}
+
+% A subetapa de análise da estrutura PE é a última atividade descrita em \cite{sikorski2012practical} realizada na análise  estática básica. Nela, o arquivo PE é lido e informações são estraídas de sua estrutura, como a lista de imports e exports, informações do cabeçalho PE, informações de cada seção do arquivo e o valor da entropia de Shannon de cada seção e do arquivo . Para isso, duas ferramentas são usadas: \texttt{pefile} e \texttt{diec}. O \texttt{file} é responsável por varrer o arquivo e coletar as informações contidas no arquivo (informações do header, imports, ...). O \texttt{diec} é uma farrementa que identifica ferramentas, como compilador, linker, runtime e packer, usados para produzir o arquivo, por meio de assinaturas presentes no arquivo (nomes de seções, sequências de bytes, ...).
+
+% Ao final da execução dessas duas ferramentas, essa subetapa retorna como resultado as informações descritas abaixo.
+% \begin{itemize}
+%     \item \textbf{Tamanhos e entropia:} São registrados o tamanho do arquivo em disco e o tamanho que a imagem ocupa em memória após carregada. Por fim, é calculada a entropia de Shannon do arquivo inteiro, em bits por byte, numa escala de 0 a 8;
+%     \item \textbf{Cabeçalhos:} Dos cabeçalhos do PE são extraídos a arquitetura para a qual o binário foi compilado, o formato (\texttt{PE32} ou \texttt{PE32+}, que distingue 32 de 64 bits), o subsistema em que ele executa (console, interface gráfica ou \emph{driver}), o endereço do ponto de entrada, o endereço preferencial de carga, a soma de verificação, a versão do \emph{linker} e as proteções solicitadas ao carregador, como ASLR, DEP e CFG. Também é registrado o carimbo de compilação, mantido em seu valor bruto por ser livremente falsificável, e se a amostra é uma biblioteca (DLL) ou um \emph{driver};
+%     \item \textbf{Seções:} Para cada seção da tabela de seções são registrados o nome, a posição e o tamanho em memória e no arquivo, as permissões (leitura, escrita e execução), o \emph{hash} MD5 do conteúdo e a entropia. Seções com entropia igual ou superior a 7,0 são sinalizadas, por sugerirem conteúdo comprimido ou cifrado;
+%     \item \textbf{Importações:} É extraída a tabela de importação, com as bibliotecas das quais a amostra depende e as funções solicitadas a cada uma, seja pelo nome, seja apenas pelo número de ordem;
+%     \item \textbf{Exportações:} São registrados o nome com que a amostra se exporta, que pode divergir do nome do arquivo, e os símbolos que ela expõe a quem a carrega, cada um com nome, número de ordem e endereço;
+%     \item \textbf{\emph{Rich header}:} Quando presente, é extraído o \emph{Rich header}, estrutura não documentada gravada pelo \emph{linker} da Microsoft que identifica as ferramentas da cadeia de compilação e a quantidade de objetos produzidos por cada uma, funcionando como impressão digital do ambiente em que o binário foi montado;
+%     \item \textbf{Reconhecimento de ferramentas:} Por meio do \texttt{diec}, são identificados, por assinatura, os compiladores, os \emph{linkers}, as bibliotecas de \emph{runtime} e os empacotadores, protetores ou instaladores que produziram o binário;
+% \end{itemize}
+
+% \subsubsection{Regras YARA}
+% \label{sec:impl-yara}
+
+% Esta subetapa aplica o \texttt{yara} com dois conjuntos de regras embarcados na imagem Docker REMnux: o \textit{The YARA-Rules Project} e e o \textit{YARA-Forge}. O \textit{The YARA-Rules Project} é um repositório comunitário que reúne mais de 12.000 regras distribuídas em categorias como empacotadores, famílias de malware, webshells, constantes criptográficas, técnicas anti-depuração e anti-VM, ou seja, é um conjunto de regras mais geral que busca identificar vários tipos de comportamentos e características. O \textit{YARA-Forge} é um projeto que agrega regras YARA de dezenas de repositórios públicos e as submete a um processo automatizado de controle de qualidade. Esse conjunto possui aproximadamente 5.000 regras, concentrando um número siginificativo de regras voltadas a famílias de malware e ferramentas de grupos de ameaça provenientes, por exemplo, do Malpedia e Signature Base. Ao final da execução dos conjuntos, a subetapa retorna uma lista com o nome, rótulos e metadados das regras que tiveram casamento com a amostra. 
+
+% \subsubsection{CAPA}
+% \label{sec:impl-capa}
+
+% A subetapa CAPA é responsável unicamente por executar a amostra com a ferramenta \texttt{capa}. O \texttt{capa} é uma ferramenta desenvolvida pela equipe FLARE da Mandiant capaz de identificar as capacidades de um executável a partir do seu código. Ele desmonta o binário, extrai características- como chamadas de API, constantes e cadeias- e as confronta com um conjunto de regras escritas em YAML que descrevem comportamentos específicos, por exemplo criar um serviço, injetar código em outro processo e detectar ambientes virtualizados. Cada capacidade reconhecida é mapeada para o MITRE ATT\&CK e para o Malware Behavior Catalog (MBC). Por depender do código visível, o capa indica capacidades potenciais, e não comportamentos observados, e tem alcance reduzido em amostras empacotadas ou ofuscadas. Ao final da execução da ferramenta, a subetapa retorna uma lista com o nome, textit{namespace}, mapeamentos para MITRE ATT\&CK e MBC (no formato \texttt{Tática::Técnica (ID)}) e indicação de reconhecimento em código de biblioteca de cada capacidade identificada na amostra.
+
+% \subsection{Análise Dinâmica Básica}
+% \label{sec:impl-dinamica}
+
+% A análise dinâmica básica é a etapa na qual a amostra é executada em um ambiente controlado e seu comportamento é observado por meio das chamadas ao sistema operacional, pacotes de rede enviados, arquivos modificados/criados, registros do sistema modificados e dos processos criados durante sua execução. Afim de criar um ambiente isolado seguro para a execução da amostra, foi utilizado um container Kata, cujo kernel é a versão 6.18.35 do linux e cuja imagem base do container é Debian GNU versão 13.6, com Wine. De acordo com a documentação oficial, o Wine é uma camada de tradução capaz de executar aplicações Windows em Linux e em outros sistemas operacionais compatíveis com POSIX. Ele implementa as chamadas ao sistema Windows usando as chamadas do sistema Linux, realizando um mapeamento entre as chamadas Windows e chamadas Linux. Apesar da praticidade de utilizar essas ferramentas, a seguinte limitação deve ser levada em consideração: como o Wine não é um implementação 100\% fiel ao Windows, pode ser que algumas amostras apresentam comportamentos inexperados ao serem executadas.
+
+% Além do container Kata, um container Docker foi usado para criar uma rede simulada com o intuito de capturar os pacotes de rede enviados pela amostra. A rede simulada foi implementada por meio de duas ferramentas: \texttt{INetSim} e \texttt{dnsmasq}. O \texttt{INetSim} foi usado para simular serviços de rede, como HTTP, SMTP, FTP e POP3, e responder a essas requisições com respostas falsas. O \texttt{dnsmasq} foi usado para resolver os nomes usados nas requisições da amostra para o \texttt{INetSim} e registrar os nomes que a amostra consultou. Todo tráfego gerado pela amostra é direcionado ao simulador de rede e os pacotes de rede são capturados com \texttt{tcdump} no próprio container da rede simulada.
+
+% Assim, quando uma análise dinâmica é solicitada, o Orquestrador chama o analisador Dinâmico, o qual sobe o ambiente de análise (container Kata e container com a rede simulada) e copia a amostra para dentro do container Kata. O carregador do Wine é escolhido pela largura do PE apurada na identificação do tipo: \texttt{wine} para PE32 e \texttt{wine64} para PE32+. Se o tipo não foi apurado, a etapa não é executada. A amostra então é executada com um timeout padrão de 300~s aplicado pela microVM. Após a execução da amostra, quatro conjuntos de dados são gerados, os quais compõem os Artefatos Dinâmicos do framework:
+
+% \begin{itemize}
+%     \item \textbf{Chamadas à API do Windows:} obtidas do canal de depuração \texttt{relay} do Wine, que registra cada entrada da amostra em uma DLL, com os argumentos, antes da tradução para o Linux. O traço é reescrito em um arquivo no host como um registro de eventos (com hora, \texttt{pid:tid} e argumentos) sem filtros. O resultado guarda o total de chamadas, as funções distintas com suas contagens, agrupadas por módulo, e as mensagens de erro do Wine;
+%     \item \textbf{Modificações no sistema de arquivos:} obtido por \texttt{docker diff} contra a imagem original, recortado ao disco \texttt{C:} simulado e traduzido para caminhos do Windows, classificados em criados, alterados e removidos;
+%     \item \textbf{Modificações nos registros do Windows:} obtido pela comparação das bases do Wine antes e depois da execução. O resultado lista, por entrada, a ação (criada, modificada ou removida), o ramo, a chave, o valor e o dado. O ruído do ambiente é descartado por regras explícitas, e o resultado declara quantas entradas foram descartadas.
+%     \item \textbf{Pacotes de rede:} obtidos no container da rede simulada a partir do registro de consultas DNS, do registro de conversas por serviço do INetSim e da captura de pacotes (arquivo \texttt{.pcap}). Toda a comunicação de rede é armazenada em um arquivo.
+% \end{itemize}
+
+% \subsection{Servidor MCP}
+% \label{sec:impl-mcp}
+
+% Para que o LLM receba e analise os artefatos gerados nas análises, o TDM implementa um servidor MCP, o qual serve de interface entre o LLM e o TDM. No servidor, foram implementas as ferramentas presentes na Tabela~\ref{tab:mcp-tools}. Essas ferramentas descrevem como o LLM pode interagir com o TDM e os artefatos gerados nas análises. Dessa maneira, é possível inciar análises e gerar relatórios a partir de agentes de LLM, como Claude Code e Claude Desktop.
+
+% \begin{table}[htb]
+% \centering
+% \caption{Ferramentas (\textit{tools}) expostas pelo servidor MCP}
+% \label{tab:mcp-tools}
+% \begin{tabular}{|p{4.2cm}|p{10cm}|}
+% \hline
+% \textbf{Ferramenta} & \textbf{Descrição} \\ \hline
+% \texttt{tdm\_list\_samples} & Lista as amostras do diretório confinado \\ \hline
+% \texttt{tdm\_resolve\_sample} & Confere se um nome corresponde a uma amostra analisável \\ \hline
+% \texttt{tdm\_start\_analysis} & Submete uma análise (estática, dinâmica e prazo de execução) e devolve o identificador imediatamente \\ \hline
+% \texttt{tdm\_analysis\_status} & Informa o estado da análise, com status e duração de cada etapa \\ \hline
+% \texttt{tdm\_list\_analyses} & Lista as análises da sessão \\ \hline
+% \texttt{tdm\_get\_summary} & Devolve um resumo compacto (cerca de 3,4~KB) da análise \\ \hline
+% \texttt{tdm\_get\_result} & Devolve uma seção do resultado por chamada, em nível \texttt{summary} ou \texttt{full}, com paginação \\ \hline
+% \texttt{tdm\_list\_artifacts} & Informa o caminho e o tamanho do traço e da captura \\ \hline
+% \texttt{tdm\_search\_trace} & Busca por expressão regular no traço, com paginação e total de casamentos \\ \hline
+% \texttt{tdm\_report\_prompt} & Devolve o roteiro estruturado para a redação do relatório \\ \hline
+% \end{tabular}
+% \end{table}
+
+% \subsection{Geração do Relatório}
+% \label{sec:impl-relatorio}
+
+% O principal resultado de uma análise com TDM é o relatório gerado por LLM. Ele é redigido a partir da análise da LLM dos artefatos gerados nas etapas de análise e de um prompt estruturado que é enviado ao modelo por meio da ferramenta \texttt{tdm\_report\_prompt} do servidor MCP. O promp possui instruções de como o modelo deve redigir o documento, descrições dos artefatos. O relatório técnico é redigido pelo LLM, que aciona a ferramenta \texttt{tdm\_report\_prompt} do servidor MCP, a qual devolve um prompt estruturado com o roteiro de redação. Esse prompt é um arquivo markdown que possui informações e instruções de como o LLM deve analisar determinados artefatos e de como ele deve redigir o relatório. Ele possui a seguinte estrutura:
+
+% \begin{enumerate}
+%     \item \textbf{Papel e público:} O prompt possui uma seção para descrever qual o papel do modelo e como ele dever se comportar. No caso, o prompt descreve que o modelo atua como um analista sênior de malware e de escrever, para um público técnico, um relatório explicando se a amostra analisada pelo TDM é maliciosa ou não, quais as suas funcinalidades (correlacionando os resultados das análises estática e dinâmica) e listar IoCs capazes de identificar a amostra, caso ela seja maliciosa;
+%     \item \textbf{Funcionamento do TDM:} O prompt possui uma seção com uma descrição de como o TDM funciona, quais artefatos são gerados em cada etapa de análise e como consultar cada artefato;
+%     \item \textbf{Coleta dos dados:} Essa seção contem um roteiro de oito passos instruindo o modelo a adquirir os dados para a análise por meio das ferramentas do servidor MCP do TDM;
+%     \item \textbf{Regras:} As seções de regras descrevem comportamentos que o modelo deve ter para evitar falhas de segurança e alucinações;
+%     \item \textbf{Seções de exceções:} São seções que descrvem como o modelo deve se comportar em situações não usuais, como um erro durante a análise dinâmica;
+%     \item \textbf{Estrutura do relatório:} Seção que descre o formato que o modelo deve seguir ao redigir o relatório;
+%     \item \textbf{Verificações finais:} Uma seção que descreve uma lista de verificações que o modelo deve realizar ao terminar de redigir o relatório para minizar erros no relatório.
+% \end{enumerate}
+
+% O relatório gerado segue a estrutura descrita no promp, composta por um cabeçalho (identificador, datas, status, amostra, SHA-256 e veredito) e quatro seções: (1)~\textbf{Informações Gerais}, sem interpretação; (2)~\textbf{Funcionalidades da Amostra}, organizada por funcionalidade (por exemplo, persistência, comunicação com C2, evasão);(3)~\textbf{Classificação da Amostra}, com veredito binário (malicioso ou não malicioso), com justificativas e limitações; e (4)~\textbf{Indicadores de Comprometimento}, de host e de rede, presente somente quando o veredito é malicioso. Um veredito ``não malicioso'' significa apenas que nenhum comportamento malicioso foi observado nesta análise, nunca uma garantia de que a amostra é benigna. Esse formato corresponde às três saídas do framework: classificação, descrição das funcionalidades e geração de IoCs. O relatório é gravado em um arquivo markdown com o padrão de nome \texttt{\{nome\_da\_amostra\}-\{timestamp\_da\_analise\}.md}.

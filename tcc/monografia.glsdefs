@@ -1,0 +1,2632 @@
+\glsdefs@newdocentry{AES}%
+{%
+name={\acronymfont {\glsentryshort {AES}}},%
+sort={AES},%
+type={acronym},%
+first={AES},%
+firstplural={AESs},%
+text={AES},%
+plural={AESs},%
+description={Advanced Encryption Standard},%
+descriptionplural={Advanced Encryption Standard},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Advanced Encryption Standard},%
+longplural={Advanced Encryption Standards},%
+short={AES},%
+shortplural={AESs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{API}%
+{%
+name={\acronymfont {\glsentryshort {API}}},%
+sort={API},%
+type={acronym},%
+first={API},%
+firstplural={APIs},%
+text={API},%
+plural={APIs},%
+description={Application Programming Interface},%
+descriptionplural={Application Programming Interface},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Application Programming Interface},%
+longplural={Application Programming Interfaces},%
+short={API},%
+shortplural={APIs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{APK}%
+{%
+name={\acronymfont {\glsentryshort {APK}}},%
+sort={APK},%
+type={acronym},%
+first={APK},%
+firstplural={APKs},%
+text={APK},%
+plural={APKs},%
+description={Android Package},%
+descriptionplural={Android Package},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Android Package},%
+longplural={Android Packages},%
+short={APK},%
+shortplural={APKs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ASCII}%
+{%
+name={\acronymfont {\glsentryshort {ASCII}}},%
+sort={ASCII},%
+type={acronym},%
+first={ASCII},%
+firstplural={ASCIIs},%
+text={ASCII},%
+plural={ASCIIs},%
+description={American Standard Code for Information Interchange},%
+descriptionplural={American Standard Code for Information Interchange},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={American Standard Code for Information Interchange},%
+longplural={American Standard Code for Information Interchanges},%
+short={ASCII},%
+shortplural={ASCIIs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ASLR}%
+{%
+name={\acronymfont {\glsentryshort {ASLR}}},%
+sort={ASLR},%
+type={acronym},%
+first={ASLR},%
+firstplural={ASLRs},%
+text={ASLR},%
+plural={ASLRs},%
+description={Address Space Layout Randomization},%
+descriptionplural={Address Space Layout Randomization},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Address Space Layout Randomization},%
+longplural={Address Space Layout Randomizations},%
+short={ASLR},%
+shortplural={ASLRs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ATTCK}%
+{%
+name={\acronymfont {\glsentryshort {ATTCK}}},%
+sort={ATT\&CK},%
+type={acronym},%
+first={ATT\&CK},%
+firstplural={ATT\&CKs},%
+text={ATT\&CK},%
+plural={ATT\&CKs},%
+description={Adversarial Tactics, Techniques, and Common Knowledge},%
+descriptionplural={Adversarial Tactics, Techniques, and Common Knowledge},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Adversarial Tactics, Techniques, and Common Knowledge},%
+longplural={Adversarial Tactics, Techniques, and Common Knowledges},%
+short={ATT\&CK},%
+shortplural={ATT\&CKs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{BERT}%
+{%
+name={\acronymfont {\glsentryshort {BERT}}},%
+sort={BERT},%
+type={acronym},%
+first={BERT},%
+firstplural={BERTs},%
+text={BERT},%
+plural={BERTs},%
+description={Bidirectional Encoder Representations from Transformers},%
+descriptionplural={Bidirectional Encoder Representations from Transformers},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Bidirectional Encoder Representations from Transformers},%
+longplural={Bidirectional Encoder Representations from Transformerss},%
+short={BERT},%
+shortplural={BERTs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{BLEURT}%
+{%
+name={\acronymfont {\glsentryshort {BLEURT}}},%
+sort={BLEURT},%
+type={acronym},%
+first={BLEURT},%
+firstplural={BLEURTs},%
+text={BLEURT},%
+plural={BLEURTs},%
+description={Bilingual Evaluation Understudy with Representations from Transformers},%
+descriptionplural={Bilingual Evaluation Understudy with Representations from Transformers},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Bilingual Evaluation Understudy with Representations from Transformers},%
+longplural={Bilingual Evaluation Understudy with Representations from Transformerss},%
+short={BLEURT},%
+shortplural={BLEURTs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{C2}%
+{%
+name={\acronymfont {\glsentryshort {C2}}},%
+sort={C2},%
+type={acronym},%
+first={C2},%
+firstplural={C2s},%
+text={C2},%
+plural={C2s},%
+description={Comando e Controle (Command and Control)},%
+descriptionplural={Comando e Controle (Command and Control)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Comando e Controle (Command and Control)},%
+longplural={Comando e Controle (Command and Control)s},%
+short={C2},%
+shortplural={C2s},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{CFG}%
+{%
+name={\acronymfont {\glsentryshort {CFG}}},%
+sort={CFG},%
+type={acronym},%
+first={CFG},%
+firstplural={CFGs},%
+text={CFG},%
+plural={CFGs},%
+description={Control Flow Guard},%
+descriptionplural={Control Flow Guard},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Control Flow Guard},%
+longplural={Control Flow Guards},%
+short={CFG},%
+shortplural={CFGs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{CIL}%
+{%
+name={\acronymfont {\glsentryshort {CIL}}},%
+sort={CIL},%
+type={acronym},%
+first={CIL},%
+firstplural={CILs},%
+text={CIL},%
+plural={CILs},%
+description={Common Intermediate Language},%
+descriptionplural={Common Intermediate Language},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Common Intermediate Language},%
+longplural={Common Intermediate Languages},%
+short={CIL},%
+shortplural={CILs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{CLI}%
+{%
+name={\acronymfont {\glsentryshort {CLI}}},%
+sort={CLI},%
+type={acronym},%
+first={CLI},%
+firstplural={CLIs},%
+text={CLI},%
+plural={CLIs},%
+description={Interface de Linha de Comando (Command-Line Interface)},%
+descriptionplural={Interface de Linha de Comando (Command-Line Interface)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Interface de Linha de Comando (Command-Line Interface)},%
+longplural={Interface de Linha de Comando (Command-Line Interface)s},%
+short={CLI},%
+shortplural={CLIs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{CNG}%
+{%
+name={\acronymfont {\glsentryshort {CNG}}},%
+sort={CNG},%
+type={acronym},%
+first={CNG},%
+firstplural={CNGs},%
+text={CNG},%
+plural={CNGs},%
+description={Cryptography API: Next Generation},%
+descriptionplural={Cryptography API: Next Generation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Cryptography API: Next Generation},%
+longplural={Cryptography API: Next Generations},%
+short={CNG},%
+shortplural={CNGs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{COFF}%
+{%
+name={\acronymfont {\glsentryshort {COFF}}},%
+sort={COFF},%
+type={acronym},%
+first={COFF},%
+firstplural={COFFs},%
+text={COFF},%
+plural={COFFs},%
+description={Common Object File Format},%
+descriptionplural={Common Object File Format},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Common Object File Format},%
+longplural={Common Object File Formats},%
+short={COFF},%
+shortplural={COFFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{COM}%
+{%
+name={\acronymfont {\glsentryshort {COM}}},%
+sort={COM},%
+type={acronym},%
+first={COM},%
+firstplural={COMs},%
+text={COM},%
+plural={COMs},%
+description={Component Object Model},%
+descriptionplural={Component Object Model},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Component Object Model},%
+longplural={Component Object Models},%
+short={COM},%
+shortplural={COMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{CPU}%
+{%
+name={\acronymfont {\glsentryshort {CPU}}},%
+sort={CPU},%
+type={acronym},%
+first={CPU},%
+firstplural={CPUs},%
+text={CPU},%
+plural={CPUs},%
+description={Unidade Central de Processamento (Central Processing Unit)},%
+descriptionplural={Unidade Central de Processamento (Central Processing Unit)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Unidade Central de Processamento (Central Processing Unit)},%
+longplural={Unidade Central de Processamento (Central Processing Unit)s},%
+short={CPU},%
+shortplural={CPUs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{DBIR}%
+{%
+name={\acronymfont {\glsentryshort {DBIR}}},%
+sort={DBIR},%
+type={acronym},%
+first={DBIR},%
+firstplural={DBIRs},%
+text={DBIR},%
+plural={DBIRs},%
+description={Data Breach Investigations Report},%
+descriptionplural={Data Breach Investigations Report},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Data Breach Investigations Report},%
+longplural={Data Breach Investigations Reports},%
+short={DBIR},%
+shortplural={DBIRs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{DEP}%
+{%
+name={\acronymfont {\glsentryshort {DEP}}},%
+sort={DEP},%
+type={acronym},%
+first={DEP},%
+firstplural={DEPs},%
+text={DEP},%
+plural={DEPs},%
+description={Data Execution Prevention},%
+descriptionplural={Data Execution Prevention},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Data Execution Prevention},%
+longplural={Data Execution Preventions},%
+short={DEP},%
+shortplural={DEPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{DES}%
+{%
+name={\acronymfont {\glsentryshort {DES}}},%
+sort={DES},%
+type={acronym},%
+first={DES},%
+firstplural={DESs},%
+text={DES},%
+plural={DESs},%
+description={Data Encryption Standard},%
+descriptionplural={Data Encryption Standard},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Data Encryption Standard},%
+longplural={Data Encryption Standards},%
+short={DES},%
+shortplural={DESs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{DLL}%
+{%
+name={\acronymfont {\glsentryshort {DLL}}},%
+sort={DLL},%
+type={acronym},%
+first={DLL},%
+firstplural={DLLs},%
+text={DLL},%
+plural={DLLs},%
+description={Dynamic-Link Library},%
+descriptionplural={Dynamic-Link Library},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Dynamic-Link Library},%
+longplural={Dynamic-Link Librarys},%
+short={DLL},%
+shortplural={DLLs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{DNS}%
+{%
+name={\acronymfont {\glsentryshort {DNS}}},%
+sort={DNS},%
+type={acronym},%
+first={DNS},%
+firstplural={DNSs},%
+text={DNS},%
+plural={DNSs},%
+description={Domain Name System},%
+descriptionplural={Domain Name System},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Domain Name System},%
+longplural={Domain Name Systems},%
+short={DNS},%
+shortplural={DNSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{DoH}%
+{%
+name={\acronymfont {\glsentryshort {DoH}}},%
+sort={DoH},%
+type={acronym},%
+first={DoH},%
+firstplural={DoHs},%
+text={DoH},%
+plural={DoHs},%
+description={DNS sobre HTTPS (DNS over HTTPS)},%
+descriptionplural={DNS sobre HTTPS (DNS over HTTPS)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={DNS sobre HTTPS (DNS over HTTPS)},%
+longplural={DNS sobre HTTPS (DNS over HTTPS)s},%
+short={DoH},%
+shortplural={DoHs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{EMBER}%
+{%
+name={\acronymfont {\glsentryshort {EMBER}}},%
+sort={EMBER},%
+type={acronym},%
+first={EMBER},%
+firstplural={EMBERs},%
+text={EMBER},%
+plural={EMBERs},%
+description={Endgame Malware BEnchmark for Research},%
+descriptionplural={Endgame Malware BEnchmark for Research},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Endgame Malware BEnchmark for Research},%
+longplural={Endgame Malware BEnchmark for Researchs},%
+short={EMBER},%
+shortplural={EMBERs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{FLARE}%
+{%
+name={\acronymfont {\glsentryshort {FLARE}}},%
+sort={FLARE},%
+type={acronym},%
+first={FLARE},%
+firstplural={FLAREs},%
+text={FLARE},%
+plural={FLAREs},%
+description={FireEye Labs Advanced Reverse Engineering},%
+descriptionplural={FireEye Labs Advanced Reverse Engineering},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={FireEye Labs Advanced Reverse Engineering},%
+longplural={FireEye Labs Advanced Reverse Engineerings},%
+short={FLARE},%
+shortplural={FLAREs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{FLOSS}%
+{%
+name={\acronymfont {\glsentryshort {FLOSS}}},%
+sort={FLOSS},%
+type={acronym},%
+first={FLOSS},%
+firstplural={FLOSSs},%
+text={FLOSS},%
+plural={FLOSSs},%
+description={FLARE Obfuscated String Solver},%
+descriptionplural={FLARE Obfuscated String Solver},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={FLARE Obfuscated String Solver},%
+longplural={FLARE Obfuscated String Solvers},%
+short={FLOSS},%
+shortplural={FLOSSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{FTP}%
+{%
+name={\acronymfont {\glsentryshort {FTP}}},%
+sort={FTP},%
+type={acronym},%
+first={FTP},%
+firstplural={FTPs},%
+text={FTP},%
+plural={FTPs},%
+description={File Transfer Protocol},%
+descriptionplural={File Transfer Protocol},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={File Transfer Protocol},%
+longplural={File Transfer Protocols},%
+short={FTP},%
+shortplural={FTPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{GCM}%
+{%
+name={\acronymfont {\glsentryshort {GCM}}},%
+sort={GCM},%
+type={acronym},%
+first={GCM},%
+firstplural={GCMs},%
+text={GCM},%
+plural={GCMs},%
+description={Galois/Counter Mode},%
+descriptionplural={Galois/Counter Mode},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Galois/Counter Mode},%
+longplural={Galois/Counter Modes},%
+short={GCM},%
+shortplural={GCMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{GPT}%
+{%
+name={\acronymfont {\glsentryshort {GPT}}},%
+sort={GPT},%
+type={acronym},%
+first={GPT},%
+firstplural={GPTs},%
+text={GPT},%
+plural={GPTs},%
+description={Generative Pre-trained Transformer},%
+descriptionplural={Generative Pre-trained Transformer},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Generative Pre-trained Transformer},%
+longplural={Generative Pre-trained Transformers},%
+short={GPT},%
+shortplural={GPTs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{GUID}%
+{%
+name={\acronymfont {\glsentryshort {GUID}}},%
+sort={GUID},%
+type={acronym},%
+first={GUID},%
+firstplural={GUIDs},%
+text={GUID},%
+plural={GUIDs},%
+description={Globally Unique Identifier},%
+descriptionplural={Globally Unique Identifier},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Globally Unique Identifier},%
+longplural={Globally Unique Identifiers},%
+short={GUID},%
+shortplural={GUIDs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{HKLM}%
+{%
+name={\acronymfont {\glsentryshort {HKLM}}},%
+sort={HKLM},%
+type={acronym},%
+first={HKLM},%
+firstplural={HKLMs},%
+text={HKLM},%
+plural={HKLMs},%
+description={HKEY\_LOCAL\_MACHINE},%
+descriptionplural={HKEY\_LOCAL\_MACHINE},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={HKEY\protect \_LOCAL\protect \_MACHINE},%
+longplural={HKEY\protect \_LOCAL\protect \_MACHINEs},%
+short={HKLM},%
+shortplural={HKLMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{HTTP}%
+{%
+name={\acronymfont {\glsentryshort {HTTP}}},%
+sort={HTTP},%
+type={acronym},%
+first={HTTP},%
+firstplural={HTTPs},%
+text={HTTP},%
+plural={HTTPs},%
+description={Hypertext Transfer Protocol},%
+descriptionplural={Hypertext Transfer Protocol},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Hypertext Transfer Protocol},%
+longplural={Hypertext Transfer Protocols},%
+short={HTTP},%
+shortplural={HTTPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{HTTPS}%
+{%
+name={\acronymfont {\glsentryshort {HTTPS}}},%
+sort={HTTPS},%
+type={acronym},%
+first={HTTPS},%
+firstplural={HTTPSs},%
+text={HTTPS},%
+plural={HTTPSs},%
+description={Hypertext Transfer Protocol Secure},%
+descriptionplural={Hypertext Transfer Protocol Secure},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Hypertext Transfer Protocol Secure},%
+longplural={Hypertext Transfer Protocol Secures},%
+short={HTTPS},%
+shortplural={HTTPSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{IA}%
+{%
+name={\acronymfont {\glsentryshort {IA}}},%
+sort={IA},%
+type={acronym},%
+first={IA},%
+firstplural={IAs},%
+text={IA},%
+plural={IAs},%
+description={Inteligência Artificial},%
+descriptionplural={Inteligência Artificial},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Inteligência Artificial},%
+longplural={Inteligência Artificials},%
+short={IA},%
+shortplural={IAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ID}%
+{%
+name={\acronymfont {\glsentryshort {ID}}},%
+sort={ID},%
+type={acronym},%
+first={ID},%
+firstplural={IDs},%
+text={ID},%
+plural={IDs},%
+description={Identificador},%
+descriptionplural={Identificador},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Identificador},%
+longplural={Identificadors},%
+short={ID},%
+shortplural={IDs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{IDA}%
+{%
+name={\acronymfont {\glsentryshort {IDA}}},%
+sort={IDA},%
+type={acronym},%
+first={IDA},%
+firstplural={IDAs},%
+text={IDA},%
+plural={IDAs},%
+description={Interactive Disassembler},%
+descriptionplural={Interactive Disassembler},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Interactive Disassembler},%
+longplural={Interactive Disassemblers},%
+short={IDA},%
+shortplural={IDAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{IoC}%
+{%
+name={\acronymfont {\glsentryshort {IoC}}},%
+sort={IoC},%
+type={acronym},%
+first={IoC},%
+firstplural={IoCs},%
+text={IoC},%
+plural={IoCs},%
+description={Indicador de Comprometimento (Indicator of Compromise)},%
+descriptionplural={Indicador de Comprometimento (Indicator of Compromise)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Indicador de Comprometimento (Indicator of Compromise)},%
+longplural={Indicadores de Comprometimento (Indicators of Compromise)},%
+short={IoC},%
+shortplural={IoCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{IP}%
+{%
+name={\acronymfont {\glsentryshort {IP}}},%
+sort={IP},%
+type={acronym},%
+first={IP},%
+firstplural={IPs},%
+text={IP},%
+plural={IPs},%
+description={Internet Protocol},%
+descriptionplural={Internet Protocol},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Internet Protocol},%
+longplural={Internet Protocols},%
+short={IP},%
+shortplural={IPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{IPv4}%
+{%
+name={\acronymfont {\glsentryshort {IPv4}}},%
+sort={IPv4},%
+type={acronym},%
+first={IPv4},%
+firstplural={IPv4s},%
+text={IPv4},%
+plural={IPv4s},%
+description={Internet Protocol version 4},%
+descriptionplural={Internet Protocol version 4},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Internet Protocol version 4},%
+longplural={Internet Protocol version 4s},%
+short={IPv4},%
+shortplural={IPv4s},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{IPv6}%
+{%
+name={\acronymfont {\glsentryshort {IPv6}}},%
+sort={IPv6},%
+type={acronym},%
+first={IPv6},%
+firstplural={IPv6s},%
+text={IPv6},%
+plural={IPv6s},%
+description={Internet Protocol version 6},%
+descriptionplural={Internet Protocol version 6},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Internet Protocol version 6},%
+longplural={Internet Protocol version 6s},%
+short={IPv6},%
+shortplural={IPv6s},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{JSON}%
+{%
+name={\acronymfont {\glsentryshort {JSON}}},%
+sort={JSON},%
+type={acronym},%
+first={JSON},%
+firstplural={JSONs},%
+text={JSON},%
+plural={JSONs},%
+description={JavaScript Object Notation},%
+descriptionplural={JavaScript Object Notation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={JavaScript Object Notation},%
+longplural={JavaScript Object Notations},%
+short={JSON},%
+shortplural={JSONs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{KVM}%
+{%
+name={\acronymfont {\glsentryshort {KVM}}},%
+sort={KVM},%
+type={acronym},%
+first={KVM},%
+firstplural={KVMs},%
+text={KVM},%
+plural={KVMs},%
+description={Kernel-based Virtual Machine},%
+descriptionplural={Kernel-based Virtual Machine},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Kernel-based Virtual Machine},%
+longplural={Kernel-based Virtual Machines},%
+short={KVM},%
+shortplural={KVMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{LLaMA}%
+{%
+name={\acronymfont {\glsentryshort {LLaMA}}},%
+sort={LLaMA},%
+type={acronym},%
+first={LLaMA},%
+firstplural={LLaMAs},%
+text={LLaMA},%
+plural={LLaMAs},%
+description={Large Language Model Meta AI},%
+descriptionplural={Large Language Model Meta AI},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Large Language Model Meta AI},%
+longplural={Large Language Model Meta AIs},%
+short={LLaMA},%
+shortplural={LLaMAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{LLM}%
+{%
+name={\acronymfont {\glsentryshort {LLM}}},%
+sort={LLM},%
+type={acronym},%
+first={LLM},%
+firstplural={LLMs},%
+text={LLM},%
+plural={LLMs},%
+description={Modelo de Linguagem de Grande Porte (Large Language Model)},%
+descriptionplural={Modelo de Linguagem de Grande Porte (Large Language Model)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Modelo de Linguagem de Grande Porte (Large Language Model)},%
+longplural={Modelos de Linguagem de Grande Porte (Large Language Models)},%
+short={LLM},%
+shortplural={LLMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{LXC}%
+{%
+name={\acronymfont {\glsentryshort {LXC}}},%
+sort={LXC},%
+type={acronym},%
+first={LXC},%
+firstplural={LXCs},%
+text={LXC},%
+plural={LXCs},%
+description={Linux Containers},%
+descriptionplural={Linux Containers},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Linux Containers},%
+longplural={Linux Containerss},%
+short={LXC},%
+shortplural={LXCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{MBC}%
+{%
+name={\acronymfont {\glsentryshort {MBC}}},%
+sort={MBC},%
+type={acronym},%
+first={MBC},%
+firstplural={MBCs},%
+text={MBC},%
+plural={MBCs},%
+description={Malware Behavior Catalog},%
+descriptionplural={Malware Behavior Catalog},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Malware Behavior Catalog},%
+longplural={Malware Behavior Catalogs},%
+short={MBC},%
+shortplural={MBCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{MCP}%
+{%
+name={\acronymfont {\glsentryshort {MCP}}},%
+sort={MCP},%
+type={acronym},%
+first={MCP},%
+firstplural={MCPs},%
+text={MCP},%
+plural={MCPs},%
+description={Model Context Protocol},%
+descriptionplural={Model Context Protocol},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Model Context Protocol},%
+longplural={Model Context Protocols},%
+short={MCP},%
+shortplural={MCPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{MD5}%
+{%
+name={\acronymfont {\glsentryshort {MD5}}},%
+sort={MD5},%
+type={acronym},%
+first={MD5},%
+firstplural={MD5s},%
+text={MD5},%
+plural={MD5s},%
+description={Message-Digest Algorithm 5},%
+descriptionplural={Message-Digest Algorithm 5},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Message-Digest Algorithm 5},%
+longplural={Message-Digest Algorithm 5s},%
+short={MD5},%
+shortplural={MD5s},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{MIME}%
+{%
+name={\acronymfont {\glsentryshort {MIME}}},%
+sort={MIME},%
+type={acronym},%
+first={MIME},%
+firstplural={MIMEs},%
+text={MIME},%
+plural={MIMEs},%
+description={Multipurpose Internet Mail Extensions},%
+descriptionplural={Multipurpose Internet Mail Extensions},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Multipurpose Internet Mail Extensions},%
+longplural={Multipurpose Internet Mail Extensionss},%
+short={MIME},%
+shortplural={MIMEs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{MLP}%
+{%
+name={\acronymfont {\glsentryshort {MLP}}},%
+sort={MLP},%
+type={acronym},%
+first={MLP},%
+firstplural={MLPs},%
+text={MLP},%
+plural={MLPs},%
+description={Perceptron Multicamadas (Multilayer Perceptron)},%
+descriptionplural={Perceptron Multicamadas (Multilayer Perceptron)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Perceptron Multicamadas (Multilayer Perceptron)},%
+longplural={Perceptron Multicamadas (Multilayer Perceptron)s},%
+short={MLP},%
+shortplural={MLPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{MS-DOS}%
+{%
+name={\acronymfont {\glsentryshort {MS-DOS}}},%
+sort={MS-DOS},%
+type={acronym},%
+first={MS-DOS},%
+firstplural={MS-DOSs},%
+text={MS-DOS},%
+plural={MS-DOSs},%
+description={Microsoft Disk Operating System},%
+descriptionplural={Microsoft Disk Operating System},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Microsoft Disk Operating System},%
+longplural={Microsoft Disk Operating Systems},%
+short={MS-DOS},%
+shortplural={MS-DOSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{NAT}%
+{%
+name={\acronymfont {\glsentryshort {NAT}}},%
+sort={NAT},%
+type={acronym},%
+first={NAT},%
+firstplural={NATs},%
+text={NAT},%
+plural={NATs},%
+description={Network Address Translation},%
+descriptionplural={Network Address Translation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Network Address Translation},%
+longplural={Network Address Translations},%
+short={NAT},%
+shortplural={NATs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{NSA}%
+{%
+name={\acronymfont {\glsentryshort {NSA}}},%
+sort={NSA},%
+type={acronym},%
+first={NSA},%
+firstplural={NSAs},%
+text={NSA},%
+plural={NSAs},%
+description={National Security Agency},%
+descriptionplural={National Security Agency},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={National Security Agency},%
+longplural={National Security Agencys},%
+short={NSA},%
+shortplural={NSAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{PaLM}%
+{%
+name={\acronymfont {\glsentryshort {PaLM}}},%
+sort={PaLM},%
+type={acronym},%
+first={PaLM},%
+firstplural={PaLMs},%
+text={PaLM},%
+plural={PaLMs},%
+description={Pathways Language Model},%
+descriptionplural={Pathways Language Model},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Pathways Language Model},%
+longplural={Pathways Language Models},%
+short={PaLM},%
+shortplural={PaLMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{PE}%
+{%
+name={\acronymfont {\glsentryshort {PE}}},%
+sort={PE},%
+type={acronym},%
+first={PE},%
+firstplural={PEs},%
+text={PE},%
+plural={PEs},%
+description={Portable Executable},%
+descriptionplural={Portable Executable},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Portable Executable},%
+longplural={Portable Executables},%
+short={PE},%
+shortplural={PEs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{PEB}%
+{%
+name={\acronymfont {\glsentryshort {PEB}}},%
+sort={PEB},%
+type={acronym},%
+first={PEB},%
+firstplural={PEBs},%
+text={PEB},%
+plural={PEBs},%
+description={Process Environment Block},%
+descriptionplural={Process Environment Block},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Process Environment Block},%
+longplural={Process Environment Blocks},%
+short={PEB},%
+shortplural={PEBs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{POP3}%
+{%
+name={\acronymfont {\glsentryshort {POP3}}},%
+sort={POP3},%
+type={acronym},%
+first={POP3},%
+firstplural={POP3s},%
+text={POP3},%
+plural={POP3s},%
+description={Post Office Protocol version 3},%
+descriptionplural={Post Office Protocol version 3},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Post Office Protocol version 3},%
+longplural={Post Office Protocol version 3s},%
+short={POP3},%
+shortplural={POP3s},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{POSIX}%
+{%
+name={\acronymfont {\glsentryshort {POSIX}}},%
+sort={POSIX},%
+type={acronym},%
+first={POSIX},%
+firstplural={POSIXs},%
+text={POSIX},%
+plural={POSIXs},%
+description={Portable Operating System Interface},%
+descriptionplural={Portable Operating System Interface},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Portable Operating System Interface},%
+longplural={Portable Operating System Interfaces},%
+short={POSIX},%
+shortplural={POSIXs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{PRGA}%
+{%
+name={\acronymfont {\glsentryshort {PRGA}}},%
+sort={PRGA},%
+type={acronym},%
+first={PRGA},%
+firstplural={PRGAs},%
+text={PRGA},%
+plural={PRGAs},%
+description={Pseudo-Random Generation Algorithm},%
+descriptionplural={Pseudo-Random Generation Algorithm},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Pseudo-Random Generation Algorithm},%
+longplural={Pseudo-Random Generation Algorithms},%
+short={PRGA},%
+shortplural={PRGAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{QUIC}%
+{%
+name={\acronymfont {\glsentryshort {QUIC}}},%
+sort={QUIC},%
+type={acronym},%
+first={QUIC},%
+firstplural={QUICs},%
+text={QUIC},%
+plural={QUICs},%
+description={Quick UDP Internet Connections},%
+descriptionplural={Quick UDP Internet Connections},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Quick UDP Internet Connections},%
+longplural={Quick UDP Internet Connectionss},%
+short={QUIC},%
+shortplural={QUICs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{RC4}%
+{%
+name={\acronymfont {\glsentryshort {RC4}}},%
+sort={RC4},%
+type={acronym},%
+first={RC4},%
+firstplural={RC4s},%
+text={RC4},%
+plural={RC4s},%
+description={Rivest Cipher 4},%
+descriptionplural={Rivest Cipher 4},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Rivest Cipher 4},%
+longplural={Rivest Cipher 4s},%
+short={RC4},%
+shortplural={RC4s},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{RFC}%
+{%
+name={\acronymfont {\glsentryshort {RFC}}},%
+sort={RFC},%
+type={acronym},%
+first={RFC},%
+firstplural={RFCs},%
+text={RFC},%
+plural={RFCs},%
+description={Request for Comments},%
+descriptionplural={Request for Comments},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Request for Comments},%
+longplural={Request for Commentss},%
+short={RFC},%
+shortplural={RFCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{RLHF}%
+{%
+name={\acronymfont {\glsentryshort {RLHF}}},%
+sort={RLHF},%
+type={acronym},%
+first={RLHF},%
+firstplural={RLHFs},%
+text={RLHF},%
+plural={RLHFs},%
+description={Aprendizado por Reforço com Feedback Humano (Reinforcement Learning from Human Feedback)},%
+descriptionplural={Aprendizado por Reforço com Feedback Humano (Reinforcement Learning from Human Feedback)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Aprendizado por Reforço com Feedback Humano (Reinforcement Learning from Human Feedback)},%
+longplural={Aprendizado por Reforço com Feedback Humano (Reinforcement Learning from Human Feedback)s},%
+short={RLHF},%
+shortplural={RLHFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ROR}%
+{%
+name={\acronymfont {\glsentryshort {ROR}}},%
+sort={ROR},%
+type={acronym},%
+first={ROR},%
+firstplural={RORs},%
+text={ROR},%
+plural={RORs},%
+description={Rotate Right},%
+descriptionplural={Rotate Right},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Rotate Right},%
+longplural={Rotate Rights},%
+short={ROR},%
+shortplural={RORs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{RPC}%
+{%
+name={\acronymfont {\glsentryshort {RPC}}},%
+sort={RPC},%
+type={acronym},%
+first={RPC},%
+firstplural={RPCs},%
+text={RPC},%
+plural={RPCs},%
+description={Remote Procedure Call},%
+descriptionplural={Remote Procedure Call},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Remote Procedure Call},%
+longplural={Remote Procedure Calls},%
+short={RPC},%
+shortplural={RPCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{RSA}%
+{%
+name={\acronymfont {\glsentryshort {RSA}}},%
+sort={RSA},%
+type={acronym},%
+first={RSA},%
+firstplural={RSAs},%
+text={RSA},%
+plural={RSAs},%
+description={Rivest--Shamir--Adleman},%
+descriptionplural={Rivest--Shamir--Adleman},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Rivest--Shamir--Adleman},%
+longplural={Rivest--Shamir--Adlemans},%
+short={RSA},%
+shortplural={RSAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{SAM}%
+{%
+name={\acronymfont {\glsentryshort {SAM}}},%
+sort={SAM},%
+type={acronym},%
+first={SAM},%
+firstplural={SAMs},%
+text={SAM},%
+plural={SAMs},%
+description={Security Account Manager},%
+descriptionplural={Security Account Manager},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Security Account Manager},%
+longplural={Security Account Managers},%
+short={SAM},%
+shortplural={SAMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{SHA}%
+{%
+name={\acronymfont {\glsentryshort {SHA}}},%
+sort={SHA},%
+type={acronym},%
+first={SHA},%
+firstplural={SHAs},%
+text={SHA},%
+plural={SHAs},%
+description={Secure Hash Algorithm},%
+descriptionplural={Secure Hash Algorithm},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Secure Hash Algorithm},%
+longplural={Secure Hash Algorithms},%
+short={SHA},%
+shortplural={SHAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{SID}%
+{%
+name={\acronymfont {\glsentryshort {SID}}},%
+sort={SID},%
+type={acronym},%
+first={SID},%
+firstplural={SIDs},%
+text={SID},%
+plural={SIDs},%
+description={Security Identifier},%
+descriptionplural={Security Identifier},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Security Identifier},%
+longplural={Security Identifiers},%
+short={SID},%
+shortplural={SIDs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{SMTP}%
+{%
+name={\acronymfont {\glsentryshort {SMTP}}},%
+sort={SMTP},%
+type={acronym},%
+first={SMTP},%
+firstplural={SMTPs},%
+text={SMTP},%
+plural={SMTPs},%
+description={Simple Mail Transfer Protocol},%
+descriptionplural={Simple Mail Transfer Protocol},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Simple Mail Transfer Protocol},%
+longplural={Simple Mail Transfer Protocols},%
+short={SMTP},%
+shortplural={SMTPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{SQL}%
+{%
+name={\acronymfont {\glsentryshort {SQL}}},%
+sort={SQL},%
+type={acronym},%
+first={SQL},%
+firstplural={SQLs},%
+text={SQL},%
+plural={SQLs},%
+description={Structured Query Language},%
+descriptionplural={Structured Query Language},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Structured Query Language},%
+longplural={Structured Query Languages},%
+short={SQL},%
+shortplural={SQLs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{SYN}%
+{%
+name={\acronymfont {\glsentryshort {SYN}}},%
+sort={SYN},%
+type={acronym},%
+first={SYN},%
+firstplural={SYNs},%
+text={SYN},%
+plural={SYNs},%
+description={Synchronize (flag do TCP)},%
+descriptionplural={Synchronize (flag do TCP)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Synchronize (flag do TCP)},%
+longplural={Synchronize (flag do TCP)s},%
+short={SYN},%
+shortplural={SYNs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{TCP}%
+{%
+name={\acronymfont {\glsentryshort {TCP}}},%
+sort={TCP},%
+type={acronym},%
+first={TCP},%
+firstplural={TCPs},%
+text={TCP},%
+plural={TCPs},%
+description={Transmission Control Protocol},%
+descriptionplural={Transmission Control Protocol},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Transmission Control Protocol},%
+longplural={Transmission Control Protocols},%
+short={TCP},%
+shortplural={TCPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{TDM}%
+{%
+name={\acronymfont {\glsentryshort {TDM}}},%
+sort={TDM},%
+type={acronym},%
+first={TDM},%
+firstplural={TDMs},%
+text={TDM},%
+plural={TDMs},%
+description={Terror dos Malwares},%
+descriptionplural={Terror dos Malwares},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Terror dos Malwares},%
+longplural={Terror dos Malwaress},%
+short={TDM},%
+shortplural={TDMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{TLS}%
+{%
+name={\acronymfont {\glsentryshort {TLS}}},%
+sort={TLS},%
+type={acronym},%
+first={TLS},%
+firstplural={TLSs},%
+text={TLS},%
+plural={TLSs},%
+description={Transport Layer Security},%
+descriptionplural={Transport Layer Security},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Transport Layer Security},%
+longplural={Transport Layer Securitys},%
+short={TLS},%
+shortplural={TLSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{TON}%
+{%
+name={\acronymfont {\glsentryshort {TON}}},%
+sort={TON},%
+type={acronym},%
+first={TON},%
+firstplural={TONs},%
+text={TON},%
+plural={TONs},%
+description={The Open Network},%
+descriptionplural={The Open Network},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={The Open Network},%
+longplural={The Open Networks},%
+short={TON},%
+shortplural={TONs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{TTP}%
+{%
+name={\acronymfont {\glsentryshort {TTP}}},%
+sort={TTP},%
+type={acronym},%
+first={TTP},%
+firstplural={TTPs},%
+text={TTP},%
+plural={TTPs},%
+description={Táticas, Técnicas e Procedimentos},%
+descriptionplural={Táticas, Técnicas e Procedimentos},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Táticas, Técnicas e Procedimentos},%
+longplural={Táticas, Técnicas e Procedimentos},%
+short={TTP},%
+shortplural={TTPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{UAC}%
+{%
+name={\acronymfont {\glsentryshort {UAC}}},%
+sort={UAC},%
+type={acronym},%
+first={UAC},%
+firstplural={UACs},%
+text={UAC},%
+plural={UACs},%
+description={Controle de Conta de Usuário (User Account Control)},%
+descriptionplural={Controle de Conta de Usuário (User Account Control)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Controle de Conta de Usuário (User Account Control)},%
+longplural={Controle de Conta de Usuário (User Account Control)s},%
+short={UAC},%
+shortplural={UACs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{UDP}%
+{%
+name={\acronymfont {\glsentryshort {UDP}}},%
+sort={UDP},%
+type={acronym},%
+first={UDP},%
+firstplural={UDPs},%
+text={UDP},%
+plural={UDPs},%
+description={User Datagram Protocol},%
+descriptionplural={User Datagram Protocol},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={User Datagram Protocol},%
+longplural={User Datagram Protocols},%
+short={UDP},%
+shortplural={UDPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{URL}%
+{%
+name={\acronymfont {\glsentryshort {URL}}},%
+sort={URL},%
+type={acronym},%
+first={URL},%
+firstplural={URLs},%
+text={URL},%
+plural={URLs},%
+description={Uniform Resource Locator},%
+descriptionplural={Uniform Resource Locator},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Uniform Resource Locator},%
+longplural={Uniform Resource Locators},%
+short={URL},%
+shortplural={URLs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{UTF}%
+{%
+name={\acronymfont {\glsentryshort {UTF}}},%
+sort={UTF},%
+type={acronym},%
+first={UTF},%
+firstplural={UTFs},%
+text={UTF},%
+plural={UTFs},%
+description={Unicode Transformation Format},%
+descriptionplural={Unicode Transformation Format},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Unicode Transformation Format},%
+longplural={Unicode Transformation Formats},%
+short={UTF},%
+shortplural={UTFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{VM}%
+{%
+name={\acronymfont {\glsentryshort {VM}}},%
+sort={VM},%
+type={acronym},%
+first={VM},%
+firstplural={VMs},%
+text={VM},%
+plural={VMs},%
+description={Máquina Virtual (Virtual Machine)},%
+descriptionplural={Máquina Virtual (Virtual Machine)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Máquina Virtual (Virtual Machine)},%
+longplural={Máquinas Virtuais (Virtual Machines)},%
+short={VM},%
+shortplural={VMs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{WMI}%
+{%
+name={\acronymfont {\glsentryshort {WMI}}},%
+sort={WMI},%
+type={acronym},%
+first={WMI},%
+firstplural={WMIs},%
+text={WMI},%
+plural={WMIs},%
+description={Windows Management Instrumentation},%
+descriptionplural={Windows Management Instrumentation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Windows Management Instrumentation},%
+longplural={Windows Management Instrumentations},%
+short={WMI},%
+shortplural={WMIs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{WSL}%
+{%
+name={\acronymfont {\glsentryshort {WSL}}},%
+sort={WSL},%
+type={acronym},%
+first={WSL},%
+firstplural={WSLs},%
+text={WSL},%
+plural={WSLs},%
+description={Windows Subsystem for Linux},%
+descriptionplural={Windows Subsystem for Linux},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Windows Subsystem for Linux},%
+longplural={Windows Subsystem for Linuxs},%
+short={WSL},%
+shortplural={WSLs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{XOR}%
+{%
+name={\acronymfont {\glsentryshort {XOR}}},%
+sort={XOR},%
+type={acronym},%
+first={XOR},%
+firstplural={XORs},%
+text={XOR},%
+plural={XORs},%
+description={Ou Exclusivo (Exclusive OR)},%
+descriptionplural={Ou Exclusivo (Exclusive OR)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Ou Exclusivo (Exclusive OR)},%
+longplural={Ou Exclusivo (Exclusive OR)s},%
+short={XOR},%
+shortplural={XORs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{YAML}%
+{%
+name={\acronymfont {\glsentryshort {YAML}}},%
+sort={YAML},%
+type={acronym},%
+first={YAML},%
+firstplural={YAMLs},%
+text={YAML},%
+plural={YAMLs},%
+description={YAML Ain't Markup Language},%
+descriptionplural={YAML Ain't Markup Language},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={YAML Ain't Markup Language},%
+longplural={YAML Ain't Markup Languages},%
+short={YAML},%
+shortplural={YAMLs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{YARA}%
+{%
+name={\acronymfont {\glsentryshort {YARA}}},%
+sort={YARA},%
+type={acronym},%
+first={YARA},%
+firstplural={YARAs},%
+text={YARA},%
+plural={YARAs},%
+description={Yet Another Recursive Acronym},%
+descriptionplural={Yet Another Recursive Acronym},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Yet Another Recursive Acronym},%
+longplural={Yet Another Recursive Acronyms},%
+short={YARA},%
+shortplural={YARAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{DHCP}%
+{%
+name={\acronymfont {\glsentryshort {DHCP}}},%
+sort={DHCP},%
+type={acronym},%
+first={DHCP},%
+firstplural={DHCPs},%
+text={DHCP},%
+plural={DHCPs},%
+description={DHCP},%
+descriptionplural={DHCP},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={DHCP},%
+longplural={DHCPs},%
+short={DHCP},%
+shortplural={DHCPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{TFTP}%
+{%
+name={\acronymfont {\glsentryshort {TFTP}}},%
+sort={TFTP},%
+type={acronym},%
+first={TFTP},%
+firstplural={TFTPs},%
+text={TFTP},%
+plural={TFTPs},%
+description={TFTP},%
+descriptionplural={TFTP},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={TFTP},%
+longplural={TFTPs},%
+short={TFTP},%
+shortplural={TFTPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{IRC}%
+{%
+name={\acronymfont {\glsentryshort {IRC}}},%
+sort={IRC},%
+type={acronym},%
+first={IRC},%
+firstplural={IRCs},%
+text={IRC},%
+plural={IRCs},%
+description={IRC},%
+descriptionplural={IRC},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={IRC},%
+longplural={IRCs},%
+short={IRC},%
+shortplural={IRCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{NTP}%
+{%
+name={\acronymfont {\glsentryshort {NTP}}},%
+sort={NTP},%
+type={acronym},%
+first={NTP},%
+firstplural={NTPs},%
+text={NTP},%
+plural={NTPs},%
+description={NTP},%
+descriptionplural={NTP},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={NTP},%
+longplural={NTPs},%
+short={NTP},%
+shortplural={NTPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ICMP}%
+{%
+name={\acronymfont {\glsentryshort {ICMP}}},%
+sort={ICMP},%
+type={acronym},%
+first={ICMP},%
+firstplural={ICMPs},%
+text={ICMP},%
+plural={ICMPs},%
+description={ICMP},%
+descriptionplural={ICMP},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={ICMP},%
+longplural={ICMPs},%
+short={ICMP},%
+shortplural={ICMPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ELF}%
+{%
+name={\acronymfont {\glsentryshort {ELF}}},%
+sort={ELF},%
+type={acronym},%
+first={ELF},%
+firstplural={ELFs},%
+text={ELF},%
+plural={ELFs},%
+description={ELF},%
+descriptionplural={ELF},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={ELF},%
+longplural={ELFs},%
+short={ELF},%
+shortplural={ELFs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{OCI}%
+{%
+name={\acronymfont {\glsentryshort {OCI}}},%
+sort={OCI},%
+type={acronym},%
+first={OCI},%
+firstplural={OCIs},%
+text={OCI},%
+plural={OCIs},%
+description={OCI},%
+descriptionplural={OCI},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={OCI},%
+longplural={OCIs},%
+short={OCI},%
+shortplural={OCIs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{CRI}%
+{%
+name={\acronymfont {\glsentryshort {CRI}}},%
+sort={CRI},%
+type={acronym},%
+first={CRI},%
+firstplural={CRIs},%
+text={CRI},%
+plural={CRIs},%
+description={CRI},%
+descriptionplural={CRI},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={CRI},%
+longplural={CRIs},%
+short={CRI},%
+shortplural={CRIs},%
+counter={page},%
+parent={},%
+%
+}%
+
