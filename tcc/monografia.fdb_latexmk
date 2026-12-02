@@ -1,18 +1,18 @@
 # Fdb version 4
-["bibtex monografia"] 1796233304.02381 "monografia.aux" "monografia.bbl" "monografia" 1796233305.93198 0
+["bibtex monografia"] 1796234387.35669 "monografia.aux" "monografia.bbl" "monografia" 1796234389.27574 0
   "./bibliografia.bib" 1796222855.27886 16608 e4451ce018397f0663cf88c322c1db9d ""
   "/usr/share/texlive/texmf-dist/bibtex/bst/babelbib/babunsrt.bst" 1610057112 25258 5676363a009d917405b271fe05aa55ce ""
-  "monografia.aux" 1796233305.78775 52306 c3c2a7d8cc2d18c074418aa9f8ac37e8 "pdflatex"
+  "monografia.aux" 1796234389.13345 52198 da4b6752ef76291ca490bb082b480435 "pdflatex"
   (generated)
   "monografia.bbl"
   "monografia.blg"
   (rewritten before read)
-["cusdep acn acr monografia"] 1796233304.04412 "monografia.acn" "monografia.acr" "monografia" 1796233305.9322 0
-  "monografia.acn" 1796233305.80475 81413 36cc5a87b689aff2a50c2a547a4dedd9 "pdflatex"
+["cusdep acn acr monografia"] 1796234387.37741 "monografia.acn" "monografia.acr" "monografia" 1796234389.27596 0
+  "monografia.acn" 1796234389.14945 81413 936ae270f5094b34dae65d5a613bee7e "pdflatex"
   (generated)
   "monografia.acr"
   (rewritten before read)
-["pdflatex"] 1796233304.07127 "monografia.tex" "monografia.pdf" "monografia" 1796233305.93237 0
+["pdflatex"] 1796234387.41075 "monografia.tex" "monografia.pdf" "monografia" 1796234389.27613 0
   "/etc/texmf/web2c/texmf.cnf" 1796224207.28451 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/kvothe/.texlive2025/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1000.600pk" 1796224313.37764 23784 eb1a5a56c75337f75df617aead835d4e ""
   "/home/kvothe/.texlive2025/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm2074.600pk" 1796224313.82956 53712 3e68b145f21506827fd3977c826825e8 ""
@@ -208,18 +208,18 @@
   "img/arquitetura-tdm.png" 1796222855.28501 1138874 fec55e349fa38ed663fd7a4fb4bf24b0 ""
   "img/framework-analise.png" 1796222855.29201 1157264 e9b638b8f266d32b873e2a4587aa3057 ""
   "img/positivo_cor.pdf" 1796222855.29201 2779 29dc86dddc9cdc3e732cc88976bb6674 ""
-  "monografia.acr" 1796233304.06676 25272 6fed4a932dbd97ac8ded05994abace02 "cusdep acn acr monografia"
-  "monografia.aux" 1796233305.78775 52306 c3c2a7d8cc2d18c074418aa9f8ac37e8 "pdflatex"
-  "monografia.bbl" 1796233304.04176 15973 8a89ab70a62b1c9f07296c097ae06779 "bibtex monografia"
-  "monografia.brf" 1796233305.80475 9600 9ce28ac706f4967c8dbc77d9a55149f9 "pdflatex"
-  "monografia.glsdefs" 1796233305.78775 50720 0a7e43230c0dbd07219b256b6accb713 "pdflatex"
-  "monografia.lof" 1796233305.80475 662 ea25bc950677b869444389f978b9a8a6 "pdflatex"
-  "monografia.lot" 1796233305.80475 3027 20c5ceebcda4779185311ba40186867e "pdflatex"
-  "monografia.out" 1796233305.80375 7705 653b15a2d3559e86776ebb209ae4478f "pdflatex"
+  "monografia.acr" 1796234387.40546 25252 d431900596acdd0acf0d2d4012119e73 "cusdep acn acr monografia"
+  "monografia.aux" 1796234389.13345 52198 da4b6752ef76291ca490bb082b480435 "pdflatex"
+  "monografia.bbl" 1796234387.37546 15973 8a89ab70a62b1c9f07296c097ae06779 "bibtex monografia"
+  "monografia.brf" 1796234389.14845 9542 24611996dc715217438a29637eaf6c1b "pdflatex"
+  "monografia.glsdefs" 1796234389.13245 50720 0a7e43230c0dbd07219b256b6accb713 "pdflatex"
+  "monografia.lof" 1796234389.14945 662 ea25bc950677b869444389f978b9a8a6 "pdflatex"
+  "monografia.lot" 1796234389.14945 3027 20c5ceebcda4779185311ba40186867e "pdflatex"
+  "monografia.out" 1796234389.14845 7705 653b15a2d3559e86776ebb209ae4478f "pdflatex"
   "monografia.tex" 1796222855.32201 2632 9ff18342a9758b15a67979cef87149d7 ""
-  "monografia.toc" 1796233305.80475 5200 ba356f65b8c59c926336d920b84f723a "pdflatex"
+  "monografia.toc" 1796234389.14945 5200 e89041ee852512a009f7c7849aa56958 "pdflatex"
   "tex/1_Introducao.tex" 1796233302.06022 48878 84d7716b327d0e8af044770624225d9e ""
-  "tex/2_Referencial_Teorico.tex" 1796222855.32373 67950 4518d3dcabbe54515dc6bfab757935cf ""
+  "tex/2_Referencial_Teorico.tex" 1796234385.33673 67452 7b1937acdbd3f7850e8e37ed32c0c610 ""
   "tex/3_Framework.tex" 1796222855.32373 62502 0fd5e38794ee668aeed99a300c5feb88 ""
   "tex/4_Resultados.tex" 1796233302.06182 148327 0a244e915ea8f537f401fadeb1ead4e7 ""
   "tex/5_Conclusao.tex" 1796233302.06236 5547 6640091aff24c75f5f907ec1a51c2dfa ""

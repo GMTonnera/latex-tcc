@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.12.2)  2 DEC 2026 14:41
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.12.2)  2 DEC 2026 14:59
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1026,13 +1026,13 @@ File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 [8
 
 {/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}] [9] [10] [11] [12] [13]
-[14] [15] [16] [17] [18] [19] [20] [21{/usr/share/texmf/fonts/enc/dvips/lm/lm-m
-athit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share/texmf/font
-s/enc/dvips/lm/lm-mathsy.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc
-}]) [22]
+[14] [15] [16] [17] [18] [19] [20]) [21{/usr/share/texmf/fonts/enc/dvips/lm/lm-
+mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share/texmf/fon
+ts/enc/dvips/lm/lm-mathsy.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.en
+c}] [22]
 Cap\'{\i }tulo 3.
 (./tex/3_Framework.tex
-<img/framework-analise.png, id=986, 1780.6525pt x 890.32625pt>
+<img/framework-analise.png, id=981, 1780.6525pt x 890.32625pt>
 File: img/framework-analise.png Graphic file (type png)
 <use img/framework-analise.png>
 Package pdftex.def Info: img/framework-analise.png  used on input line 6.
@@ -1041,7 +1041,7 @@ Package pdftex.def Info: img/framework-analise.png  used on input line 6.
 
  <./img/framework-analise.png (PNG copy)>] [24]
 [25]
-<img/arquitetura-tdm.png, id=1030, 1677.26625pt x 944.52875pt>
+<img/arquitetura-tdm.png, id=1025, 1677.26625pt x 944.52875pt>
 File: img/arquitetura-tdm.png Graphic file (type png)
 <use img/arquitetura-tdm.png>
 Package pdftex.def Info: img/arquitetura-tdm.png  used on input line 41.
@@ -1439,7 +1439,7 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 Package rerunfilecheck Info: File `monografia.out' has not changed.
 (rerunfilecheck)             Checksum: 653B15A2D3559E86776EBB209AE4478F;7705.
 Package rerunfilecheck Info: File `monografia.brf' has not changed.
-(rerunfilecheck)             Checksum: 9CE28AC706F4967C8DBC77D9A55149F9;9600.
+(rerunfilecheck)             Checksum: 24611996DC715217438A29637EAF6C1B;9542.
  )
 (\end occurred when \ifx on line 11 was incomplete) 
 Here is how much of TeX's memory you used:
@@ -1463,10 +1463,10 @@ i10.pfb></usr/share/texmf/fonts/type1/public/lm/lmri12.pfb></usr/share/texmf/fo
 nts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/lmtk10.p
 fb></usr/share/texmf/fonts/type1/public/lm/lmtt10.pfb></usr/share/texmf/fonts/t
 ype1/public/lm/lmtt12.pfb>
-Output written on monografia.pdf (159 pages, 3013293 bytes).
+Output written on monografia.pdf (159 pages, 3012342 bytes).
 PDF statistics:
- 3060 PDF objects out of 3580 (max. 8388607)
- 2641 compressed objects within 27 object streams
+ 3053 PDF objects out of 3580 (max. 8388607)
+ 2634 compressed objects within 27 object streams
  610 named destinations out of 1000 (max. 500000)
  424 words of extra memory for PDF output out of 10000 (max. 10000000)
 

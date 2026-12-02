@@ -64,11 +64,9 @@ Apesar de poderosas, as técnicas dinâmicas têm limitações. Nem todos os cam
  
 \section{Sandbox}
  
-Uma sandbox é um mecanismo de segurança para executar programas não confiáveis em um ambiente seguro, sem risco de danificar sistemas ``reais''. Ela é composta por ambientes virtualizados que, em geral, simulam serviços de rede de alguma forma, para que o software ou malware testado funcione normalmente. As sandboxes são a abordagem ``rápida e simples'' (quick-and-dirty) para a análise dinâmica básica, e os produtos mais populares do tipo são soluções automatizadas (all-in-one) \cite{sikorski2012practical}. Exemplos citados pelos autores são Norman SandBox, GFI Sandbox (antes chamada CWSandbox), Anubis, Joe Sandbox, ThreatExpert, BitBlaze e Cuckoo.
+Uma sandbox é um mecanismo de segurança para executar programas não confiáveis em um ambiente seguro, sem risco de danificar sistemas ``reais''. Ela é composta por ambientes virtualizados que, em geral, simulam serviços de rede de alguma forma, para que o software ou malware testado funcione normalmente. As sandboxes são a abordagem ``rápida e simples'' (quick-and-dirty) para a análise dinâmica básica, e os produtos mais populares do tipo são soluções automatizadas (all-in-one) \cite{sikorski2012practical}.
  
-Essas ferramentas geram relatórios de fácil leitura, úteis para uma triagem inicial. O relatório do GFI Sandbox, por exemplo, traz seções sobre atividade de arquivos, mutexes criados, alterações no registro, atividade de rede e resultados do VirusTotal. Os autores alertam, porém, que submeter amostras a sandboxes públicas pode não ser adequado quando o malware contém informações da organização \cite{sikorski2012practical}.
- 
-As sandboxes também têm limitações importantes \cite{sikorski2012practical}:
+Essas ferramentas geram relatórios de fácil leitura, úteis para uma triagem inicial. Entretanto, também possuem uma série de limitações \cite{sikorski2012practical}:
  
 \begin{itemize}
     \item A amostra é executada sem opções de linha de comando, de modo que o código ativado apenas por argumentos não é exercitado.
