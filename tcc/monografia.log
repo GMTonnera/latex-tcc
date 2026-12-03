@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.12.2)  3 DEC 2026 12:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.12.2)  3 DEC 2026 12:12
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1032,7 +1032,7 @@ f/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-math
 ex.enc}] [23]
 Cap\'{\i }tulo 3.
 (./tex/3_Framework.tex
-<img/framework-analise.png, id=1007, 1780.6525pt x 890.32625pt>
+<img/framework-analise.png, id=1008, 1780.6525pt x 890.32625pt>
 File: img/framework-analise.png Graphic file (type png)
 <use img/framework-analise.png>
 Package pdftex.def Info: img/framework-analise.png  used on input line 6.
@@ -1041,7 +1041,7 @@ Package pdftex.def Info: img/framework-analise.png  used on input line 6.
 
  <./img/framework-analise.png (PNG copy)>] [25]
 [26]
-<img/arquitetura-tdm.png, id=1053, 1677.26625pt x 944.52875pt>
+<img/arquitetura-tdm.png, id=1054, 1677.26625pt x 944.52875pt>
 File: img/arquitetura-tdm.png Graphic file (type png)
 <use img/arquitetura-tdm.png>
 Package pdftex.def Info: img/arquitetura-tdm.png  used on input line 41.
@@ -1468,10 +1468,10 @@ i10.pfb></usr/share/texmf/fonts/type1/public/lm/lmri12.pfb></usr/share/texmf/fo
 nts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/lmtk10.p
 fb></usr/share/texmf/fonts/type1/public/lm/lmtt10.pfb></usr/share/texmf/fonts/t
 ype1/public/lm/lmtt12.pfb>
-Output written on monografia.pdf (169 pages, 3042781 bytes).
+Output written on monografia.pdf (169 pages, 3043118 bytes).
 PDF statistics:
- 3317 PDF objects out of 3580 (max. 8388607)
- 2832 compressed objects within 29 object streams
+ 3318 PDF objects out of 3580 (max. 8388607)
+ 2833 compressed objects within 29 object streams
  627 named destinations out of 1000 (max. 500000)
  440 words of extra memory for PDF output out of 10000 (max. 10000000)
 
