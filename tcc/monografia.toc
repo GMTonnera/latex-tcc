@@ -39,32 +39,33 @@
 \contentsline {subsection}{\numberline {3.2.2}Análise Dinâmica Básica}{33}{subsection.3.2.2}%
 \contentsline {subsection}{\numberline {3.2.3}Servidor MCP}{34}{subsection.3.2.3}%
 \contentsline {subsection}{\numberline {3.2.4}Geração do Relatório}{35}{subsection.3.2.4}%
-\contentsline {chapter}{\numberline {4}Resultados}{37}{chapter.4}%
+\contentsline {chapter}{\numberline {4}Estudo de Caso}{37}{chapter.4}%
 \contentsline {section}{\numberline {4.1}Seleção das amostras}{37}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Primeira amostra: \texttt {vshell.exe}}{38}{section.4.2}%
+\contentsline {section}{\numberline {4.2}\texttt {amostra1.exe} (vshell)}{38}{section.4.2}%
 \contentsline {subsubsection}{Resultados do TDM}{38}{section*.17}%
 \contentsline {subsubsection}{Engenharia reversa}{40}{section*.18}%
-\contentsline {section}{\numberline {4.3}Segunda amostra: \texttt {RemusStealer.exe}}{43}{section.4.3}%
-\contentsline {subsubsection}{Resultados do TDM}{43}{section*.19}%
+\contentsline {section}{\numberline {4.3}\texttt {amostra2.exe} (RemusStealer)}{44}{section.4.3}%
+\contentsline {subsubsection}{Resultados do TDM}{44}{section*.19}%
 \contentsline {subsubsection}{Engenharia reversa}{46}{section*.20}%
-\contentsline {section}{\numberline {4.4}Terceira amostra: \texttt {SalatStealer.exe}}{50}{section.4.4}%
-\contentsline {subsubsection}{Resultados do TDM}{50}{section*.21}%
-\contentsline {subsubsection}{Engenharia reversa da amostra}{55}{section*.22}%
-\contentsline {subsubsection}{Engenharia reversa do payload}{60}{section*.23}%
-\contentsline {section}{\numberline {4.5}Quarta amostra: \texttt {phorpiex.exe}}{66}{section.4.5}%
-\contentsline {subsubsection}{Resultados do TDM}{66}{section*.24}%
-\contentsline {subsubsection}{Engenharia reversa}{70}{section*.25}%
-\contentsline {section}{\numberline {4.6}Limitações da Ferramenta}{75}{section.4.6}%
-\contentsline {chapter}{\numberline {5}Conclusão}{79}{chapter.5}%
-\contentsline {chapter}{Refer\^encias}{81}{section*.26}%
+\contentsline {section}{\numberline {4.4}\texttt {amostra3.exe} (njRAT)}{52}{section.4.4}%
+\contentsline {section}{\numberline {4.5}\texttt {amostra4.exe} (SalatStealer)}{52}{section.4.5}%
+\contentsline {subsubsection}{Resultados do TDM}{52}{section*.21}%
+\contentsline {subsubsection}{Engenharia reversa da amostra}{57}{section*.22}%
+\contentsline {subsubsection}{Engenharia reversa do payload}{62}{section*.23}%
+\contentsline {section}{\numberline {4.6}\texttt {amostra5.exe} (phorpiex)}{69}{section.4.6}%
+\contentsline {subsubsection}{Resultados do TDM}{69}{section*.24}%
+\contentsline {subsubsection}{Engenharia reversa}{73}{section*.25}%
+\contentsline {section}{\numberline {4.7}Limitações da Ferramenta}{79}{section.4.7}%
+\contentsline {chapter}{\numberline {5}Conclusão}{83}{chapter.5}%
+\contentsline {chapter}{Refer\^encias}{85}{section*.26}%
 \babel@toc {american}{}\relax 
 \babel@toc {american}{}\relax 
 \babel@toc {american}{}\relax 
 \babel@toc {brazil}{}\relax 
-\contentsline {chapter}{Ap\^endice}{83}{chapter*.27}%
-\contentsline {chapter}{\numberline {A}Tabelas das funções das amostras}{84}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Relatório do TDM: \texttt {amostra1.exe}}{87}{appendix.B}%
-\contentsline {chapter}{\numberline {C}Relatório do TDM: \texttt {amostra2.exe}}{95}{appendix.C}%
-\contentsline {chapter}{\numberline {D}Relatório do TDM: \texttt {amostra4.exe}}{104}{appendix.D}%
-\contentsline {chapter}{\numberline {E}Relatório do TDM: \texttt {amostra5.exe}}{116}{appendix.E}%
-\contentsline {chapter}{\numberline {F}Prompt para gerar o relatório do TDM}{126}{appendix.F}%
+\contentsline {chapter}{Ap\^endice}{87}{chapter*.27}%
+\contentsline {chapter}{\numberline {A}Tabelas das funções das amostras}{88}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Relatório do TDM: \texttt {amostra1.exe}}{91}{appendix.B}%
+\contentsline {chapter}{\numberline {C}Relatório do TDM: \texttt {amostra2.exe}}{99}{appendix.C}%
+\contentsline {chapter}{\numberline {D}Relatório do TDM: \texttt {amostra4.exe}}{108}{appendix.D}%
+\contentsline {chapter}{\numberline {E}Relatório do TDM: \texttt {amostra5.exe}}{120}{appendix.E}%
+\contentsline {chapter}{\numberline {F}Prompt para gerar o relatório do TDM}{130}{appendix.F}%

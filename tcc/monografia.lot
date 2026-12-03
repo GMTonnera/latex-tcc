@@ -12,22 +12,22 @@
 \contentsline {table}{\numberline {4.2}{\ignorespaces Funcionalidades presentes no relatório do TDM para a amostra amostra1.exe.}}{39}{table.4.2}%
 \contentsline {table}{\numberline {4.3}{\ignorespaces Indicadores de comprometimento (IoCs) gerados para a amostra amostra1.exe.}}{41}{table.4.3}%
 \contentsline {table}{\numberline {4.4}{\ignorespaces Funcionalidades presentes no relatório do TDM para a amostra amostra2.exe.}}{44}{table.4.4}%
-\contentsline {table}{\numberline {4.5}{\ignorespaces Indicadores de comprometimento (IoCs) gerados para a amostra amostra2.exe.}}{45}{table.4.5}%
-\contentsline {table}{\numberline {4.6}{\ignorespaces Funcionalidades presentes no relatório do TDM para a amostra amostra4.exe.}}{51}{table.4.6}%
-\contentsline {table}{\numberline {4.7}{\ignorespaces Indicadores de comprometimento (IoCs) gerados para a amostra amostra4.exe.}}{54}{table.4.7}%
-\contentsline {table}{\numberline {4.8}{\ignorespaces Funcionalidades presentes no relatório do TDM para a amostra amostra5.exe.}}{67}{table.4.8}%
-\contentsline {table}{\numberline {4.9}{\ignorespaces Indicadores de comprometimento (IoCs) gerados para a amostra amostra5.exe.}}{70}{table.4.9}%
+\contentsline {table}{\numberline {4.5}{\ignorespaces Indicadores de comprometimento (IoCs) gerados para a amostra amostra2.exe.}}{46}{table.4.5}%
+\contentsline {table}{\numberline {4.6}{\ignorespaces Funcionalidades presentes no relatório do TDM para a amostra amostra4.exe.}}{53}{table.4.6}%
+\contentsline {table}{\numberline {4.7}{\ignorespaces Indicadores de comprometimento (IoCs) gerados para a amostra amostra4.exe.}}{56}{table.4.7}%
+\contentsline {table}{\numberline {4.8}{\ignorespaces Funcionalidades presentes no relatório do TDM para a amostra amostra5.exe.}}{70}{table.4.8}%
+\contentsline {table}{\numberline {4.9}{\ignorespaces Indicadores de comprometimento (IoCs) gerados para a amostra amostra5.exe.}}{73}{table.4.9}%
 \addvspace {10\p@ }
 \babel@toc {american}{}\relax 
 \babel@toc {american}{}\relax 
 \babel@toc {american}{}\relax 
 \babel@toc {brazil}{}\relax 
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {A.1}{\ignorespaces Funções identificadas na amostra \texttt {amostra1.exe} por funcionalidade.}}{84}{table.A.1}%
-\contentsline {table}{\numberline {A.2}{\ignorespaces Funções identificadas na amostra \texttt {amostra2.exe} por funcionalidade.}}{84}{table.A.2}%
-\contentsline {table}{\numberline {A.3}{\ignorespaces Funções identificadas na amostra \texttt {amostra4.exe} por funcionalidade.}}{85}{table.A.3}%
-\contentsline {table}{\numberline {A.4}{\ignorespaces Principais funções do autor identificadas pelo Ghidra no payload da amostra \texttt {amostra4.exe} que implementam cada funcionalidade do relatório do TDM.}}{85}{table.A.4}%
-\contentsline {table}{\numberline {A.5}{\ignorespaces Funções identificadas na amostra \texttt {amostra5.exe} por funcionalidade}}{86}{table.A.5}%
+\contentsline {table}{\numberline {A.1}{\ignorespaces Funções identificadas na amostra \texttt {amostra1.exe} por funcionalidade.}}{88}{table.A.1}%
+\contentsline {table}{\numberline {A.2}{\ignorespaces Funções identificadas na amostra \texttt {amostra2.exe} por funcionalidade.}}{88}{table.A.2}%
+\contentsline {table}{\numberline {A.3}{\ignorespaces Funções identificadas na amostra \texttt {amostra4.exe} por funcionalidade.}}{89}{table.A.3}%
+\contentsline {table}{\numberline {A.4}{\ignorespaces Principais funções do autor identificadas pelo Ghidra no payload da amostra \texttt {amostra4.exe} que implementam cada funcionalidade do relatório do TDM.}}{89}{table.A.4}%
+\contentsline {table}{\numberline {A.5}{\ignorespaces Funções identificadas na amostra \texttt {amostra5.exe} por funcionalidade}}{90}{table.A.5}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
