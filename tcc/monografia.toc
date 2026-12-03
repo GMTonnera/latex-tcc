@@ -32,13 +32,13 @@
 \contentsline {subsubsection}{Análise do tipo do arquivo}{27}{section*.10}%
 \contentsline {subsubsection}{Análise com Antivírus}{28}{section*.11}%
 \contentsline {subsubsection}{Fingerprinting}{28}{section*.12}%
-\contentsline {subsubsection}{Análise de Strings}{28}{section*.13}%
-\contentsline {subsubsection}{Análise da estrutura PE}{29}{section*.14}%
+\contentsline {subsubsection}{Análise de Strings}{29}{section*.13}%
+\contentsline {subsubsection}{Análise da estrutura PE}{30}{section*.14}%
 \contentsline {subsubsection}{Regras YARA}{31}{section*.15}%
 \contentsline {subsubsection}{CAPA}{31}{section*.16}%
-\contentsline {subsection}{\numberline {3.2.2}Análise Dinâmica Básica}{31}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.2}Análise Dinâmica Básica}{32}{subsection.3.2.2}%
 \contentsline {subsection}{\numberline {3.2.3}Servidor MCP}{33}{subsection.3.2.3}%
-\contentsline {subsection}{\numberline {3.2.4}Geração do Relatório}{33}{subsection.3.2.4}%
+\contentsline {subsection}{\numberline {3.2.4}Geração do Relatório}{34}{subsection.3.2.4}%
 \contentsline {chapter}{\numberline {4}Resultados}{36}{chapter.4}%
 \contentsline {section}{\numberline {4.1}Seleção das amostras}{36}{section.4.1}%
 \contentsline {section}{\numberline {4.2}Primeira amostra: \texttt {vshell.exe}}{37}{section.4.2}%

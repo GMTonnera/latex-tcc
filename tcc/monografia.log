@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.12.2)  2 DEC 2026 14:59
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.12.2)  2 DEC 2026 15:54
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1041,7 +1041,7 @@ Package pdftex.def Info: img/framework-analise.png  used on input line 6.
 
  <./img/framework-analise.png (PNG copy)>] [24]
 [25]
-<img/arquitetura-tdm.png, id=1025, 1677.26625pt x 944.52875pt>
+<img/arquitetura-tdm.png, id=1028, 1677.26625pt x 944.52875pt>
 File: img/arquitetura-tdm.png Graphic file (type png)
 <use img/arquitetura-tdm.png>
 Package pdftex.def Info: img/arquitetura-tdm.png  used on input line 41.
@@ -1439,7 +1439,7 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 Package rerunfilecheck Info: File `monografia.out' has not changed.
 (rerunfilecheck)             Checksum: 653B15A2D3559E86776EBB209AE4478F;7705.
 Package rerunfilecheck Info: File `monografia.brf' has not changed.
-(rerunfilecheck)             Checksum: 24611996DC715217438A29637EAF6C1B;9542.
+(rerunfilecheck)             Checksum: 35DB4EBE850B177AD97B9E9D5CDA4BAB;9542.
  )
 (\end occurred when \ifx on line 11 was incomplete) 
 Here is how much of TeX's memory you used:
@@ -1463,10 +1463,10 @@ i10.pfb></usr/share/texmf/fonts/type1/public/lm/lmri12.pfb></usr/share/texmf/fo
 nts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/lmtk10.p
 fb></usr/share/texmf/fonts/type1/public/lm/lmtt10.pfb></usr/share/texmf/fonts/t
 ype1/public/lm/lmtt12.pfb>
-Output written on monografia.pdf (159 pages, 3012342 bytes).
+Output written on monografia.pdf (159 pages, 3013230 bytes).
 PDF statistics:
- 3053 PDF objects out of 3580 (max. 8388607)
- 2634 compressed objects within 27 object streams
+ 3057 PDF objects out of 3580 (max. 8388607)
+ 2638 compressed objects within 27 object streams
  610 named destinations out of 1000 (max. 500000)
  424 words of extra memory for PDF output out of 10000 (max. 10000000)
 
