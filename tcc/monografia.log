@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.12.2)  3 DEC 2026 12:12
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.12.2)  3 DEC 2026 14:08
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -917,7 +917,7 @@ LaTeX Font Warning: Font shape `T1/cmr/m/n' in size <20> not available
 LaTeX Font Warning: Font shape `T1/ua1/b/n' in size <20> not available
 (Font)              size <20.74> substituted on input line 52.
 
-<img/positivo_cor.pdf, id=217, 119.44624pt x 60.225pt>
+<img/positivo_cor.pdf, id=229, 119.44624pt x 60.225pt>
 File: img/positivo_cor.pdf Graphic file (type pdf)
 <use img/positivo_cor.pdf>
 Package pdftex.def Info: img/positivo_cor.pdf  used on input line 52.
@@ -972,7 +972,7 @@ LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 4
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <12> not available
-(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 68.
+(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 71.
 )
 \tf@toc=\write7
 \openout7 = `monografia.toc'.
@@ -1032,7 +1032,7 @@ f/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-math
 ex.enc}] [23]
 Cap\'{\i }tulo 3.
 (./tex/3_Framework.tex
-<img/framework-analise.png, id=1008, 1780.6525pt x 890.32625pt>
+<img/framework-analise.png, id=1023, 1780.6525pt x 890.32625pt>
 File: img/framework-analise.png Graphic file (type png)
 <use img/framework-analise.png>
 Package pdftex.def Info: img/framework-analise.png  used on input line 6.
@@ -1041,7 +1041,7 @@ Package pdftex.def Info: img/framework-analise.png  used on input line 6.
 
  <./img/framework-analise.png (PNG copy)>] [25]
 [26]
-<img/arquitetura-tdm.png, id=1054, 1677.26625pt x 944.52875pt>
+<img/arquitetura-tdm.png, id=1069, 1677.26625pt x 944.52875pt>
 File: img/arquitetura-tdm.png Graphic file (type png)
 <use img/arquitetura-tdm.png>
 Package pdftex.def Info: img/arquitetura-tdm.png  used on input line 41.
@@ -1180,11 +1180,11 @@ Overfull \hbox (1.5752pt too wide) in paragraph at lines 707--707
  []|\T1/lmr/bx/n/10 Parcialmente 
  []
 
-[79] [80] [81] [82] [83] [84]) [85]
+[79] [80] [81] [82] [83] [84] [85]) [86]
 Cap\'{\i }tulo 5.
-(./tex/5_Conclusao.tex [86
+(./tex/5_Conclusao.tex [87
 
-]) [87] [88] (./monografia.bbl (./monografia.brf)
+]) [88] [89] (./monografia.bbl (./monografia.brf)
 \tf@brf=\write11
 \openout11 = `monografia.brf'.
 
@@ -1200,22 +1200,22 @@ babelbib: Using the BibTeX style's default font for `ISBN'.
 babelbib: Using the BibTeX style's default font for `ISSN'.
 babelbib: Using the BibTeX style's default font for `url'.
 babelbib: Using the BibTeX style's default font for `numeral'.
-[89
+[90
 
 
-] [90]) [91]
+] [91]) [92]
 Ap\^endice A.
-(./tex/Apendice_Tabelas.tex) [92
+(./tex/Apendice_Tabelas.tex) [93
 
-] [93] [94]
+] [94] [95]
 Ap\^endice B.
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <24.88> not available
 (Font)              Font shape `T1/lmtt/b/n' tried instead on input line 60.
 (./tex/relatorio_amostra1.tex
-ignored error: Infinite glue shrinkage found in box being split [95
+ignored error: Infinite glue shrinkage found in box being split [96
 
 ]
-ignored error: Infinite glue shrinkage found in box being split [96] [97]
+ignored error: Infinite glue shrinkage found in box being split [97] [98]
 LaTeX Font Info:    Trying to load font information for TS1+lmtt on input line 
 272.
 
@@ -1224,52 +1224,52 @@ File: ts1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Font shape `TS1/lmtt/bx/n' in size <12> not available
 (Font)              Font shape `TS1/lmtt/b/n' tried instead on input line 272.
- [98]
+ [99]
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <14.4> not available
 (Font)              Font shape `T1/lmtt/b/n' tried instead on input line 393.
- [99] [100]
-ignored error: Infinite glue shrinkage found in box being split [101]) [102]
+ [100] [101]
+ignored error: Infinite glue shrinkage found in box being split [102]) [103]
 Ap\^endice C.
 (./tex/relatorio_amostra2.tex
-ignored error: Infinite glue shrinkage found in box being split [103
+ignored error: Infinite glue shrinkage found in box being split [104
 
 ]
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <10.95> on input line 143.
 
-ignored error: Infinite glue shrinkage found in box being split [104] [105]
-[106] [107]
+ignored error: Infinite glue shrinkage found in box being split [105] [106]
+[107] [108]
 Underfull \hbox (badness 5490) in paragraph at lines 441--449
 []\T1/lmr/bx/n/12 Detecção de VM: \T1/lmr/m/n/12 CAPA: \T1/lmtt/m/n/12 referenc
 e anti-VM strings targeting Qemu
  []
 
-[108]
+[109]
 Overfull \hbox (8.0421pt too wide) in paragraph at lines 585--591
 []\T1/lmr/bx/n/12 CAPA: \T1/lmr/m/n/12 anti-VM (Qemu), re-so-lu-ção de fun-ções
  pe-las ex-por-ta-ções, XOR/DES/HMAC
  []
 
-[109]
-ignored error: Infinite glue shrinkage found in box being split [110]) [111]
+[110]
+ignored error: Infinite glue shrinkage found in box being split [111]) [112]
 Ap\^endice D.
 (./tex/relatorio_amostra4.tex
-ignored error: Infinite glue shrinkage found in box being split [112
+ignored error: Infinite glue shrinkage found in box being split [113
 
-] [113]
-[114]
+] [114]
+[115]
 Underfull \hbox (badness 10000) in paragraph at lines 301--306
 \T1/lmtt/m/n/12 pData\\Local\\Temp\\a2d322ad602fbbb6.exe",40000000,...,00000004
 ,
  []
 
-[115] [116]
+[116] [117]
 Underfull \hbox (badness 10000) in paragraph at lines 471--477
 \T1/lmtt/m/n/12 \root\\AppData\\Local\\Temp\\73d5f7ee-3d98-c9c5-8149-25656d57ee
 3
  []
 
-[117]
+[118]
 Overfull \hbox (5.29414pt too wide) in paragraph at lines 517--536
 \T1/lmr/m/n/12 51600 (\T1/lmtt/m/n/12 tonapi.io\T1/lmr/m/n/12 , 14:50:25.205) e
  52116 (\T1/lmtt/m/n/12 ton.access.orbs.network\T1/lmr/m/n/12 , 14:50:25.256).
@@ -1288,47 +1288,47 @@ Underfull \hbox (badness 4913) in paragraph at lines 567--574
 1[.]1[.]1:443
  []
 
-[118] [119]
+[119] [120]
 Underfull \hbox (badness 2707) in paragraph at lines 772--782
 \T1/lmtt/m/n/12 \users\root\AppData\Local\Temp\a2d322ad602fbbb6.exe \T1/lmr/m/n
 /12 (traço, li-nhas
  []
 
-[120] [121]
-ignored error: Infinite glue shrinkage found in box being split [122]) [123]
+[121] [122]
+ignored error: Infinite glue shrinkage found in box being split [123]) [124]
 Ap\^endice E.
 (./tex/relatorio_amostra5.tex
-ignored error: Infinite glue shrinkage found in box being split [124
+ignored error: Infinite glue shrinkage found in box being split [125
 
 ]
-ignored error: Infinite glue shrinkage found in box being split [125] [126]
+ignored error: Infinite glue shrinkage found in box being split [126] [127]
 Underfull \hbox (badness 10000) in paragraph at lines 271--274
 \T1/lmtt/m/n/12 Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Ge
 c
  []
 
-[127]
+[128]
 Underfull \hbox (badness 10000) in paragraph at lines 380--385
 \T1/lmtt/m/n/12 \\users\\root\\AppData\\Local\\Temp\\4027539077.exe:Zone.Identi
 fier"
  []
 
-[128]
+[129]
 Underfull \hbox (badness 10000) in paragraph at lines 480--483
 \T1/lmtt/m/n/12 aming\\d3333333333333333333.txt", 40000000, 0, 0, 00000001, 000
 0
  []
 
-[129]
+[130]
 Underfull \hbox (badness 10000) in paragraph at lines 603--607
 \T1/lmtt/m/n/12 32.MessageBoxA(..., "This is the INetSim default GUI binary", "
 INetS
  []
 
-[130] [131]
-ignored error: Infinite glue shrinkage found in box being split [132]) [133]
+[131] [132]
+ignored error: Infinite glue shrinkage found in box being split [133]) [134]
 Ap\^endice F.
-(./tex/prompt_relatorio.tex [134
+(./tex/prompt_relatorio.tex [135
 
 ]
 Underfull \hbox (badness 1009) in paragraph at lines 82--88
@@ -1336,13 +1336,13 @@ Underfull \hbox (badness 1009) in paragraph at lines 82--88
 nome da ca-pa-ci-dade, na-mes-pace, IDs
  []
 
-[135] [136]
+[136] [137]
 Underfull \hbox (badness 1221) in paragraph at lines 224--255
 []\T1/lmr/bx/n/12 Pelo ar-quivo \T1/lmtt/b/n/12 {id}-{amostra}-result.json\T1/l
 mr/m/n/12 , gra-vado por \T1/lmtt/m/n/12 tdm analyze -j
  []
 
-[137]
+[138]
 Underfull \hbox (badness 10000) in paragraph at lines 259--276
 \T1/lmtt/m/n/12 lbase.CreateProcessW(14000c638 L"C:\\windows\\system32\\service
 s.exe",...
@@ -1354,7 +1354,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 259--276
 tatic m
  []
 
-[138]
+[139]
 Underfull \hbox (badness 10000) in paragraph at lines 317--320
 \T1/lmtt/m/n/12 WriteProcessMemory|ReadProcessMemory|CreateRemoteThread|NtUnmap
 V
@@ -1408,7 +1408,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 342--345
 v
  []
 
-[139]
+[140]
 Underfull \hbox (badness 10000) in paragraph at lines 414--418
 \T1/lmtt/m/n/12 lags.ack==0\TS1/lmtt/m/n/12 ' \T1/lmtt/m/n/12 -T fields -e fram
 e.time -e ip.dst -e tcp.dstport | sort
@@ -1420,15 +1420,15 @@ Underfull \hbox (badness 10000) in paragraph at lines 418--421
 .user
  []
 
-[140] [141] [142] [143] [144] [145]
+[141] [142] [143] [144] [145] [146]
 Underfull \hbox (badness 10000) in paragraph at lines 797--809
 \T1/lmtt/m/n/12 ce("\[<pid>:.*(ExitProcess|TerminateProcess|CorExitProcess|ucrt
 base\
  []
 
-[146] [147]
-ignored error: Infinite glue shrinkage found in box being split [148] [149]
-[150] [151] [152]) [153] (./monografia.aux)
+[147] [148]
+ignored error: Infinite glue shrinkage found in box being split [149] [150]
+[151] [152] [153]) [154] (./monografia.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -1442,16 +1442,16 @@ LaTeX Font Warning: Size substitutions with differences
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 Package rerunfilecheck Info: File `monografia.out' has not changed.
-(rerunfilecheck)             Checksum: 18629F8CE4656860EEB6FD4850E6B270;7887.
+(rerunfilecheck)             Checksum: 90DD3A85CABA3FA8B67FD4A243997B9F;8417.
 Package rerunfilecheck Info: File `monografia.brf' has not changed.
-(rerunfilecheck)             Checksum: 4EB8E0C48E22D718BC9B8FF5B6D0E703;9599.
+(rerunfilecheck)             Checksum: F90B42C03F141F24CD94FEBC7E8D9A39;9599.
  )
 (\end occurred when \ifx on line 11 was incomplete) 
 Here is how much of TeX's memory you used:
- 26124 strings out of 469494
- 473362 string characters out of 5469291
- 1040392 words of memory out of 5000000
- 53708 multiletter control sequences out of 15000+600000
+ 26131 strings out of 469494
+ 473472 string characters out of 5469291
+ 1040397 words of memory out of 5000000
+ 53711 multiletter control sequences out of 15000+600000
  713369 words of font info for 96 fonts, out of 8000000 for 9000
  16 hyphenation exceptions out of 8191
  105i,11n,107p,4898b,829s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1468,10 +1468,10 @@ i10.pfb></usr/share/texmf/fonts/type1/public/lm/lmri12.pfb></usr/share/texmf/fo
 nts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/lmtk10.p
 fb></usr/share/texmf/fonts/type1/public/lm/lmtt10.pfb></usr/share/texmf/fonts/t
 ype1/public/lm/lmtt12.pfb>
-Output written on monografia.pdf (169 pages, 3043118 bytes).
+Output written on monografia.pdf (170 pages, 3046639 bytes).
 PDF statistics:
- 3318 PDF objects out of 3580 (max. 8388607)
- 2833 compressed objects within 29 object streams
- 627 named destinations out of 1000 (max. 500000)
- 440 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 3351 PDF objects out of 3580 (max. 8388607)
+ 2865 compressed objects within 29 object streams
+ 631 named destinations out of 1000 (max. 500000)
+ 464 words of extra memory for PDF output out of 10000 (max. 10000000)
 

@@ -56,17 +56,20 @@
 \contentsline {subsubsection}{Resultados do TDM}{70}{section*.24}%
 \contentsline {subsubsection}{Engenharia reversa}{73}{section*.25}%
 \contentsline {section}{\numberline {4.7}Resultados}{79}{section.4.7}%
-\contentsline {section}{\numberline {4.8}Limitações da Ferramenta}{82}{section.4.8}%
-\contentsline {chapter}{\numberline {5}Conclusão}{86}{chapter.5}%
-\contentsline {chapter}{Refer\^encias}{89}{section*.26}%
+\contentsline {section}{\numberline {4.8}Limitações}{82}{section.4.8}%
+\contentsline {subsection}{\numberline {4.8.1}Limitações da ferramenta}{82}{subsection.4.8.1}%
+\contentsline {subsection}{\numberline {4.8.2}Limitações do relatório}{84}{subsection.4.8.2}%
+\contentsline {subsection}{\numberline {4.8.3}Limitações do estudo de caso}{86}{subsection.4.8.3}%
+\contentsline {chapter}{\numberline {5}Conclusão}{87}{chapter.5}%
+\contentsline {chapter}{Refer\^encias}{90}{section*.26}%
 \babel@toc {american}{}\relax 
 \babel@toc {american}{}\relax 
 \babel@toc {american}{}\relax 
 \babel@toc {brazil}{}\relax 
-\contentsline {chapter}{Ap\^endice}{91}{chapter*.27}%
-\contentsline {chapter}{\numberline {A}Tabelas das funções das amostras}{92}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Relatório do TDM: \texttt {amostra1.exe}}{95}{appendix.B}%
-\contentsline {chapter}{\numberline {C}Relatório do TDM: \texttt {amostra2.exe}}{103}{appendix.C}%
-\contentsline {chapter}{\numberline {D}Relatório do TDM: \texttt {amostra4.exe}}{112}{appendix.D}%
-\contentsline {chapter}{\numberline {E}Relatório do TDM: \texttt {amostra5.exe}}{124}{appendix.E}%
-\contentsline {chapter}{\numberline {F}Prompt para gerar o relatório do TDM}{134}{appendix.F}%
+\contentsline {chapter}{Ap\^endice}{92}{chapter*.27}%
+\contentsline {chapter}{\numberline {A}Tabelas das funções das amostras}{93}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Relatório do TDM: \texttt {amostra1.exe}}{96}{appendix.B}%
+\contentsline {chapter}{\numberline {C}Relatório do TDM: \texttt {amostra2.exe}}{104}{appendix.C}%
+\contentsline {chapter}{\numberline {D}Relatório do TDM: \texttt {amostra4.exe}}{113}{appendix.D}%
+\contentsline {chapter}{\numberline {E}Relatório do TDM: \texttt {amostra5.exe}}{125}{appendix.E}%
+\contentsline {chapter}{\numberline {F}Prompt para gerar o relatório do TDM}{135}{appendix.F}%
