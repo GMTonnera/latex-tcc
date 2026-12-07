@@ -14,134 +14,356 @@
 
 \expandafter\btxselectlanguage\expandafter {\btxfallbacklanguage}
 \bibitem {verizon2026dbir}
-\btxnamefont {\btxlastnamefont {{Verizon Business}}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {2026 data breach investigations report}{2026 Data Breach Investigations Report}}.
+\btxnamefont {\btxlastnamefont {{Verizon Business}}}\btxauthorcolon\
+  \btxtitlefont {\btxifchangecase {2026 data breach investigations report}{2026
+  Data Breach Investigations Report}}.
 \newblock \btxtechreplong {}, Verizon, 2026.
 
 \bibitem {sikorski2012practical}
-\btxnamefont {\btxlastnamefont {Sikorski}, Michael} \btxandlong {}\ \btxnamefont {Andrew \btxlastnamefont {Honig}}\btxauthorcolon\ \btxtitlefont {Practical Malware Analysis: The Hands-On Guide to Dissecting Malicious Software}.
-\newblock \btxpublisherfont {No Starch Press}, San Francisco, CA, 2012\ifbtxprintISBN {, \mbox{\btxISBN~\btxISBNfont {978-1-59327-290-6}}}.
+\btxnamefont {\btxlastnamefont {Sikorski}, Michael} \btxandlong {}\
+  \btxnamefont {Andrew \btxlastnamefont {Honig}}\btxauthorcolon\ \btxtitlefont
+  {Practical Malware Analysis: The Hands-On Guide to Dissecting Malicious
+  Software}.
+\newblock \btxpublisherfont {No Starch Press}, San Francisco, CA,
+  2012\ifbtxprintISBN {, \mbox{\btxISBN~\btxISBNfont {978-1-59327-290-6}}}.
 
 \bibitem {zhao2023survey}
-\btxnamefont {\btxlastnamefont {Zhao}, Wayne\btxfnamespacelong Xin}, \btxnamefont {Kun \btxlastnamefont {Zhou}}, \btxnamefont {Junyi \btxlastnamefont {Li}}, \btxnamefont {Tianyi \btxlastnamefont {Tang}}, \btxnamefont {Xiaolei \btxlastnamefont {Wang}}, \btxnamefont {Yupeng \btxlastnamefont {Hou}}, \btxnamefont {Yingqian \btxlastnamefont {Min}}, \btxnamefont {Beichen \btxlastnamefont {Zhang}}, \btxnamefont {Junjie \btxlastnamefont {Zhang}}, \btxnamefont {Zican \btxlastnamefont {Dong}}, \btxnamefont {Yifan \btxlastnamefont {Du}}, \btxnamefont {Chen \btxlastnamefont {Yang}}, \btxnamefont {Yushuo \btxlastnamefont {Chen}}, \btxnamefont {Zhipeng \btxlastnamefont {Chen}}, \btxnamefont {Jinhao \btxlastnamefont {Jiang}}, \btxnamefont {Ruiyang \btxlastnamefont {Ren}}, \btxnamefont {Yifan \btxlastnamefont {Li}}, \btxnamefont {Xinyu \btxlastnamefont {Tang}}, \btxnamefont {Zikang \btxlastnamefont {Liu}}, \btxnamefont {Peiyu \btxlastnamefont {Liu}}, \btxnamefont {Jian\btxfnamespacelong Yun \btxlastnamefont {Nie}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Ji\btxfnamespacelong Rong \btxlastnamefont {Wen}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {A survey of large language models}{A Survey of Large Language Models}}, 2023.
-\newblock {\latintext \btxurlfont{https://arxiv.org/abs/2303.18223}}, Versão v19, mar. 2026.
+\btxnamefont {\btxlastnamefont {Zhao}, Wayne\btxfnamespacelong Xin},
+  \btxnamefont {Kun \btxlastnamefont {Zhou}}, \btxnamefont {Junyi
+  \btxlastnamefont {Li}}, \btxnamefont {Tianyi \btxlastnamefont {Tang}},
+  \btxnamefont {Xiaolei \btxlastnamefont {Wang}}, \btxnamefont {Yupeng
+  \btxlastnamefont {Hou}}, \btxnamefont {Yingqian \btxlastnamefont {Min}},
+  \btxnamefont {Beichen \btxlastnamefont {Zhang}}, \btxnamefont {Junjie
+  \btxlastnamefont {Zhang}}, \btxnamefont {Zican \btxlastnamefont {Dong}},
+  \btxnamefont {Yifan \btxlastnamefont {Du}}, \btxnamefont {Chen
+  \btxlastnamefont {Yang}}, \btxnamefont {Yushuo \btxlastnamefont {Chen}},
+  \btxnamefont {Zhipeng \btxlastnamefont {Chen}}, \btxnamefont {Jinhao
+  \btxlastnamefont {Jiang}}, \btxnamefont {Ruiyang \btxlastnamefont {Ren}},
+  \btxnamefont {Yifan \btxlastnamefont {Li}}, \btxnamefont {Xinyu
+  \btxlastnamefont {Tang}}, \btxnamefont {Zikang \btxlastnamefont {Liu}},
+  \btxnamefont {Peiyu \btxlastnamefont {Liu}}, \btxnamefont
+  {Jian\btxfnamespacelong Yun \btxlastnamefont {Nie}}\btxandcomma {}
+  \btxandlong {}\ \btxnamefont {Ji\btxfnamespacelong Rong \btxlastnamefont
+  {Wen}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {A survey of large
+  language models}{A Survey of Large Language Models}}, 2023.
+\newblock {\latintext \btxurlfont{https://arxiv.org/abs/2303.18223}}, Versão
+  v19, mar. 2026.
 
 \bibitem {xue2024malllm}
-\btxnamefont {\btxlastnamefont {Xue}, Di}, \btxnamefont {Gang \btxlastnamefont {Zhao}}, \btxnamefont {Zhongqi \btxlastnamefont {Fan}}, \btxnamefont {Wei \btxlastnamefont {Li}}, \btxnamefont {Yahong \btxlastnamefont {Xu}}, \btxnamefont {Zhen \btxlastnamefont {Liu}}, \btxnamefont {Yin \btxlastnamefont {Liu}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Zhongliang \btxlastnamefont {Yuan}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Poster: An exploration of large language models in malicious source code detection}{Poster: An Exploration of Large Language Models in Malicious Source Code Detection}}.
-\newblock \Btxinlong {}\ \btxtitlefont {Proceedings of the 2024 ACM SIGSAC Conference on Computer and Communications Security (CCS '24)}, \btxpageslong {}\ 4940--4942, Salt Lake City, UT, USA, \btxprintmonthyear{.}{10}{2024}{long}. \btxpublisherfont {ACM}\ifbtxprintISBN {, \mbox{\btxISBN~\btxISBNfont {979-8-4007-0636-3}}}.
+\btxnamefont {\btxlastnamefont {Xue}, Di}, \btxnamefont {Gang \btxlastnamefont
+  {Zhao}}, \btxnamefont {Zhongqi \btxlastnamefont {Fan}}, \btxnamefont {Wei
+  \btxlastnamefont {Li}}, \btxnamefont {Yahong \btxlastnamefont {Xu}},
+  \btxnamefont {Zhen \btxlastnamefont {Liu}}, \btxnamefont {Yin
+  \btxlastnamefont {Liu}}\btxandcomma {} \btxandlong {}\ \btxnamefont
+  {Zhongliang \btxlastnamefont {Yuan}}\btxauthorcolon\ \btxtitlefont
+  {\btxifchangecase {Poster: An exploration of large language models in
+  malicious source code detection}{Poster: An Exploration of Large Language
+  Models in Malicious Source Code Detection}}.
+\newblock \Btxinlong {}\ \btxtitlefont {Proceedings of the 2024 ACM SIGSAC
+  Conference on Computer and Communications Security (CCS '24)}, \btxpageslong
+  {}\ 4940--4942, Salt Lake City, UT, USA,
+  \btxprintmonthyear{.}{10}{2024}{long}. \btxpublisherfont {ACM}\ifbtxprintISBN
+  {, \mbox{\btxISBN~\btxISBNfont {979-8-4007-0636-3}}}.
 
 \bibitem {zhao2024apppoet}
-\btxnamefont {\btxlastnamefont {Zhao}, Wenxiang}, \btxnamefont {Juntao \btxlastnamefont {Wu}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Zhaoyi \btxlastnamefont {Meng}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {{AppPoet}: Large language model based android malware detection via multi-view prompt engineering}{{AppPoet}: Large Language Model based Android malware detection via multi-view prompt engineering}}, 2024.
+\btxnamefont {\btxlastnamefont {Zhao}, Wenxiang}, \btxnamefont {Juntao
+  \btxlastnamefont {Wu}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Zhaoyi
+  \btxlastnamefont {Meng}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase
+  {{AppPoet}: Large language model based android malware detection via
+  multi-view prompt engineering}{{AppPoet}: Large Language Model based Android
+  malware detection via multi-view prompt engineering}}, 2024.
 \newblock Version 3, 22 Oct 2024.
 
 \bibitem {sun2026pe2prompt}
-\btxnamefont {\btxlastnamefont {Sun}, Yilin} \btxandlong {}\ \btxnamefont {Mohammad \btxlastnamefont {Masum}}\btxauthorcolon\ \btxjtitlefont {\btxifchangecase {{PE2Prompt}: a large language model-native framework for interpretable static malware analysis}{{PE2Prompt}: a large language model-native framework for interpretable static malware analysis}}.
+\btxnamefont {\btxlastnamefont {Sun}, Yilin} \btxandlong {}\ \btxnamefont
+  {Mohammad \btxlastnamefont {Masum}}\btxauthorcolon\ \btxjtitlefont
+  {\btxifchangecase {{PE2Prompt}: a large language model-native framework for
+  interpretable static malware analysis}{{PE2Prompt}: a large language
+  model-native framework for interpretable static malware analysis}}.
 \newblock \btxjournalfont {Knowledge-Based Systems}, 351:116854, 2026.
 \newblock Article number 116854.
 
-\bibitem {lu2025malsight}
-\btxnamefont {\btxlastnamefont {Lu}, Haolang}, \btxnamefont {Hongrui \btxlastnamefont {Peng}}, \btxnamefont {Guoshun \btxlastnamefont {Nan}}, \btxnamefont {Jiaoyang \btxlastnamefont {Cui}}, \btxnamefont {Cheng \btxlastnamefont {Wang}}, \btxnamefont {Weifei \btxlastnamefont {Jin}}, \btxnamefont {Songtao \btxlastnamefont {Wang}}, \btxnamefont {Shengli \btxlastnamefont {Pan}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Xiaofeng \btxlastnamefont {Tao}}\btxauthorcolon\ \btxjtitlefont {\btxifchangecase {{MALSIGHT}: Exploring malicious source code and benign pseudocode for iterative binary malware summarization}{{MALSIGHT}: Exploring Malicious Source Code and Benign Pseudocode for Iterative Binary Malware Summarization}}.
-\newblock \btxjournalfont {IEEE Transactions on Information Forensics and Security}, 20:6733--6747, 2025.
-
 \bibitem {felter2014updated}
-\btxnamefont {\btxlastnamefont {Felter}, Wes}, \btxnamefont {Alexandre \btxlastnamefont {Ferreira}}, \btxnamefont {Ram \btxlastnamefont {Rajamony}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Juan \btxlastnamefont {Rubio}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {An updated performance comparison of virtual machines and {Linux} containers}{An Updated Performance Comparison of Virtual Machines and {Linux} Containers}}.
-\newblock \Btxtechreplong {}\ RC25482 (AUS1407-001), IBM Research Division, Austin, TX, USA, \btxprintmonthyear{.}{7}{2014}{long}.
-\newblock Versão em conferência: IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS), 2015.
+\btxnamefont {\btxlastnamefont {Felter}, Wes}, \btxnamefont {Alexandre
+  \btxlastnamefont {Ferreira}}, \btxnamefont {Ram \btxlastnamefont
+  {Rajamony}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Juan
+  \btxlastnamefont {Rubio}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {An
+  updated performance comparison of virtual machines and {Linux} containers}{An
+  Updated Performance Comparison of Virtual Machines and {Linux} Containers}}.
+\newblock \Btxtechreplong {}\ RC25482 (AUS1407-001), IBM Research Division,
+  Austin, TX, USA, \btxprintmonthyear{.}{7}{2014}{long}.
+\newblock Versão em conferência: IEEE International Symposium on Performance
+  Analysis of Systems and Software (ISPASS), 2015.
 
 \bibitem {morabito2015hypervisors}
-\btxnamefont {\btxlastnamefont {Morabito}, Roberto}, \btxnamefont {Jimmy \btxlastnamefont {Kj{\"a}llman}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Miika \btxlastnamefont {Komu}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Hypervisors vs. lightweight virtualization: A performance comparison}{Hypervisors vs. Lightweight Virtualization: A Performance Comparison}}.
-\newblock \Btxinlong {}\ \btxtitlefont {2015 IEEE International Conference on Cloud Engineering (IC2E)}, \btxpageslong {}\ 386--393. \btxpublisherfont {IEEE}, 2015.
+\btxnamefont {\btxlastnamefont {Morabito}, Roberto}, \btxnamefont {Jimmy
+  \btxlastnamefont {Kj{\"a}llman}}\btxandcomma {} \btxandlong {}\ \btxnamefont
+  {Miika \btxlastnamefont {Komu}}\btxauthorcolon\ \btxtitlefont
+  {\btxifchangecase {Hypervisors vs. lightweight virtualization: A performance
+  comparison}{Hypervisors vs. Lightweight Virtualization: A Performance
+  Comparison}}.
+\newblock \Btxinlong {}\ \btxtitlefont {2015 IEEE International Conference on
+  Cloud Engineering (IC2E)}, \btxpageslong {}\ 386--393. \btxpublisherfont
+  {IEEE}, 2015.
 
 \bibitem {sharma2016containers}
-\btxnamefont {\btxlastnamefont {Sharma}, Prateek}, \btxnamefont {Lucas \btxlastnamefont {Chaufournier}}, \btxnamefont {Prashant \btxlastnamefont {Shenoy}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Y.\btxfnamespacelong C. \btxlastnamefont {Tay}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Containers and virtual machines at scale: A comparative study}{Containers and Virtual Machines at Scale: A Comparative Study}}.
-\newblock \Btxinlong {}\ \btxtitlefont {Proceedings of the 17th International Middleware Conference (Middleware '16)}, Trento, Italy, \btxprintmonthyear{.}{12}{2016}{long}. \btxpublisherfont {ACM}.
+\btxnamefont {\btxlastnamefont {Sharma}, Prateek}, \btxnamefont {Lucas
+  \btxlastnamefont {Chaufournier}}, \btxnamefont {Prashant \btxlastnamefont
+  {Shenoy}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Y.\btxfnamespacelong
+  C. \btxlastnamefont {Tay}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase
+  {Containers and virtual machines at scale: A comparative study}{Containers
+  and Virtual Machines at Scale: A Comparative Study}}.
+\newblock \Btxinlong {}\ \btxtitlefont {Proceedings of the 17th International
+  Middleware Conference (Middleware '16)}, Trento, Italy,
+  \btxprintmonthyear{.}{12}{2016}{long}. \btxpublisherfont {ACM}.
 
 \bibitem {soltesz2007container}
-\btxnamefont {\btxlastnamefont {Soltesz}, Stephen}, \btxnamefont {Herbert \btxlastnamefont {P{\"o}tzl}}, \btxnamefont {Marc\btxfnamespacelong E. \btxlastnamefont {Fiuczynski}}, \btxnamefont {Andy \btxlastnamefont {Bavier}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Larry \btxlastnamefont {Peterson}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Container-based operating system virtualization: A scalable, high-performance alternative to hypervisors}{Container-based Operating System Virtualization: A Scalable, High-performance Alternative to Hypervisors}}.
-\newblock \Btxinlong {}\ \btxtitlefont {Proceedings of the 2nd ACM SIGOPS/EuroSys European Conference on Computer Systems 2007 (EuroSys '07)}, \btxpageslong {}\ 275--287, Lisbon, Portugal, 2007. \btxpublisherfont {ACM}.
+\btxnamefont {\btxlastnamefont {Soltesz}, Stephen}, \btxnamefont {Herbert
+  \btxlastnamefont {P{\"o}tzl}}, \btxnamefont {Marc\btxfnamespacelong E.
+  \btxlastnamefont {Fiuczynski}}, \btxnamefont {Andy \btxlastnamefont
+  {Bavier}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Larry \btxlastnamefont
+  {Peterson}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Container-based
+  operating system virtualization: A scalable, high-performance alternative to
+  hypervisors}{Container-based Operating System Virtualization: A Scalable,
+  High-performance Alternative to Hypervisors}}.
+\newblock \Btxinlong {}\ \btxtitlefont {Proceedings of the 2nd ACM
+  SIGOPS/EuroSys European Conference on Computer Systems 2007 (EuroSys '07)},
+  \btxpageslong {}\ 275--287, Lisbon, Portugal, 2007. \btxpublisherfont {ACM}.
 
 \bibitem {kata_home}
-\btxnamefont {\btxlastnamefont {{Kata Containers}}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Kata containers: The speed of containers, the security of {VMs}}{Kata Containers: The speed of containers, the security of {VMs}}}.
+\btxnamefont {\btxlastnamefont {{Kata Containers}}}\btxauthorcolon\
+  \btxtitlefont {\btxifchangecase {Kata containers: The speed of containers,
+  the security of {VMs}}{Kata Containers: The speed of containers, the security
+  of {VMs}}}.
 \newblock Open Infrastructure Foundation.
 \newblock {\latintext \btxurlfont{https://katacontainers.io/}}.
 
 \bibitem {kata_architecture}
-\btxnamefont {\btxlastnamefont {{Kata Containers}}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Kata containers architecture}{Kata Containers Architecture}}.
+\btxnamefont {\btxlastnamefont {{Kata Containers}}}\btxauthorcolon\
+  \btxtitlefont {\btxifchangecase {Kata containers architecture}{Kata
+  Containers Architecture}}.
 \newblock GitHub.
-\newblock {\latintext \btxurlfont{https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md}}.
+\newblock {\latintext
+  \btxurlfont{https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md}}.
 
 \bibitem {winehq_about}
-\btxnamefont {\btxlastnamefont {{WineHQ}}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {About wine}{About Wine}}.
+\btxnamefont {\btxlastnamefont {{WineHQ}}}\btxauthorcolon\ \btxtitlefont
+  {\btxifchangecase {About wine}{About Wine}}.
 \newblock WineHQ.
 \newblock {\latintext \btxurlfont{https://www.winehq.org/about}}.
 
 \bibitem {winehq_faq}
-\btxnamefont {\btxlastnamefont {{WineHQ}}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Wine {FAQ}: How good is wine at sandboxing windows apps?}{Wine {FAQ}: How good is Wine at sandboxing Windows apps?}}
+\btxnamefont {\btxlastnamefont {{WineHQ}}}\btxauthorcolon\ \btxtitlefont
+  {\btxifchangecase {Wine {FAQ}: How good is wine at sandboxing windows
+  apps?}{Wine {FAQ}: How good is Wine at sandboxing Windows apps?}}
 \newblock Wine Wiki.
-\newblock {\latintext \btxurlfont{https://gitlab.winehq.org/wine/wine/-/wikis/FAQ}}.
+\newblock {\latintext
+  \btxurlfont{https://gitlab.winehq.org/wine/wine/-/wikis/FAQ}}.
 
 \bibitem {inetsim_home}
-\btxnamefont {\btxlastnamefont {Hungenberg}, Thomas} \btxandlong {}\ \btxnamefont {Matthias \btxlastnamefont {Eckert}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {{INetSim}: Internet services simulation suite}{{INetSim}: Internet Services Simulation Suite}}, 2020.
+\btxnamefont {\btxlastnamefont {Hungenberg}, Thomas} \btxandlong {}\
+  \btxnamefont {Matthias \btxlastnamefont {Eckert}}\btxauthorcolon\
+  \btxtitlefont {\btxifchangecase {{INetSim}: Internet services simulation
+  suite}{{INetSim}: Internet Services Simulation Suite}}, 2020.
 \newblock {\latintext \btxurlfont{https://www.inetsim.org/}}, Versão 1.3.2.
 
 \bibitem {inetsim_features}
-\btxnamefont {\btxlastnamefont {Hungenberg}, Thomas} \btxandlong {}\ \btxnamefont {Matthias \btxlastnamefont {Eckert}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {{INetSim}: Features}{{INetSim}: Features}}, 2020.
+\btxnamefont {\btxlastnamefont {Hungenberg}, Thomas} \btxandlong {}\
+  \btxnamefont {Matthias \btxlastnamefont {Eckert}}\btxauthorcolon\
+  \btxtitlefont {\btxifchangecase {{INetSim}: Features}{{INetSim}: Features}},
+  2020.
 \newblock {\latintext \btxurlfont{https://www.inetsim.org/features.html}}.
 
 \bibitem {dnsmasq_doc}
-\btxnamefont {\btxlastnamefont {Kelley}, Simon}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Dnsmasq: network services for small networks}{Dnsmasq: network services for small networks}}.
+\btxnamefont {\btxlastnamefont {Kelley}, Simon}\btxauthorcolon\ \btxtitlefont
+  {\btxifchangecase {Dnsmasq: network services for small networks}{Dnsmasq:
+  network services for small networks}}.
 \newblock {\latintext \btxurlfont{https://thekelleys.org.uk/dnsmasq/doc.html}}.
 
 \bibitem {mcp2026specification}
-\btxnamefont {\btxlastnamefont {{Model Context Protocol}}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Model context protocol specification, version 2026-07-28}{Model Context Protocol Specification, version 2026-07-28}}.
+\btxnamefont {\btxlastnamefont {{Model Context Protocol}}}\btxauthorcolon\
+  \btxtitlefont {\btxifchangecase {Model context protocol specification,
+  version 2026-07-28}{Model Context Protocol Specification, version
+  2026-07-28}}.
 \newblock \url{https://modelcontextprotocol.io/specification/2026-07-28}, 2026.
 \newblock Acesso em: 7 out. 2026.
 
 \bibitem {strom2020attack}
-\btxnamefont {\btxlastnamefont {Strom}, Blake\btxfnamespacelong E.}, \btxnamefont {Andy \btxlastnamefont {Applebaum}}, \btxnamefont {Doug\btxfnamespacelong P. \btxlastnamefont {Miller}}, \btxnamefont {Kathryn\btxfnamespacelong C. \btxlastnamefont {Nickels}}, \btxnamefont {Adam\btxfnamespacelong G. \btxlastnamefont {Pennington}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Cody\btxfnamespacelong B. \btxlastnamefont {Thomas}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {{MITRE ATT\&CK}: Design and philosophy}{{MITRE ATT\&CK}: Design and Philosophy}}.
-\newblock \Btxtechreplong {}\ MP180360R1, The MITRE Corporation, McLean, VA, USA, \btxprintmonthyear{.}{3}{2020}{long}.
-\newblock Publicado originalmente em julho de 2018; revisado em março de 2020. Aprovado para divulgação pública, distribuição ilimitada 19-01075-28.
+\btxnamefont {\btxlastnamefont {Strom}, Blake\btxfnamespacelong E.},
+  \btxnamefont {Andy \btxlastnamefont {Applebaum}}, \btxnamefont
+  {Doug\btxfnamespacelong P. \btxlastnamefont {Miller}}, \btxnamefont
+  {Kathryn\btxfnamespacelong C. \btxlastnamefont {Nickels}}, \btxnamefont
+  {Adam\btxfnamespacelong G. \btxlastnamefont {Pennington}}\btxandcomma {}
+  \btxandlong {}\ \btxnamefont {Cody\btxfnamespacelong B. \btxlastnamefont
+  {Thomas}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {{MITRE ATT\&CK}:
+  Design and philosophy}{{MITRE ATT\&CK}: Design and Philosophy}}.
+\newblock \Btxtechreplong {}\ MP180360R1, The MITRE Corporation, McLean, VA,
+  USA, \btxprintmonthyear{.}{3}{2020}{long}.
+\newblock Publicado originalmente em julho de 2018; revisado em março de 2020.
+  Aprovado para divulgação pública, distribuição ilimitada 19-01075-28.
 
 \bibitem {virustotal2022yara}
-\btxnamefont {\btxlastnamefont {{VirusTotal}}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {{YARA} documentation}{{YARA} Documentation}}.
+\btxnamefont {\btxlastnamefont {{VirusTotal}}}\btxauthorcolon\ \btxtitlefont
+  {\btxifchangecase {{YARA} documentation}{{YARA} Documentation}}.
 \newblock \url{https://yara.readthedocs.io/en/latest/}, 2022.
 \newblock Versão 4.5.0. Acesso em: 8 out. 2026.
 
 \bibitem {mandiant_capa_github}
-\btxnamefont {\btxlastnamefont {{Mandiant FLARE Team}}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {capa: The {FLARE} team's open-source tool to identify capabilities in executable files}{capa: The {FLARE} team's open-source tool to identify capabilities in executable files}}.
+\btxnamefont {\btxlastnamefont {{Mandiant FLARE Team}}}\btxauthorcolon\
+  \btxtitlefont {\btxifchangecase {capa: The {FLARE} team's open-source tool to
+  identify capabilities in executable files}{capa: The {FLARE} team's
+  open-source tool to identify capabilities in executable files}}.
 \newblock GitHub.
 \newblock {\latintext \btxurlfont{https://github.com/mandiant/capa}}.
 
 \bibitem {ballenthin2020capa}
-\btxnamefont {\btxlastnamefont {Ballenthin}, Willi} \btxandlong {}\ \btxnamefont {Moritz \btxlastnamefont {Raabe}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {capa: Automatically identify malware capabilities}{capa: Automatically Identify Malware Capabilities}}.
-\newblock Mandiant Threat Intelligence Blog, \btxprintmonthyear{.}{7}{2020}{long}.
-\newblock {\latintext \btxurlfont{https://cloud.google.com/blog/topics/threat-intelligence/capa-automatically-identify-malware-capabilities}}.
+\btxnamefont {\btxlastnamefont {Ballenthin}, Willi} \btxandlong {}\
+  \btxnamefont {Moritz \btxlastnamefont {Raabe}}\btxauthorcolon\ \btxtitlefont
+  {\btxifchangecase {capa: Automatically identify malware capabilities}{capa:
+  Automatically Identify Malware Capabilities}}.
+\newblock Mandiant Threat Intelligence Blog,
+  \btxprintmonthyear{.}{7}{2020}{long}.
+\newblock {\latintext
+  \btxurlfont{https://cloud.google.com/blog/topics/threat-intelligence/capa-automatically-identify-malware-capabilities}}.
 
 \bibitem {elhamer2024dynamiccapa}
-\btxnamefont {\btxlastnamefont {Elhamer}, Yacine}, \btxnamefont {Willi \btxlastnamefont {Ballenthin}}, \btxnamefont {Moritz \btxlastnamefont {Raabe}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Mike \btxlastnamefont {Hunhoff}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Dynamic capa: Exploring executable run-time behavior with the {CAPE} sandbox}{Dynamic capa: Exploring Executable Run-Time Behavior with the {CAPE} Sandbox}}.
-\newblock Mandiant Threat Intelligence Blog, \btxprintmonthyear{.}{2}{2024}{long}.
-\newblock {\latintext \btxurlfont{https://cloud.google.com/blog/topics/threat-intelligence/dynamic-capa-executable-behavior-cape-sandbox}}.
+\btxnamefont {\btxlastnamefont {Elhamer}, Yacine}, \btxnamefont {Willi
+  \btxlastnamefont {Ballenthin}}, \btxnamefont {Moritz \btxlastnamefont
+  {Raabe}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Mike \btxlastnamefont
+  {Hunhoff}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Dynamic capa:
+  Exploring executable run-time behavior with the {CAPE} sandbox}{Dynamic capa:
+  Exploring Executable Run-Time Behavior with the {CAPE} Sandbox}}.
+\newblock Mandiant Threat Intelligence Blog,
+  \btxprintmonthyear{.}{2}{2024}{long}.
+\newblock {\latintext
+  \btxurlfont{https://cloud.google.com/blog/topics/threat-intelligence/dynamic-capa-executable-behavior-cape-sandbox}}.
 
 \bibitem {nsa_ghidra_github}
-\btxnamefont {\btxlastnamefont {{National Security Agency}}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Ghidra software reverse engineering framework}{Ghidra Software Reverse Engineering Framework}}.
+\btxnamefont {\btxlastnamefont {{National Security Agency}}}\btxauthorcolon\
+  \btxtitlefont {\btxifchangecase {Ghidra software reverse engineering
+  framework}{Ghidra Software Reverse Engineering Framework}}.
 \newblock GitHub.
-\newblock {\latintext \btxurlfont{https://github.com/NationalSecurityAgency/ghidra}}.
+\newblock {\latintext
+  \btxurlfont{https://github.com/NationalSecurityAgency/ghidra}}.
 
 \bibitem {nsa2019ghidra}
-\btxnamefont {\btxlastnamefont {{National Security Agency}}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Ghidra: The software reverse engineering tool you've been waiting for is here}{Ghidra: The Software Reverse Engineering Tool You've Been Waiting for Is Here}}, \btxprintmonthyear{.}{3}{2019}{long}.
-\newblock {\latintext \btxurlfont{https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/1775584/ghidra-the-software-reverse-engineering-tool-youve-been-waiting-for-is-here}}.
+\btxnamefont {\btxlastnamefont {{National Security Agency}}}\btxauthorcolon\
+  \btxtitlefont {\btxifchangecase {Ghidra: The software reverse engineering
+  tool you've been waiting for is here}{Ghidra: The Software Reverse
+  Engineering Tool You've Been Waiting for Is Here}},
+  \btxprintmonthyear{.}{3}{2019}{long}.
+\newblock {\latintext
+  \btxurlfont{https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/1775584/ghidra-the-software-reverse-engineering-tool-youve-been-waiting-for-is-here}}.
 
 \bibitem {microsoft2026pe}
-\btxnamefont {\btxlastnamefont {{Microsoft}}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {{PE} format}{{PE} Format}}.
-\newblock \url{https://learn.microsoft.com/en-us/windows/win32/debug/pe-format}, 2026.
-\newblock Microsoft Learn, Win32 apps. Última atualização: 10 set. 2026. Acesso em: 8 out. 2026.
+\btxnamefont {\btxlastnamefont {{Microsoft}}}\btxauthorcolon\ \btxtitlefont
+  {\btxifchangecase {{PE} format}{{PE} Format}}.
+\newblock
+  \url{https://learn.microsoft.com/en-us/windows/win32/debug/pe-format}, 2026.
+\newblock Microsoft Learn, Win32 apps. Última atualização: 10 set. 2026.
+  Acesso em: 8 out. 2026.
 
 \bibitem {shannon1948mathematical}
-\btxnamefont {\btxlastnamefont {Shannon}, Claude\btxfnamespacelong E.}\btxauthorcolon\ \btxjtitlefont {\btxifchangecase {A mathematical theory of communication}{A Mathematical Theory of Communication}}.
-\newblock \btxjournalfont {The Bell System Technical Journal}, 27(3--4):379--423, 623--656, \btxprintmonthyear{.}{7}{1948}{long}.
+\btxnamefont {\btxlastnamefont {Shannon}, Claude\btxfnamespacelong
+  E.}\btxauthorcolon\ \btxjtitlefont {\btxifchangecase {A mathematical theory
+  of communication}{A Mathematical Theory of Communication}}.
+\newblock \btxjournalfont {The Bell System Technical Journal},
+  27(3--4):379--423, 623--656, \btxprintmonthyear{.}{7}{1948}{long}.
 \newblock Publicado em duas partes (julho e outubro de 1948).
 
 \bibitem {lyda2007entropy}
-\btxnamefont {\btxlastnamefont {Lyda}, Robert} \btxandlong {}\ \btxnamefont {James \btxlastnamefont {Hamrock}}\btxauthorcolon\ \btxjtitlefont {\btxifchangecase {Using entropy analysis to find encrypted and packed malware}{Using Entropy Analysis to Find Encrypted and Packed Malware}}.
-\newblock \btxjournalfont {IEEE Security \& Privacy}, 5(2):40--45, \btxprintmonthyear{.}{3}{2007}{long}.
+\btxnamefont {\btxlastnamefont {Lyda}, Robert} \btxandlong {}\ \btxnamefont
+  {James \btxlastnamefont {Hamrock}}\btxauthorcolon\ \btxjtitlefont
+  {\btxifchangecase {Using entropy analysis to find encrypted and packed
+  malware}{Using Entropy Analysis to Find Encrypted and Packed Malware}}.
+\newblock \btxjournalfont {IEEE Security \& Privacy}, 5(2):40--45,
+  \btxprintmonthyear{.}{3}{2007}{long}.
+
+\bibitem {lu2025malsight}
+\btxnamefont {\btxlastnamefont {Lu}, Haolang}, \btxnamefont {Hongrui
+  \btxlastnamefont {Peng}}, \btxnamefont {Guoshun \btxlastnamefont {Nan}},
+  \btxnamefont {Jiaoyang \btxlastnamefont {Cui}}, \btxnamefont {Cheng
+  \btxlastnamefont {Wang}}, \btxnamefont {Weifei \btxlastnamefont {Jin}},
+  \btxnamefont {Songtao \btxlastnamefont {Wang}}, \btxnamefont {Shengli
+  \btxlastnamefont {Pan}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Xiaofeng
+  \btxlastnamefont {Tao}}\btxauthorcolon\ \btxjtitlefont {\btxifchangecase
+  {{MALSIGHT}: Exploring malicious source code and benign pseudocode for
+  iterative binary malware summarization}{{MALSIGHT}: Exploring Malicious
+  Source Code and Benign Pseudocode for Iterative Binary Malware
+  Summarization}}.
+\newblock \btxjournalfont {IEEE Transactions on Information Forensics and
+  Security}, 20:6733--6747, 2025.
+
+\bibitem {yan2025prompt}
+\btxnamefont {\btxlastnamefont {Yan}, Pei}, \btxnamefont {Shunquan
+  \btxlastnamefont {Tan}}, \btxnamefont {Miaohui \btxlastnamefont
+  {Wang}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Jiwu \btxlastnamefont
+  {Huang}}\btxauthorcolon\ \btxjtitlefont {\btxifchangecase {Prompt
+  engineering-assisted malware dynamic analysis using {GPT-4}}{Prompt
+  Engineering-Assisted Malware Dynamic Analysis Using {GPT-4}}}.
+\newblock \btxjournalfont {IEEE Transactions on Dependable and Secure
+  Computing}, 22(6):7712--7727, 2025.
+
+\bibitem {saha2025malaware}
+\btxnamefont {\btxlastnamefont {Saha}, Bikash}, \btxnamefont {Nanda
+  \btxlastnamefont {Rani}}\btxandcomma {} \btxandlong {}\ \btxnamefont
+  {Sandeep\btxfnamespacelong Kumar \btxlastnamefont {Shukla}}\btxauthorcolon\
+  \btxtitlefont {\btxifchangecase {{MaLAware}: Automating the comprehension of
+  malicious software behaviours using large language models
+  ({LLMs})}{{MaLAware}: Automating the Comprehension of Malicious Software
+  Behaviours using Large Language Models ({LLMs})}}.
+\newblock \Btxinlong {}\ \btxtitlefont {2025 IEEE/ACM 22nd International
+  Conference on Mining Software Repositories (MSR)}, \btxpageslong {}\
+  169--173, Ottawa, ON, Canada, 2025. \btxpublisherfont {IEEE}.
+
+\bibitem {saul2026trident}
+\btxnamefont {\btxlastnamefont {Saul}, Rebecca}, \btxnamefont {Jingzhi
+  \btxlastnamefont {Jiang}}, \btxnamefont {Elliott \btxlastnamefont
+  {Chia}}\btxandcomma {} \btxandlong {}\ \btxnamefont {David \btxlastnamefont
+  {Wagner}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Trident: Improving
+  malware detection with {LLMs} and behavioral features}{Trident: Improving
+  Malware Detection with {LLMs} and Behavioral Features}}, 2026.
+\newblock Version 2, 24 Aug 2026.
+
+\bibitem {tan2024llm4decompile}
+\btxnamefont {\btxlastnamefont {Tan}, Hanzhuo}, \btxnamefont {Qi
+  \btxlastnamefont {Luo}}, \btxnamefont {Jing \btxlastnamefont
+  {Li}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Yuqun \btxlastnamefont
+  {Zhang}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {{LLM4Decompile}:
+  Decompiling binary code with large language models}{{LLM4Decompile}:
+  Decompiling Binary Code with Large Language Models}}.
+\newblock \Btxinlong {}\ \btxtitlefont {Proceedings of the 2024 Conference on
+  Empirical Methods in Natural Language Processing (EMNLP)}, \btxpageslong {}\
+  3473--3487, Miami, Florida, USA, 2024. \btxpublisherfont {Association for
+  Computational Linguistics}.
+
+\bibitem {hu2024degpt}
+\btxnamefont {\btxlastnamefont {Hu}, Peiwei}, \btxnamefont {Ruigang
+  \btxlastnamefont {Liang}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Kai
+  \btxlastnamefont {Chen}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase
+  {{DeGPT}: Optimizing decompiler output with {LLM}}{{DeGPT}: Optimizing
+  Decompiler Output with {LLM}}}.
+\newblock \Btxinlong {}\ \btxtitlefont {Proceedings 2024 Network and
+  Distributed System Security Symposium (NDSS)}, San Diego, CA, USA, 2024.
+  \btxpublisherfont {Internet Society}.
+
+\bibitem {crawford2026attacking}
+\btxnamefont {\btxlastnamefont {Crawford}, Brian}, \btxnamefont {Justin
+  \btxlastnamefont {Phillips}}\btxandcomma {} \btxandlong {}\ \btxnamefont
+  {Patrick \btxlastnamefont {McClure}}\btxauthorcolon\ \btxtitlefont
+  {\btxifchangecase {Automatically attacking software reverse engineering {AI}
+  agents}{Automatically Attacking Software Reverse Engineering {AI} Agents}}.
+\newblock \Btxinlong {}\ \btxtitlefont {Proceedings of the European Conference
+  on Cyber Warfare and Security (ECCWS)}, \btxvolumelong {}~\btxvolumefont
+  {25}, \btxpageslong {}\ 199--205. \btxpublisherfont {Academic Conferences and
+  Publishing International}, 2026.
+
+\bibitem {archibald2026qrs}
+\btxnamefont {\btxlastnamefont {Archibald}, Neil} \btxandlong {}\ \btxnamefont
+  {Ruben \btxlastnamefont {Thijssen}}\btxauthorcolon\ \btxtitlefont
+  {\btxifchangecase {{LLM} agent-assisted reverse engineering with quantitative
+  readability metrics}{{LLM} Agent-Assisted Reverse Engineering with
+  Quantitative Readability Metrics}}, 2026.
+\newblock Version 1, 5 Jun 2026.
 
 \end{thebibliography}

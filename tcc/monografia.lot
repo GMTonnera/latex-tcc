@@ -4,30 +4,34 @@
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {3.1}{\ignorespaces Subetapas da análise estática básica}}{26}{table.3.1}%
-\contentsline {table}{\numberline {3.2}{\ignorespaces Condições necessárias para cadeias candidatas à análise posterior}}{28}{table.3.2}%
-\contentsline {table}{\numberline {3.3}{\ignorespaces Ferramentas (\textit {tools}) expostas pelo servidor MCP}}{32}{table.3.3}%
+\contentsline {table}{\numberline {3.1}{Resumo dos trabalhos relacionados.}}{36}{table.3.1}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {4.1}{\ignorespaces Amostras selecionadas na plataforma MalwareBazaar, com o nome genérico usado na submissão ao TDM e a família correspondente.}}{35}{table.4.1}%
-\contentsline {table}{\numberline {4.2}{\ignorespaces Funcionalidades presentes no relatório do TDM para a amostra amostra1.exe.}}{37}{table.4.2}%
-\contentsline {table}{\numberline {4.3}{\ignorespaces Indicadores de comprometimento (IoCs) gerados para a amostra amostra1.exe.}}{39}{table.4.3}%
-\contentsline {table}{\numberline {4.4}{\ignorespaces Funcionalidades presentes no relatório do TDM para a amostra amostra2.exe.}}{42}{table.4.4}%
-\contentsline {table}{\numberline {4.5}{\ignorespaces Indicadores de comprometimento (IoCs) gerados para a amostra amostra2.exe.}}{43}{table.4.5}%
-\contentsline {table}{\numberline {4.6}{\ignorespaces Funcionalidades presentes no relatório do TDM para a amostra amostra4.exe.}}{49}{table.4.6}%
-\contentsline {table}{\numberline {4.7}{\ignorespaces Indicadores de comprometimento (IoCs) gerados para a amostra amostra4.exe.}}{52}{table.4.7}%
-\contentsline {table}{\numberline {4.8}{\ignorespaces Funcionalidades presentes no relatório do TDM para a amostra amostra5.exe.}}{65}{table.4.8}%
-\contentsline {table}{\numberline {4.9}{\ignorespaces Indicadores de comprometimento (IoCs) gerados para a amostra amostra5.exe.}}{68}{table.4.9}%
+\contentsline {table}{\numberline {4.1}{\ignorespaces Subetapas da análise estática básica}}{43}{table.4.1}%
+\contentsline {table}{\numberline {4.2}{\ignorespaces Condições necessárias para cadeias candidatas à análise posterior}}{45}{table.4.2}%
+\contentsline {table}{\numberline {4.3}{\ignorespaces Ferramentas (\textit {tools}) expostas pelo servidor MCP}}{49}{table.4.3}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {5.1}{\ignorespaces Amostras selecionadas na plataforma MalwareBazaar, com o nome genérico usado na submissão ao TDM e a família correspondente.}}{52}{table.5.1}%
+\contentsline {table}{\numberline {5.2}{\ignorespaces Funcionalidades presentes no relatório do TDM para a amostra amostra1.exe.}}{54}{table.5.2}%
+\contentsline {table}{\numberline {5.3}{\ignorespaces Indicadores de comprometimento (IoCs) gerados para a amostra amostra1.exe.}}{56}{table.5.3}%
+\contentsline {table}{\numberline {5.4}{\ignorespaces Funcionalidades presentes no relatório do TDM para a amostra amostra2.exe.}}{59}{table.5.4}%
+\contentsline {table}{\numberline {5.5}{\ignorespaces Indicadores de comprometimento (IoCs) gerados para a amostra amostra2.exe.}}{61}{table.5.5}%
+\contentsline {table}{\numberline {5.6}{\ignorespaces Funcionalidades presentes no relatório do TDM para a amostra amostra4.exe.}}{68}{table.5.6}%
+\contentsline {table}{\numberline {5.7}{\ignorespaces Indicadores de comprometimento (IoCs) gerados para a amostra amostra4.exe.}}{72}{table.5.7}%
+\contentsline {table}{\numberline {5.8}{\ignorespaces Funcionalidades presentes no relatório do TDM para a amostra amostra5.exe.}}{86}{table.5.8}%
+\contentsline {table}{\numberline {5.9}{\ignorespaces Indicadores de comprometimento (IoCs) gerados para a amostra amostra5.exe.}}{89}{table.5.9}%
+\contentsline {table}{\numberline {5.10}{\ignorespaces Classificação das funcionalidades descritas nos relatórios do TDM segundo os critérios (a)~existência de código malicioso, (b)~interpretação dos artefatos e (c)~uso de informações externas. Abreviações: Parcial.~=~parcialmente; Complem.~=~complementares; N.~aval.~=~não avaliável; N.~se apl.~=~não se aplica.}}{95}{table.5.10}%
+\contentsline {table}{\numberline {5.11}{\ignorespaces Resumo da classificação das funcionalidades por amostra.}}{96}{table.5.11}%
 \addvspace {10\p@ }
 \babel@toc {american}{}\relax 
 \babel@toc {american}{}\relax 
 \babel@toc {american}{}\relax 
 \babel@toc {brazil}{}\relax 
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {A.1}{\ignorespaces Funções identificadas na amostra \texttt {amostra1.exe} por funcionalidade.}}{82}{table.A.1}%
-\contentsline {table}{\numberline {A.2}{\ignorespaces Funções identificadas na amostra \texttt {amostra2.exe} por funcionalidade.}}{82}{table.A.2}%
-\contentsline {table}{\numberline {A.3}{\ignorespaces Funções identificadas na amostra \texttt {amostra4.exe} por funcionalidade.}}{83}{table.A.3}%
-\contentsline {table}{\numberline {A.4}{\ignorespaces Principais funções do autor identificadas pelo Ghidra no payload da amostra \texttt {amostra4.exe} que implementam cada funcionalidade do relatório do TDM.}}{83}{table.A.4}%
-\contentsline {table}{\numberline {A.5}{\ignorespaces Funções identificadas na amostra \texttt {amostra5.exe} por funcionalidade}}{84}{table.A.5}%
+\contentsline {table}{\numberline {A.1}{\ignorespaces Funções identificadas na amostra \texttt {amostra1.exe} por funcionalidade.}}{110}{table.A.1}%
+\contentsline {table}{\numberline {A.2}{\ignorespaces Funções identificadas na amostra \texttt {amostra2.exe} por funcionalidade.}}{110}{table.A.2}%
+\contentsline {table}{\numberline {A.3}{\ignorespaces Funções identificadas na amostra \texttt {amostra4.exe} por funcionalidade.}}{111}{table.A.3}%
+\contentsline {table}{\numberline {A.4}{\ignorespaces Principais funções do autor identificadas pelo Ghidra no payload da amostra \texttt {amostra4.exe} que implementam cada funcionalidade do relatório do TDM.}}{111}{table.A.4}%
+\contentsline {table}{\numberline {A.5}{\ignorespaces Funções identificadas na amostra \texttt {amostra5.exe} por funcionalidade}}{112}{table.A.5}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }

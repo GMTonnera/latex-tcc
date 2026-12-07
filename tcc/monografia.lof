@@ -4,8 +4,9 @@
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {3.1}{\ignorespaces Framework de análise de malware assistido por LLM}}{22}{figure.3.1}%
-\contentsline {figure}{\numberline {3.2}{\ignorespaces Arquitetura em camadas do TDM}}{25}{figure.3.2}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Framework de análise de malware assistido por LLM}}{39}{figure.4.1}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Arquitetura em camadas do TDM}}{42}{figure.4.2}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \babel@toc {american}{}\relax 
