@@ -1,18 +1,18 @@
 # Fdb version 4
-["bibtex monografia"] 1796321093.53963 "monografia.aux" "monografia.bbl" "monografia" 1796321095.57489 0
+["bibtex monografia"] 1796660320.68624 "monografia.aux" "monografia.bbl" "monografia" 1796660322.83484 0
   "./bibliografia.bib" 1796319962.67375 19542 3474171ea209a6240284e9bfce9f3bad ""
   "/usr/share/texlive/texmf-dist/bibtex/bst/babelbib/babunsrt.bst" 1610057112 25258 5676363a009d917405b271fe05aa55ce ""
-  "monografia.aux" 1796321095.43096 58122 766a4328ac0001534f205fe37a7e752c "pdflatex"
+  "monografia.aux" 1796660322.67142 58122 4147453684cc75d06c3ca0f2191f1c69 "pdflatex"
   (generated)
   "monografia.bbl"
   "monografia.blg"
   (rewritten before read)
-["cusdep acn acr monografia"] 1796319964.82334 "monografia.acn" "monografia.acr" "monografia" 1796321095.57513 0
-  "monografia.acn" 1796321095.44796 96384 0a426584a27aeb0f8b90587f75de91aa "pdflatex"
+["cusdep acn acr monografia"] 1796660320.70635 "monografia.acn" "monografia.acr" "monografia" 1796660322.83506 0
+  "monografia.acn" 1796660322.68942 96963 75feec55b2010be325da6630b03c12d5 "pdflatex"
   (generated)
   "monografia.acr"
   (rewritten before read)
-["pdflatex"] 1796321093.56501 "monografia.tex" "monografia.pdf" "monografia" 1796321095.57532 0
+["pdflatex"] 1796660320.74076 "monografia.tex" "monografia.pdf" "monografia" 1796660322.83527 0
   "/etc/texmf/web2c/texmf.cnf" 1796224207.28451 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/kvothe/.texlive2025/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1000.600pk" 1796224313.37764 23784 eb1a5a56c75337f75df617aead835d4e ""
   "/home/kvothe/.texlive2025/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm2074.600pk" 1796224313.82956 53712 3e68b145f21506827fd3977c826825e8 ""
@@ -208,21 +208,21 @@
   "img/arquitetura-tdm.png" 1796222855.28501 1138874 fec55e349fa38ed663fd7a4fb4bf24b0 ""
   "img/framework-analise.png" 1796222855.29201 1157264 e9b638b8f266d32b873e2a4587aa3057 ""
   "img/positivo_cor.pdf" 1796222855.29201 2779 29dc86dddc9cdc3e732cc88976bb6674 ""
-  "monografia.acr" 1796319964.84774 28043 768d44a6b6b82e7005e546cbf150bd08 "cusdep acn acr monografia"
-  "monografia.aux" 1796321095.43096 58122 766a4328ac0001534f205fe37a7e752c "pdflatex"
-  "monografia.bbl" 1796321093.55897 20058 e306fcb70bad568593eb78c6efaecf17 "bibtex monografia"
-  "monografia.brf" 1796321095.44796 10528 ec182e876e14d4e073f6c6eb9898968f "pdflatex"
-  "monografia.glsdefs" 1796321095.43096 52012 a18b5856934897a5dfd2ac4d225085e3 "pdflatex"
-  "monografia.lof" 1796321095.44796 682 97e5aac45709fb46aa209bc273edcff1 "pdflatex"
-  "monografia.lot" 1796321095.44796 3676 cc9d72783d053ab642fc85c92ff663ca "pdflatex"
-  "monografia.out" 1796321095.44696 10183 44d6f0052eb9531235a01aa0dce741fc "pdflatex"
+  "monografia.acr" 1796660320.73243 28166 9a6c0f30369d7b985e913423fc749e06 "cusdep acn acr monografia"
+  "monografia.aux" 1796660322.67142 58122 4147453684cc75d06c3ca0f2191f1c69 "pdflatex"
+  "monografia.bbl" 1796660320.70343 20058 e306fcb70bad568593eb78c6efaecf17 "bibtex monografia"
+  "monografia.brf" 1796660322.68842 10528 b81f9f53833c56fee29ab335f6950463 "pdflatex"
+  "monografia.glsdefs" 1796660322.67142 52012 a18b5856934897a5dfd2ac4d225085e3 "pdflatex"
+  "monografia.lof" 1796660322.68942 682 97e5aac45709fb46aa209bc273edcff1 "pdflatex"
+  "monografia.lot" 1796660322.68942 3676 5ea91aa7bd4168127ecce9e91c104c82 "pdflatex"
+  "monografia.out" 1796660322.68842 10183 44d6f0052eb9531235a01aa0dce741fc "pdflatex"
   "monografia.tex" 1796318085.12652 2702 c8d1163239f946cdeb2227b8bb6da392 ""
-  "monografia.toc" 1796321095.44796 6577 e6e021b0644ef83094197312dd27c641 "pdflatex"
+  "monografia.toc" 1796660322.68942 6577 ccadd4387358748712e3dff9657f22ca "pdflatex"
   "tex/1_Introducao.tex" 1796318085.12637 46091 c0d0a184e1b293c61f4f8e6320afca63 ""
   "tex/2_Referencial_Teorico.tex" 1796234385.33673 67452 7b1937acdbd3f7850e8e37ed32c0c610 ""
   "tex/2b_Trabalhos_Relacionados.tex" 1796321091.39857 46454 1cbb8b1e31648d9456f3f11edbe72888 ""
   "tex/3_Framework.tex" 1796237662.48543 63169 72e873b6735794786d05ca6d0b3b9556 ""
-  "tex/4_Resultados.tex" 1796317681.65376 177558 d5067a869380818b8e3dd664509e0d57 ""
+  "tex/4_Resultados.tex" 1796660318.51744 180110 fe3ef5fb11891ed4f4bdb4401d7adbee ""
   "tex/5_Conclusao.tex" 1796310505.54029 6903 9206942e2876f22e4ec212351c68f751 ""
   "tex/Apendice_Tabelas.tex" 1796222855.32459 7156 83b372c7487f1afa645cf6e966c071b7 ""
   "tex/abstract.tex" 1796310596.04288 1798 8c931ab966494f7a9f57b7763d684cb9 ""
