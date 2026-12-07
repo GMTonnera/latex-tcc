@@ -306,6 +306,34 @@ parent={},%
 %
 }%
 
+\glsdefs@newdocentry{CNN}%
+{%
+name={\acronymfont {\glsentryshort {CNN}}},%
+sort={CNN},%
+type={acronym},%
+first={CNN},%
+firstplural={CNNs},%
+text={CNN},%
+plural={CNNs},%
+description={Rede Neural Convolucional (Convolutional Neural Network)},%
+descriptionplural={Rede Neural Convolucional (Convolutional Neural Network)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Rede Neural Convolucional (Convolutional Neural Network)},%
+longplural={Rede Neural Convolucional (Convolutional Neural Network)s},%
+short={CNN},%
+shortplural={CNNs},%
+counter={page},%
+parent={},%
+%
+}%
+
 \glsdefs@newdocentry{CLI}%
 {%
 name={\acronymfont {\glsentryshort {CLI}}},%
@@ -581,6 +609,34 @@ long={Domain Name System},%
 longplural={Domain Name Systems},%
 short={DNS},%
 shortplural={DNSs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{DOI}%
+{%
+name={\acronymfont {\glsentryshort {DOI}}},%
+sort={DOI},%
+type={acronym},%
+first={DOI},%
+firstplural={DOIs},%
+text={DOI},%
+plural={DOIs},%
+description={Identificador de Objeto Digital (Digital Object Identifier)},%
+descriptionplural={Identificador de Objeto Digital (Digital Object Identifier)},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Identificador de Objeto Digital (Digital Object Identifier)},%
+longplural={Identificador de Objeto Digital (Digital Object Identifier)s},%
+short={DOI},%
+shortplural={DOIs},%
 counter={page},%
 parent={},%
 %

@@ -3,73 +3,85 @@
 \babel@toc {brazil}{}\relax 
 \contentsline {chapter}{\numberline {1}Introdução}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Contextualização}{1}{section.1.1}%
-\contentsline {section}{\numberline {1.2}Trabalhos Relacionados}{3}{section.1.2}%
-\contentsline {section}{\numberline {1.3}Objetivos}{5}{section.1.3}%
-\contentsline {section}{\numberline {1.4}Metodologia}{6}{section.1.4}%
-\contentsline {chapter}{\numberline {2}Referencial Teórico}{9}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Malware e Classificação de Malware}{9}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Análise Estática}{10}{section.2.2}%
-\contentsline {section}{\numberline {2.3}Análise Dinâmica}{11}{section.2.3}%
-\contentsline {section}{\numberline {2.4}Sandbox}{12}{section.2.4}%
-\contentsline {section}{\numberline {2.5}Virtualização}{13}{section.2.5}%
-\contentsline {subsection}{\numberline {2.5.1}Containers}{13}{subsection.2.5.1}%
-\contentsline {subsection}{\numberline {2.5.2}Kata Containers}{14}{subsection.2.5.2}%
-\contentsline {section}{\numberline {2.6}Wine}{15}{section.2.6}%
-\contentsline {section}{\numberline {2.7}INetSim}{16}{section.2.7}%
-\contentsline {section}{\numberline {2.8}dnsmasq}{17}{section.2.8}%
-\contentsline {section}{\numberline {2.9}Modelos de Linguagem de Grande Escala}{17}{section.2.9}%
-\contentsline {section}{\numberline {2.10}Model Context Protocol}{18}{section.2.10}%
-\contentsline {section}{\numberline {2.11}MITRE ATT\&CK}{19}{section.2.11}%
-\contentsline {section}{\numberline {2.12}YARA}{19}{section.2.12}%
-\contentsline {section}{\numberline {2.13}CAPA}{20}{section.2.13}%
-\contentsline {section}{\numberline {2.14}Ghidra}{21}{section.2.14}%
-\contentsline {section}{\numberline {2.15}Formato de Arquivo PE}{21}{section.2.15}%
-\contentsline {section}{\numberline {2.16}Entropia de Shannon}{22}{section.2.16}%
-\contentsline {chapter}{\numberline {3}Framework de análise de malware assistida por LLMs}{24}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Descrição do Framework}{24}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Implementação}{25}{section.3.2}%
-\contentsline {subsection}{\numberline {3.2.1}Análise Estática Básica}{27}{subsection.3.2.1}%
-\contentsline {subsubsection}{Análise do tipo do arquivo}{28}{section*.10}%
-\contentsline {subsubsection}{Análise com Antivírus}{29}{section*.11}%
-\contentsline {subsubsection}{Fingerprinting}{29}{section*.12}%
-\contentsline {subsubsection}{Análise de Strings}{30}{section*.13}%
-\contentsline {subsubsection}{Análise da estrutura PE}{31}{section*.14}%
-\contentsline {subsubsection}{Regras YARA}{32}{section*.15}%
-\contentsline {subsubsection}{CAPA}{32}{section*.16}%
-\contentsline {subsection}{\numberline {3.2.2}Análise Dinâmica Básica}{33}{subsection.3.2.2}%
-\contentsline {subsection}{\numberline {3.2.3}Servidor MCP}{34}{subsection.3.2.3}%
-\contentsline {subsection}{\numberline {3.2.4}Geração do Relatório}{35}{subsection.3.2.4}%
-\contentsline {chapter}{\numberline {4}Estudo de Caso}{37}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Seleção das amostras}{37}{section.4.1}%
-\contentsline {section}{\numberline {4.2}\texttt {amostra1.exe} (vshell)}{38}{section.4.2}%
-\contentsline {subsubsection}{Resultados do TDM}{38}{section*.17}%
-\contentsline {subsubsection}{Engenharia reversa}{40}{section*.18}%
-\contentsline {section}{\numberline {4.3}\texttt {amostra2.exe} (RemusStealer)}{44}{section.4.3}%
-\contentsline {subsubsection}{Resultados do TDM}{44}{section*.19}%
-\contentsline {subsubsection}{Engenharia reversa}{46}{section*.20}%
-\contentsline {section}{\numberline {4.4}\texttt {amostra3.exe} (njRAT)}{52}{section.4.4}%
-\contentsline {section}{\numberline {4.5}\texttt {amostra4.exe} (SalatStealer)}{52}{section.4.5}%
-\contentsline {subsubsection}{Resultados do TDM}{52}{section*.21}%
-\contentsline {subsubsection}{Engenharia reversa da amostra}{56}{section*.22}%
-\contentsline {subsubsection}{Engenharia reversa do payload}{63}{section*.23}%
-\contentsline {section}{\numberline {4.6}\texttt {amostra5.exe} (phorpiex)}{70}{section.4.6}%
-\contentsline {subsubsection}{Resultados do TDM}{70}{section*.24}%
-\contentsline {subsubsection}{Engenharia reversa}{73}{section*.25}%
-\contentsline {section}{\numberline {4.7}Resultados}{79}{section.4.7}%
-\contentsline {section}{\numberline {4.8}Limitações}{82}{section.4.8}%
-\contentsline {subsection}{\numberline {4.8.1}Limitações da ferramenta}{82}{subsection.4.8.1}%
-\contentsline {subsection}{\numberline {4.8.2}Limitações do relatório}{84}{subsection.4.8.2}%
-\contentsline {subsection}{\numberline {4.8.3}Limitações do estudo de caso}{86}{subsection.4.8.3}%
-\contentsline {chapter}{\numberline {5}Conclusão}{87}{chapter.5}%
-\contentsline {chapter}{Refer\^encias}{90}{section*.26}%
+\contentsline {section}{\numberline {1.2}Objetivos}{3}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Metodologia}{4}{section.1.3}%
+\contentsline {chapter}{\numberline {2}Referencial Teórico}{7}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Malware e Classificação de Malware}{7}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Análise Estática}{8}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Análise Dinâmica}{9}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Sandbox}{10}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Virtualização}{11}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}Containers}{11}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}Kata Containers}{12}{subsection.2.5.2}%
+\contentsline {section}{\numberline {2.6}Wine}{13}{section.2.6}%
+\contentsline {section}{\numberline {2.7}INetSim}{14}{section.2.7}%
+\contentsline {section}{\numberline {2.8}dnsmasq}{15}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Modelos de Linguagem de Grande Escala}{15}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Model Context Protocol}{16}{section.2.10}%
+\contentsline {section}{\numberline {2.11}MITRE ATT\&CK}{17}{section.2.11}%
+\contentsline {section}{\numberline {2.12}YARA}{17}{section.2.12}%
+\contentsline {section}{\numberline {2.13}CAPA}{18}{section.2.13}%
+\contentsline {section}{\numberline {2.14}Ghidra}{19}{section.2.14}%
+\contentsline {section}{\numberline {2.15}Formato de Arquivo PE}{19}{section.2.15}%
+\contentsline {section}{\numberline {2.16}Entropia de Shannon}{20}{section.2.16}%
+\contentsline {chapter}{\numberline {3}Trabalhos Relacionados}{22}{chapter.3}%
+\contentsline {section}{\numberline {3.1}PE2Prompt}{22}{section.3.1}%
+\contentsline {section}{\numberline {3.2}AppPoet}{24}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Mal-LLM}{25}{section.3.3}%
+\contentsline {section}{\numberline {3.4}MalSight}{26}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Análise dinâmica assistida por GPT-4}{27}{section.3.5}%
+\contentsline {section}{\numberline {3.6}MaLAware}{28}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Trident}{30}{section.3.7}%
+\contentsline {section}{\numberline {3.8}LLM4Decompile}{31}{section.3.8}%
+\contentsline {section}{\numberline {3.9}DeGPT}{32}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Ataques a agentes de engenharia reversa}{33}{section.3.10}%
+\contentsline {section}{\numberline {3.11}Agentes de engenharia reversa guiados por métricas}{34}{section.3.11}%
+\contentsline {section}{\numberline {3.12}Comparação com o TDM}{35}{section.3.12}%
+\contentsline {chapter}{\numberline {4}Framework de análise de malware assistida por LLMs}{39}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Descrição do Framework}{39}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Implementação}{40}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Análise Estática Básica}{42}{subsection.4.2.1}%
+\contentsline {subsubsection}{Análise do tipo do arquivo}{43}{section*.10}%
+\contentsline {subsubsection}{Análise com Antivírus}{44}{section*.11}%
+\contentsline {subsubsection}{Fingerprinting}{44}{section*.12}%
+\contentsline {subsubsection}{Análise de Strings}{45}{section*.13}%
+\contentsline {subsubsection}{Análise da estrutura PE}{46}{section*.14}%
+\contentsline {subsubsection}{Regras YARA}{47}{section*.15}%
+\contentsline {subsubsection}{CAPA}{47}{section*.16}%
+\contentsline {subsection}{\numberline {4.2.2}Análise Dinâmica Básica}{48}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Servidor MCP}{49}{subsection.4.2.3}%
+\contentsline {subsection}{\numberline {4.2.4}Geração do Relatório}{50}{subsection.4.2.4}%
+\contentsline {chapter}{\numberline {5}Estudo de Caso}{52}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Seleção das amostras}{52}{section.5.1}%
+\contentsline {section}{\numberline {5.2}\texttt {amostra1.exe} (vshell)}{53}{section.5.2}%
+\contentsline {subsubsection}{Resultados do TDM}{53}{section*.17}%
+\contentsline {subsubsection}{Engenharia reversa}{55}{section*.18}%
+\contentsline {section}{\numberline {5.3}\texttt {amostra2.exe} (RemusStealer)}{59}{section.5.3}%
+\contentsline {subsubsection}{Resultados do TDM}{59}{section*.19}%
+\contentsline {subsubsection}{Engenharia reversa}{61}{section*.20}%
+\contentsline {section}{\numberline {5.4}\texttt {amostra3.exe} (njRAT)}{67}{section.5.4}%
+\contentsline {section}{\numberline {5.5}\texttt {amostra4.exe} (SalatStealer)}{67}{section.5.5}%
+\contentsline {subsubsection}{Resultados do TDM}{67}{section*.21}%
+\contentsline {subsubsection}{Engenharia reversa da amostra}{71}{section*.22}%
+\contentsline {subsubsection}{Engenharia reversa do payload}{78}{section*.23}%
+\contentsline {section}{\numberline {5.6}\texttt {amostra5.exe} (phorpiex)}{85}{section.5.6}%
+\contentsline {subsubsection}{Resultados do TDM}{85}{section*.24}%
+\contentsline {subsubsection}{Engenharia reversa}{88}{section*.25}%
+\contentsline {section}{\numberline {5.7}Resultados}{94}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Limitações}{97}{section.5.8}%
+\contentsline {subsection}{\numberline {5.8.1}Limitações da ferramenta}{97}{subsection.5.8.1}%
+\contentsline {subsection}{\numberline {5.8.2}Limitações do relatório}{99}{subsection.5.8.2}%
+\contentsline {subsection}{\numberline {5.8.3}Limitações do estudo de caso}{101}{subsection.5.8.3}%
+\contentsline {chapter}{\numberline {6}Conclusão}{102}{chapter.6}%
+\contentsline {chapter}{Refer\^encias}{105}{section*.26}%
 \babel@toc {american}{}\relax 
 \babel@toc {american}{}\relax 
 \babel@toc {american}{}\relax 
 \babel@toc {brazil}{}\relax 
-\contentsline {chapter}{Ap\^endice}{92}{chapter*.27}%
-\contentsline {chapter}{\numberline {A}Tabelas das funções das amostras}{93}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Relatório do TDM: \texttt {amostra1.exe}}{96}{appendix.B}%
-\contentsline {chapter}{\numberline {C}Relatório do TDM: \texttt {amostra2.exe}}{104}{appendix.C}%
-\contentsline {chapter}{\numberline {D}Relatório do TDM: \texttt {amostra4.exe}}{113}{appendix.D}%
-\contentsline {chapter}{\numberline {E}Relatório do TDM: \texttt {amostra5.exe}}{125}{appendix.E}%
-\contentsline {chapter}{\numberline {F}Prompt para gerar o relatório do TDM}{135}{appendix.F}%
+\contentsline {chapter}{Ap\^endice}{108}{chapter*.27}%
+\contentsline {chapter}{\numberline {A}Tabelas das funções das amostras}{109}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Relatório do TDM: \texttt {amostra1.exe}}{112}{appendix.B}%
+\contentsline {chapter}{\numberline {C}Relatório do TDM: \texttt {amostra2.exe}}{120}{appendix.C}%
+\contentsline {chapter}{\numberline {D}Relatório do TDM: \texttt {amostra4.exe}}{129}{appendix.D}%
+\contentsline {chapter}{\numberline {E}Relatório do TDM: \texttt {amostra5.exe}}{141}{appendix.E}%
+\contentsline {chapter}{\numberline {F}Prompt para gerar o relatório do TDM}{151}{appendix.F}%

@@ -83,21 +83,6 @@
 \newblock \btxjournalfont {Knowledge-Based Systems}, 351:116854, 2026.
 \newblock Article number 116854.
 
-\bibitem {lu2025malsight}
-\btxnamefont {\btxlastnamefont {Lu}, Haolang}, \btxnamefont {Hongrui
-  \btxlastnamefont {Peng}}, \btxnamefont {Guoshun \btxlastnamefont {Nan}},
-  \btxnamefont {Jiaoyang \btxlastnamefont {Cui}}, \btxnamefont {Cheng
-  \btxlastnamefont {Wang}}, \btxnamefont {Weifei \btxlastnamefont {Jin}},
-  \btxnamefont {Songtao \btxlastnamefont {Wang}}, \btxnamefont {Shengli
-  \btxlastnamefont {Pan}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Xiaofeng
-  \btxlastnamefont {Tao}}\btxauthorcolon\ \btxjtitlefont {\btxifchangecase
-  {{MALSIGHT}: Exploring malicious source code and benign pseudocode for
-  iterative binary malware summarization}{{MALSIGHT}: Exploring Malicious
-  Source Code and Benign Pseudocode for Iterative Binary Malware
-  Summarization}}.
-\newblock \btxjournalfont {IEEE Transactions on Information Forensics and
-  Security}, 20:6733--6747, 2025.
-
 \bibitem {felter2014updated}
 \btxnamefont {\btxlastnamefont {Felter}, Wes}, \btxnamefont {Alexandre
   \btxlastnamefont {Ferreira}}, \btxnamefont {Ram \btxlastnamefont
@@ -293,5 +278,92 @@
   malware}{Using Entropy Analysis to Find Encrypted and Packed Malware}}.
 \newblock \btxjournalfont {IEEE Security \& Privacy}, 5(2):40--45,
   \btxprintmonthyear{.}{3}{2007}{long}.
+
+\bibitem {lu2025malsight}
+\btxnamefont {\btxlastnamefont {Lu}, Haolang}, \btxnamefont {Hongrui
+  \btxlastnamefont {Peng}}, \btxnamefont {Guoshun \btxlastnamefont {Nan}},
+  \btxnamefont {Jiaoyang \btxlastnamefont {Cui}}, \btxnamefont {Cheng
+  \btxlastnamefont {Wang}}, \btxnamefont {Weifei \btxlastnamefont {Jin}},
+  \btxnamefont {Songtao \btxlastnamefont {Wang}}, \btxnamefont {Shengli
+  \btxlastnamefont {Pan}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Xiaofeng
+  \btxlastnamefont {Tao}}\btxauthorcolon\ \btxjtitlefont {\btxifchangecase
+  {{MALSIGHT}: Exploring malicious source code and benign pseudocode for
+  iterative binary malware summarization}{{MALSIGHT}: Exploring Malicious
+  Source Code and Benign Pseudocode for Iterative Binary Malware
+  Summarization}}.
+\newblock \btxjournalfont {IEEE Transactions on Information Forensics and
+  Security}, 20:6733--6747, 2025.
+
+\bibitem {yan2025prompt}
+\btxnamefont {\btxlastnamefont {Yan}, Pei}, \btxnamefont {Shunquan
+  \btxlastnamefont {Tan}}, \btxnamefont {Miaohui \btxlastnamefont
+  {Wang}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Jiwu \btxlastnamefont
+  {Huang}}\btxauthorcolon\ \btxjtitlefont {\btxifchangecase {Prompt
+  engineering-assisted malware dynamic analysis using {GPT-4}}{Prompt
+  Engineering-Assisted Malware Dynamic Analysis Using {GPT-4}}}.
+\newblock \btxjournalfont {IEEE Transactions on Dependable and Secure
+  Computing}, 22(6):7712--7727, 2025.
+
+\bibitem {saha2025malaware}
+\btxnamefont {\btxlastnamefont {Saha}, Bikash}, \btxnamefont {Nanda
+  \btxlastnamefont {Rani}}\btxandcomma {} \btxandlong {}\ \btxnamefont
+  {Sandeep\btxfnamespacelong Kumar \btxlastnamefont {Shukla}}\btxauthorcolon\
+  \btxtitlefont {\btxifchangecase {{MaLAware}: Automating the comprehension of
+  malicious software behaviours using large language models
+  ({LLMs})}{{MaLAware}: Automating the Comprehension of Malicious Software
+  Behaviours using Large Language Models ({LLMs})}}.
+\newblock \Btxinlong {}\ \btxtitlefont {2025 IEEE/ACM 22nd International
+  Conference on Mining Software Repositories (MSR)}, \btxpageslong {}\
+  169--173, Ottawa, ON, Canada, 2025. \btxpublisherfont {IEEE}.
+
+\bibitem {saul2026trident}
+\btxnamefont {\btxlastnamefont {Saul}, Rebecca}, \btxnamefont {Jingzhi
+  \btxlastnamefont {Jiang}}, \btxnamefont {Elliott \btxlastnamefont
+  {Chia}}\btxandcomma {} \btxandlong {}\ \btxnamefont {David \btxlastnamefont
+  {Wagner}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {Trident: Improving
+  malware detection with {LLMs} and behavioral features}{Trident: Improving
+  Malware Detection with {LLMs} and Behavioral Features}}, 2026.
+\newblock Version 2, 24 Aug 2026.
+
+\bibitem {tan2024llm4decompile}
+\btxnamefont {\btxlastnamefont {Tan}, Hanzhuo}, \btxnamefont {Qi
+  \btxlastnamefont {Luo}}, \btxnamefont {Jing \btxlastnamefont
+  {Li}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Yuqun \btxlastnamefont
+  {Zhang}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase {{LLM4Decompile}:
+  Decompiling binary code with large language models}{{LLM4Decompile}:
+  Decompiling Binary Code with Large Language Models}}.
+\newblock \Btxinlong {}\ \btxtitlefont {Proceedings of the 2024 Conference on
+  Empirical Methods in Natural Language Processing (EMNLP)}, \btxpageslong {}\
+  3473--3487, Miami, Florida, USA, 2024. \btxpublisherfont {Association for
+  Computational Linguistics}.
+
+\bibitem {hu2024degpt}
+\btxnamefont {\btxlastnamefont {Hu}, Peiwei}, \btxnamefont {Ruigang
+  \btxlastnamefont {Liang}}\btxandcomma {} \btxandlong {}\ \btxnamefont {Kai
+  \btxlastnamefont {Chen}}\btxauthorcolon\ \btxtitlefont {\btxifchangecase
+  {{DeGPT}: Optimizing decompiler output with {LLM}}{{DeGPT}: Optimizing
+  Decompiler Output with {LLM}}}.
+\newblock \Btxinlong {}\ \btxtitlefont {Proceedings 2024 Network and
+  Distributed System Security Symposium (NDSS)}, San Diego, CA, USA, 2024.
+  \btxpublisherfont {Internet Society}.
+
+\bibitem {crawford2026attacking}
+\btxnamefont {\btxlastnamefont {Crawford}, Brian}, \btxnamefont {Justin
+  \btxlastnamefont {Phillips}}\btxandcomma {} \btxandlong {}\ \btxnamefont
+  {Patrick \btxlastnamefont {McClure}}\btxauthorcolon\ \btxtitlefont
+  {\btxifchangecase {Automatically attacking software reverse engineering {AI}
+  agents}{Automatically Attacking Software Reverse Engineering {AI} Agents}}.
+\newblock \Btxinlong {}\ \btxtitlefont {Proceedings of the European Conference
+  on Cyber Warfare and Security (ECCWS)}, \btxvolumelong {}~\btxvolumefont
+  {25}, \btxpageslong {}\ 199--205. \btxpublisherfont {Academic Conferences and
+  Publishing International}, 2026.
+
+\bibitem {archibald2026qrs}
+\btxnamefont {\btxlastnamefont {Archibald}, Neil} \btxandlong {}\ \btxnamefont
+  {Ruben \btxlastnamefont {Thijssen}}\btxauthorcolon\ \btxtitlefont
+  {\btxifchangecase {{LLM} agent-assisted reverse engineering with quantitative
+  readability metrics}{{LLM} Agent-Assisted Reverse Engineering with
+  Quantitative Readability Metrics}}, 2026.
+\newblock Version 1, 5 Jun 2026.
 
 \end{thebibliography}
